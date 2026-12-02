@@ -1615,10 +1615,10 @@
   },
   "meta": {
     "acceptedActions": 117,
-    "dashboardSymbols": 3221,
-    "downloadedRecords": 2685,
-    "fromDate": "2025-09-07",
-    "generatedAt": "2026-12-01T04:34:00.307467+00:00",
+    "dashboardSymbols": 3222,
+    "downloadedRecords": 2686,
+    "fromDate": "2025-09-08",
+    "generatedAt": "2026-12-02T12:22:13.385775+00:00",
     "method": "Historical raw price divided by cumulative Bonus/Split factor for actions after historical date.",
     "skippedAmbiguousActions": 3,
     "source": "NSE Corporate Actions",
@@ -1627,7 +1627,7 @@
       "SPLIT"
     ],
     "symbolsWithAdjustments": 104,
-    "toDate": "2026-12-08",
+    "toDate": "2026-12-09",
     "unsupportedAutomaticActions": [
       "DIVIDEND",
       "RIGHTS",
