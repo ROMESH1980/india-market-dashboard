@@ -1,7 +1,7 @@
 {
   "_meta": {
     "description": "NSE corporate-announcement evidence candidates for Big Move Scanner.",
-    "updated": "2026-12-01",
+    "updated": "2026-12-02",
     "status": "AUTO_VERIFY_STRICT",
     "lookbackDays": 365,
     "maxSymbolsPerRun": 350,
@@ -17,127 +17,16 @@
     },
     "counts": {
       "symbolsScanned": 350,
-      "announcementsSeen": 13949,
-      "rawCapexMatches": 12,
-      "negativeCapexRejected": 336,
+      "announcementsSeen": 0,
+      "rawCapexMatches": 0,
+      "negativeCapexRejected": 0,
       "rawTailwindMatches": 0,
-      "symbolsWithCandidates": 5,
-      "capexCandidates": 5,
+      "symbolsWithCandidates": 0,
+      "capexCandidates": 0,
       "tailwindCandidates": 0,
       "autoVerifiedCapex": 0,
       "fetchFailures": 0
     }
   },
-  "stocks": {
-    "HINDWAREAP": {
-      "name": "Hindware Home Innovation Limited",
-      "board": "MAIN",
-      "capex": [
-        {
-          "type": "capex",
-          "eventClass": "COMMISSIONING_OR_PRODUCTION",
-          "evidenceStrength": 90,
-          "reason": "Commissioning / Commercial Operations. Commencement of commercial production/operations",
-          "subject": "",
-          "details": "Commencement of commercial production/operations",
-          "source": "https://nsearchives.nseindia.in/corporate/SHIL_30012026150239_SEintimation_RoorkeePlantSIGNED.pdf",
-          "sourceDate": "30-Jan-2026 15:02:51",
-          "matchedTerms": [
-            "commercial production"
-          ],
-          "sourceType": "NSE_CORPORATE_ANNOUNCEMENT",
-          "candidateStatus": "REVIEW_REQUIRED",
-          "candidateBuilt": "2026-12-01"
-        }
-      ]
-    },
-    "JSWCEMENT": {
-      "name": "JSW Cement Limited",
-      "board": "MAIN",
-      "capex": [
-        {
-          "type": "capex",
-          "eventClass": "CAPACITY_EXPANSION",
-          "evidenceStrength": 100,
-          "reason": "Capacity Expansion. Capacity addition",
-          "subject": "",
-          "details": "Capacity addition",
-          "source": "https://nsearchives.nseindia.in/corporate/JSWCL_27102026184259_Outcome_with_Results_DSC.pdf",
-          "sourceDate": "27-Oct-2026 18:43:37",
-          "matchedTerms": [
-            "capacity addition"
-          ],
-          "sourceType": "NSE_CORPORATE_ANNOUNCEMENT",
-          "candidateStatus": "REVIEW_REQUIRED",
-          "candidateBuilt": "2026-12-01"
-        }
-      ]
-    },
-    "OBEROIRLTY": {
-      "name": "Oberoi Realty Limited",
-      "board": "MAIN",
-      "capex": [
-        {
-          "type": "capex",
-          "eventClass": "CAPACITY_EXPANSION",
-          "evidenceStrength": 100,
-          "reason": "Capacity Expansion. Capacity addition",
-          "subject": "",
-          "details": "Capacity addition",
-          "source": "https://nsearchives.nseindia.in/corporate/OBEROIRLTY_29072026181824_DA_MalabarHill_29072026.pdf",
-          "sourceDate": "29-Jul-2026 18:18:58",
-          "matchedTerms": [
-            "capacity addition"
-          ],
-          "sourceType": "NSE_CORPORATE_ANNOUNCEMENT",
-          "candidateStatus": "REVIEW_REQUIRED",
-          "candidateBuilt": "2026-12-01"
-        }
-      ]
-    },
-    "NHPC": {
-      "name": "NHPC Limited",
-      "board": "MAIN",
-      "capex": [
-        {
-          "type": "capex",
-          "eventClass": "COMMISSIONING_OR_PRODUCTION",
-          "evidenceStrength": 90,
-          "reason": "Commissioning / Commercial Operations. Commencement of commercial production/operations",
-          "subject": "",
-          "details": "Commencement of commercial production/operations",
-          "source": "https://nsearchives.nseindia.in/corporate/NHPC_16072026121308_Intimation_Resumption_lastUnit_TeestaV__.pdf",
-          "sourceDate": "16-Jul-2026 12:13:22",
-          "matchedTerms": [
-            "commercial production"
-          ],
-          "sourceType": "NSE_CORPORATE_ANNOUNCEMENT",
-          "candidateStatus": "REVIEW_REQUIRED",
-          "candidateBuilt": "2026-12-01"
-        }
-      ]
-    },
-    "NTPC": {
-      "name": "NTPC Limited",
-      "board": "MAIN",
-      "capex": [
-        {
-          "type": "capex",
-          "eventClass": "COMMISSIONING_OR_PRODUCTION",
-          "evidenceStrength": 90,
-          "reason": "Commissioning / Commercial Operations. Commencement of commercial production/operations",
-          "subject": "",
-          "details": "Commencement of commercial production/operations",
-          "source": "https://nsearchives.nseindia.in/corporate/NTPC_30062026125244_20260630_CAPACITYADDITION.pdf",
-          "sourceDate": "30-Jun-2026 12:52:58",
-          "matchedTerms": [
-            "commercial production"
-          ],
-          "sourceType": "NSE_CORPORATE_ANNOUNCEMENT",
-          "candidateStatus": "REVIEW_REQUIRED",
-          "candidateBuilt": "2026-12-01"
-        }
-      ]
-    }
-  }
+  "stocks": {}
 }
