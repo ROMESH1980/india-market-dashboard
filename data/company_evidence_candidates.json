@@ -1,7 +1,7 @@
 {
   "_meta": {
     "description": "NSE corporate-announcement evidence candidates for Big Move Scanner.",
-    "updated": "2026-12-02",
+    "updated": "2026-12-03",
     "status": "AUTO_VERIFY_STRICT",
     "lookbackDays": 365,
     "maxSymbolsPerRun": 350,
@@ -17,39 +17,16 @@
     },
     "counts": {
       "symbolsScanned": 350,
-      "announcementsSeen": 10534,
-      "rawCapexMatches": 1,
-      "negativeCapexRejected": 296,
+      "announcementsSeen": 0,
+      "rawCapexMatches": 0,
+      "negativeCapexRejected": 0,
       "rawTailwindMatches": 0,
-      "symbolsWithCandidates": 1,
-      "capexCandidates": 1,
+      "symbolsWithCandidates": 0,
+      "capexCandidates": 0,
       "tailwindCandidates": 0,
       "autoVerifiedCapex": 0,
       "fetchFailures": 0
     }
   },
-  "stocks": {
-    "AMRUTANJAN": {
-      "name": "Amrutanjan Health Care Limited",
-      "board": "MAIN",
-      "capex": [
-        {
-          "type": "capex",
-          "eventClass": "COMMISSIONING_OR_PRODUCTION",
-          "evidenceStrength": 90,
-          "reason": "Commissioning / Commercial Operations. Commencement of commercial production/operations",
-          "subject": "",
-          "details": "Commencement of commercial production/operations",
-          "source": "https://nsearchives.nseindia.in/corporate/AMRUTANJAN_05082026123619_Reg30_Sd.pdf",
-          "sourceDate": "05-Aug-2026 12:36:35",
-          "matchedTerms": [
-            "commercial production"
-          ],
-          "sourceType": "NSE_CORPORATE_ANNOUNCEMENT",
-          "candidateStatus": "REVIEW_REQUIRED",
-          "candidateBuilt": "2026-12-02"
-        }
-      ]
-    }
-  }
+  "stocks": {}
 }
