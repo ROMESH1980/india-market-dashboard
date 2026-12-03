@@ -169,28 +169,28 @@
       },
       "details": {
         "daily": {
-          "latest": 3780.4,
-          "fastMA": 3795.36,
-          "slowMA": 3994.19,
-          "momentumPct": 6.92,
-          "rsi14": 44.57,
-          "distanceFromHighPct": -8.12
+          "latest": 3776.4,
+          "fastMA": 3795.16,
+          "slowMA": 3994.11,
+          "momentumPct": 6.8,
+          "rsi14": 44.34,
+          "distanceFromHighPct": -8.22
         },
         "weekly": {
-          "latest": 3780.4,
-          "fastMA": 3936.31,
-          "slowMA": 4203.42,
-          "momentumPct": -7.23,
-          "rsi14": 28.85,
-          "distanceFromHighPct": -14.57
+          "latest": 3776.4,
+          "fastMA": 3935.91,
+          "slowMA": 4203.29,
+          "momentumPct": -7.33,
+          "rsi14": 28.68,
+          "distanceFromHighPct": -14.66
         },
         "monthly": {
-          "latest": 3780.4,
-          "fastMA": 4020.05,
-          "slowMA": 4202.9,
-          "momentumPct": -9.7,
-          "rsi14": 47.18,
-          "distanceFromHighPct": -27.96
+          "latest": 3776.4,
+          "fastMA": 4019.38,
+          "slowMA": 4202.5,
+          "momentumPct": -9.8,
+          "rsi14": 47.13,
+          "distanceFromHighPct": -28.04
         }
       },
       "error": null
@@ -340,5 +340,5 @@
       "0-34": "Defensive"
     }
   },
-  "marketRegimeGeneratedAt": "2026-12-03T13:03:18.353553+00:00"
+  "marketRegimeGeneratedAt": "2026-12-03T13:58:18.071906+00:00"
 }
