@@ -16343,5 +16343,10 @@
     "sector": "Unclassified",
     "industry": "Unclassified",
     "source": "Unavailable"
+  },
+  "FOODLINK": {
+    "sector": "Industrials",
+    "industry": "Specialty Business Services",
+    "source": "Yahoo Finance"
   }
 }
