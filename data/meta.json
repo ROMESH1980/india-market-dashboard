@@ -169,28 +169,28 @@
       },
       "details": {
         "daily": {
-          "latest": 3776.4,
-          "fastMA": 3795.16,
-          "slowMA": 3994.11,
-          "momentumPct": 6.8,
-          "rsi14": 44.34,
-          "distanceFromHighPct": -8.22
+          "latest": 3784.6,
+          "fastMA": 3795.57,
+          "slowMA": 3994.28,
+          "momentumPct": 7.04,
+          "rsi14": 44.81,
+          "distanceFromHighPct": -8.02
         },
         "weekly": {
-          "latest": 3776.4,
-          "fastMA": 3935.91,
-          "slowMA": 4203.29,
-          "momentumPct": -7.33,
-          "rsi14": 28.68,
-          "distanceFromHighPct": -14.66
+          "latest": 3784.6,
+          "fastMA": 3936.73,
+          "slowMA": 4203.56,
+          "momentumPct": -7.12,
+          "rsi14": 29.01,
+          "distanceFromHighPct": -14.47
         },
         "monthly": {
-          "latest": 3776.4,
-          "fastMA": 4019.38,
-          "slowMA": 4202.5,
-          "momentumPct": -9.8,
-          "rsi14": 47.13,
-          "distanceFromHighPct": -28.04
+          "latest": 3784.6,
+          "fastMA": 4020.75,
+          "slowMA": 4203.32,
+          "momentumPct": -9.6,
+          "rsi14": 47.24,
+          "distanceFromHighPct": -27.88
         }
       },
       "error": null
@@ -205,8 +205,8 @@
       "universeSize": 100,
       "daily": 52,
       "weekly": 82,
-      "monthly": 66,
-      "overall": 68,
+      "monthly": 63,
+      "overall": 66,
       "dailySignal": {
         "label": "Warning",
         "signal": "warning",
@@ -218,8 +218,8 @@
         "emoji": "🟢🟢"
       },
       "monthlySignal": {
-        "label": "Stocks Overweight",
-        "signal": "overweight",
+        "label": "Selective Buying",
+        "signal": "selective",
         "emoji": "🟢"
       },
       "overallSignal": {
@@ -238,16 +238,16 @@
         "weekly": {
           "method": "Dashboard universe breadth proxy",
           "availableStocks": 100,
-          "positiveBreadthPct": 81.0,
-          "medianReturnPct": 6.5,
-          "returnStrengthScore": 82.51
+          "positiveBreadthPct": 79.0,
+          "medianReturnPct": 7.34,
+          "returnStrengthScore": 86.71
         },
         "monthly": {
           "method": "Dashboard universe breadth proxy",
           "availableStocks": 100,
-          "positiveBreadthPct": 63.0,
-          "medianReturnPct": 8.49,
-          "returnStrengthScore": 71.22
+          "positiveBreadthPct": 61.0,
+          "medianReturnPct": 6.32,
+          "returnStrengthScore": 65.8
         }
       },
       "proxy": true,
@@ -340,5 +340,5 @@
       "0-34": "Defensive"
     }
   },
-  "marketRegimeGeneratedAt": "2026-12-03T13:58:18.071906+00:00"
+  "marketRegimeGeneratedAt": "2026-12-03T16:28:51.857627+00:00"
 }
