@@ -485,18 +485,6 @@
     "FCL": [
       {
         "exDate": "2025-10-31",
-        "factor": 5.0,
-        "method": "(A+B)/B",
-        "purpose": "Bonus 4:1",
-        "ratioA": 4.0,
-        "ratioB": 1.0,
-        "source": "NSE Corporate Actions",
-        "status": "AUTO_VERIFIED_RATIO",
-        "symbol": "FCL",
-        "type": "BONUS"
-      },
-      {
-        "exDate": "2025-10-31",
         "factor": 2.0,
         "method": "oldFaceValue/newFaceValue",
         "newFaceValue": 1.0,
@@ -506,6 +494,18 @@
         "status": "AUTO_VERIFIED_RATIO",
         "symbol": "FCL",
         "type": "SPLIT"
+      },
+      {
+        "exDate": "2025-10-31",
+        "factor": 5.0,
+        "method": "(A+B)/B",
+        "purpose": "Bonus 4:1",
+        "ratioA": 4.0,
+        "ratioB": 1.0,
+        "source": "NSE Corporate Actions",
+        "status": "AUTO_VERIFIED_RATIO",
+        "symbol": "FCL",
+        "type": "BONUS"
       }
     ],
     "FISCHER": [
@@ -744,6 +744,18 @@
         "status": "AUTO_VERIFIED_RATIO",
         "symbol": "KAPSTON",
         "type": "BONUS"
+      },
+      {
+        "exDate": "2026-12-10",
+        "factor": 5.0,
+        "method": "oldFaceValue/newFaceValue",
+        "newFaceValue": 1.0,
+        "oldFaceValue": 5.0,
+        "purpose": "Face Value Split (Sub-Division) - From Rs 5 /- Per Share To Re 1/- Per Share",
+        "source": "NSE Corporate Actions",
+        "status": "AUTO_VERIFIED_RATIO",
+        "symbol": "KAPSTON",
+        "type": "SPLIT"
       }
     ],
     "KILITCH": [
@@ -1014,18 +1026,6 @@
       {
         "exDate": "2025-09-26",
         "factor": 2.0,
-        "method": "(A+B)/B",
-        "purpose": "Bonus 1:1",
-        "ratioA": 1.0,
-        "ratioB": 1.0,
-        "source": "NSE Corporate Actions",
-        "status": "AUTO_VERIFIED_RATIO",
-        "symbol": "NAZARA",
-        "type": "BONUS"
-      },
-      {
-        "exDate": "2025-09-26",
-        "factor": 2.0,
         "method": "oldFaceValue/newFaceValue",
         "newFaceValue": 2.0,
         "oldFaceValue": 4.0,
@@ -1034,6 +1034,18 @@
         "status": "AUTO_VERIFIED_RATIO",
         "symbol": "NAZARA",
         "type": "SPLIT"
+      },
+      {
+        "exDate": "2025-09-26",
+        "factor": 2.0,
+        "method": "(A+B)/B",
+        "purpose": "Bonus 1:1",
+        "ratioA": 1.0,
+        "ratioB": 1.0,
+        "source": "NSE Corporate Actions",
+        "status": "AUTO_VERIFIED_RATIO",
+        "symbol": "NAZARA",
+        "type": "BONUS"
       }
     ],
     "NUVAMA": [
@@ -1348,6 +1360,20 @@
         "type": "BONUS"
       }
     ],
+    "SPAL": [
+      {
+        "exDate": "2026-12-10",
+        "factor": 5.0,
+        "method": "oldFaceValue/newFaceValue",
+        "newFaceValue": 2.0,
+        "oldFaceValue": 10.0,
+        "purpose": "Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share",
+        "source": "NSE Corporate Actions",
+        "status": "AUTO_VERIFIED_RATIO",
+        "symbol": "SPAL",
+        "type": "SPLIT"
+      }
+    ],
     "SUMEETINDS": [
       {
         "exDate": "2025-10-03",
@@ -1614,11 +1640,11 @@
     ]
   },
   "meta": {
-    "acceptedActions": 117,
-    "dashboardSymbols": 3222,
-    "downloadedRecords": 2686,
-    "fromDate": "2025-09-08",
-    "generatedAt": "2026-12-02T12:22:13.385775+00:00",
+    "acceptedActions": 119,
+    "dashboardSymbols": 3224,
+    "downloadedRecords": 2650,
+    "fromDate": "2025-09-11",
+    "generatedAt": "2026-12-04T19:31:00.645751+00:00",
     "method": "Historical raw price divided by cumulative Bonus/Split factor for actions after historical date.",
     "skippedAmbiguousActions": 3,
     "source": "NSE Corporate Actions",
@@ -1626,8 +1652,8 @@
       "BONUS",
       "SPLIT"
     ],
-    "symbolsWithAdjustments": 104,
-    "toDate": "2026-12-09",
+    "symbolsWithAdjustments": 105,
+    "toDate": "2026-12-12",
     "unsupportedAutomaticActions": [
       "DIVIDEND",
       "RIGHTS",
