@@ -1,9 +1,9 @@
 {
   "generatedFrom": "Official NSE Equity + SME security master + NSE UDiFF EOD bhavcopy",
-  "nseCount": 3224,
-  "uniqueCount": 3224,
+  "nseCount": 2641,
+  "uniqueCount": 2641,
   "eodPriceCount": 3732,
-  "matchedPriceCount": 3082,
+  "matchedPriceCount": 2629,
   "marketDate": "2026-12-04",
   "lastUpdated": "2026-12-04",
   "mode": "FREE_EOD",
@@ -31,12 +31,12 @@
     "2026-11-06",
     "2026-11-05"
   ],
-  "todayVolumeCount": 2874,
-  "deliveryVolumeCount": 2874,
-  "deliveryRatioCount": 2843,
-  "deliveryPctCount": 2874,
-  "full5DayDeliveryAverageCount": 2961,
-  "incomplete5DayDeliveryCount": 263,
+  "todayVolumeCount": 2421,
+  "deliveryVolumeCount": 2421,
+  "deliveryRatioCount": 2406,
+  "deliveryPctCount": 2421,
+  "full5DayDeliveryAverageCount": 2430,
+  "incomplete5DayDeliveryCount": 211,
   "deliveryAverageRule": "Previous 5 available stock delivery records",
   "deliveryAverageRequiredRecords": 5,
   "deliveryHistorySessionsLoaded": 20,
@@ -169,28 +169,28 @@
       },
       "details": {
         "daily": {
-          "latest": 3806.8,
-          "fastMA": 3779.55,
-          "slowMA": 3984.18,
-          "momentumPct": 4.59,
-          "rsi14": 45.99,
-          "distanceFromHighPct": -7.48
+          "latest": 3815.9,
+          "fastMA": 3780.01,
+          "slowMA": 3984.36,
+          "momentumPct": 4.84,
+          "rsi14": 46.48,
+          "distanceFromHighPct": -7.26
         },
         "weekly": {
-          "latest": 3806.8,
-          "fastMA": 3938.95,
-          "slowMA": 4204.3,
-          "momentumPct": -6.58,
-          "rsi14": 29.89,
-          "distanceFromHighPct": -13.97
+          "latest": 3815.9,
+          "fastMA": 3939.86,
+          "slowMA": 4204.6,
+          "momentumPct": -6.36,
+          "rsi14": 30.24,
+          "distanceFromHighPct": -13.76
         },
         "monthly": {
-          "latest": 3806.8,
-          "fastMA": 4024.45,
-          "slowMA": 4205.54,
-          "momentumPct": -9.07,
-          "rsi14": 47.54,
-          "distanceFromHighPct": -27.46
+          "latest": 3815.9,
+          "fastMA": 4025.97,
+          "slowMA": 4206.45,
+          "momentumPct": -8.86,
+          "rsi14": 47.67,
+          "distanceFromHighPct": -27.29
         }
       },
       "error": null
@@ -257,19 +257,19 @@
     "sme": {
       "name": "NIFTY SME Emerge",
       "type": "equity",
-      "available": true,
+      "available": false,
       "source": "Official NSE SME board dashboard breadth proxy",
       "sourceSymbol": null,
       "date": "2026-12-04",
-      "universeSize": 583,
-      "daily": 49,
+      "universeSize": 0,
+      "daily": null,
       "weekly": null,
       "monthly": null,
-      "overall": 49,
+      "overall": null,
       "dailySignal": {
-        "label": "Warning",
-        "signal": "warning",
-        "emoji": "🟡"
+        "label": "Pending",
+        "signal": "pending",
+        "emoji": "⚪"
       },
       "weeklySignal": {
         "label": "Pending",
@@ -282,30 +282,27 @@
         "emoji": "⚪"
       },
       "overallSignal": {
-        "label": "Warning",
-        "signal": "warning",
-        "emoji": "🟡"
+        "label": "Pending",
+        "signal": "pending",
+        "emoji": "⚪"
       },
       "details": {
         "daily": {
-          "method": "Dashboard universe breadth proxy",
-          "availableStocks": 562,
-          "positiveBreadthPct": 47.95,
-          "medianReturnPct": 0.0,
-          "returnStrengthScore": 50.0
+          "error": "Insufficient proxy breadth",
+          "availableStocks": 0
         },
         "weekly": {
           "error": "Insufficient proxy breadth",
-          "availableStocks": 1
+          "availableStocks": 0
         },
         "monthly": {
           "error": "Insufficient proxy breadth",
-          "availableStocks": 1
+          "availableStocks": 0
         }
       },
       "proxy": true,
       "proxyNote": "Breadth/momentum proxy from dashboard NSE stock universe; not official index historical score.",
-      "error": null
+      "error": "Insufficient proxy data"
     }
   },
   "dailyRegimeScore": 78.0,
@@ -340,5 +337,5 @@
       "0-34": "Defensive"
     }
   },
-  "marketRegimeGeneratedAt": "2026-12-04T20:01:54.704878+00:00"
+  "marketRegimeGeneratedAt": "2026-12-04T22:00:16.371021+00:00"
 }
