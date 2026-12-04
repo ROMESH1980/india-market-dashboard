@@ -17,12 +17,12 @@
     },
     "counts": {
       "symbolsScanned": 350,
-      "announcementsSeen": 11021,
-      "rawCapexMatches": 2,
-      "negativeCapexRejected": 317,
+      "announcementsSeen": 20653,
+      "rawCapexMatches": 5,
+      "negativeCapexRejected": 616,
       "rawTailwindMatches": 0,
-      "symbolsWithCandidates": 2,
-      "capexCandidates": 2,
+      "symbolsWithCandidates": 5,
+      "capexCandidates": 5,
       "tailwindCandidates": 0,
       "autoVerifiedCapex": 0,
       "fetchFailures": 0
@@ -64,6 +64,72 @@
           "details": "Capacity addition",
           "source": "https://nsearchives.nseindia.in/corporate/MARALOVER_27102026172655_Stxintimationresultsandoutcomeofboardmeeting.pdf",
           "sourceDate": "27-Oct-2026 17:27:15",
+          "matchedTerms": [
+            "capacity addition"
+          ],
+          "sourceType": "NSE_CORPORATE_ANNOUNCEMENT",
+          "candidateStatus": "REVIEW_REQUIRED",
+          "candidateBuilt": "2026-12-04"
+        }
+      ]
+    },
+    "KAJARIACER": {
+      "name": "Kajaria Ceramics Limited",
+      "board": "MAIN",
+      "capex": [
+        {
+          "type": "capex",
+          "eventClass": "CAPACITY_EXPANSION",
+          "evidenceStrength": 100,
+          "reason": "Capacity Expansion. Capacity addition",
+          "subject": "",
+          "details": "Capacity addition",
+          "source": "https://nsearchives.nseindia.in/corporate/KAJARIACER_31072026141805_OutcomeBM.pdf",
+          "sourceDate": "31-Jul-2026 14:18:48",
+          "matchedTerms": [
+            "capacity addition"
+          ],
+          "sourceType": "NSE_CORPORATE_ANNOUNCEMENT",
+          "candidateStatus": "REVIEW_REQUIRED",
+          "candidateBuilt": "2026-12-04"
+        }
+      ]
+    },
+    "HINDWAREAP": {
+      "name": "Hindware Home Innovation Limited",
+      "board": "MAIN",
+      "capex": [
+        {
+          "type": "capex",
+          "eventClass": "COMMISSIONING_OR_PRODUCTION",
+          "evidenceStrength": 90,
+          "reason": "Commissioning / Commercial Operations. Commencement of commercial production/operations",
+          "subject": "",
+          "details": "Commencement of commercial production/operations",
+          "source": "https://nsearchives.nseindia.in/corporate/SHIL_30012026150239_SEintimation_RoorkeePlantSIGNED.pdf",
+          "sourceDate": "30-Jan-2026 15:02:51",
+          "matchedTerms": [
+            "commercial production"
+          ],
+          "sourceType": "NSE_CORPORATE_ANNOUNCEMENT",
+          "candidateStatus": "REVIEW_REQUIRED",
+          "candidateBuilt": "2026-12-04"
+        }
+      ]
+    },
+    "JKCEMENT": {
+      "name": "JK Cement Limited",
+      "board": "MAIN",
+      "capex": [
+        {
+          "type": "capex",
+          "eventClass": "CAPACITY_EXPANSION",
+          "evidenceStrength": 100,
+          "reason": "Capacity Expansion. Capacity addition",
+          "subject": "",
+          "details": "Capacity addition",
+          "source": "https://nsearchives.nseindia.in/corporate/JKCEMENT_24102026145535_FinalOutcome24102026.pdf",
+          "sourceDate": "24-Oct-2026 14:55:44",
           "matchedTerms": [
             "capacity addition"
           ],
