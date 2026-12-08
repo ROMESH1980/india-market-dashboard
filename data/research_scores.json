@@ -695,6 +695,47 @@
         "capex": {}
       }
     },
+    "AJPACK": {
+      "industryGrowth1M": null,
+      "industryGrowth3M": null,
+      "industryGrowth6M": null,
+      "industryRating": null,
+      "stockMomentumRating": null,
+      "sectorGrowth1M": null,
+      "sectorGrowthSource": null,
+      "stockGrowth1M": null,
+      "stockGrowth3M": null,
+      "stockGrowth6M": null,
+      "sectorStrength": null,
+      "stockStrength1M": null,
+      "stockStrength3M": null,
+      "stockStrength6M": null,
+      "strengthBenchmark": "^CRSLDX",
+      "tailwindScore": null,
+      "macroSupport": null,
+      "valueMigration": null,
+      "futureGrowth": null,
+      "fundamentalQuality": null,
+      "capexScore": null,
+      "researchReasons": {
+        "tailwind": {},
+        "macro": {
+          "reason": "Automated Macro screening proxy unavailable: no mapped Macro-support rule for this sector/industry.",
+          "source": "methodology.html#macro",
+          "sourceDate": "2026-12-08",
+          "mode": "PENDING"
+        },
+        "valueMigration": {
+          "reason": "Automated Value Migration screening proxy is currently unavailable because required price or turnover data is missing. This is not a verified business Value Migration rating.",
+          "source": "methodology.html#value-migration",
+          "sourceDate": "2026-12-08",
+          "mode": "PENDING"
+        },
+        "futureGrowth": {},
+        "fundamentalQuality": {},
+        "capex": {}
+      }
+    },
     "AONESTEELS": {
       "industryGrowth1M": -3.3323,
       "industryGrowth3M": -8.81,
@@ -3138,7 +3179,7 @@
       "tailwindScore": 82.0,
       "macroSupport": 70,
       "valueMigration": 85.0,
-      "futureGrowth": 90.95,
+      "futureGrowth": 90.7,
       "fundamentalQuality": 84.11,
       "capexScore": 90.0,
       "researchReasons": {
@@ -3382,7 +3423,7 @@
       "tailwindScore": null,
       "macroSupport": null,
       "valueMigration": 70.12,
-      "futureGrowth": 71.01,
+      "futureGrowth": 70.99,
       "fundamentalQuality": 67.73,
       "capexScore": 90.0,
       "researchReasons": {
@@ -6252,7 +6293,7 @@
       "tailwindScore": 87.0,
       "macroSupport": 85,
       "valueMigration": 63.2,
-      "futureGrowth": 40.73,
+      "futureGrowth": 40.69,
       "fundamentalQuality": 64.11,
       "capexScore": 90.0,
       "researchReasons": {
@@ -10669,7 +10710,7 @@
       "tailwindScore": 78.0,
       "macroSupport": 70,
       "valueMigration": 63.85,
-      "futureGrowth": 83.7,
+      "futureGrowth": 83.79,
       "fundamentalQuality": 66.88,
       "capexScore": 50.0,
       "researchReasons": {
@@ -12664,7 +12705,7 @@
       "tailwindScore": 78.0,
       "macroSupport": 70,
       "valueMigration": 60.01,
-      "futureGrowth": 72.58,
+      "futureGrowth": 72.71,
       "fundamentalQuality": 70.11,
       "capexScore": 50.0,
       "researchReasons": {
@@ -17625,7 +17666,7 @@
           "mode": "AUTOMATED"
         },
         "capex": {
-          "reason": "Automated screening proxy unavailable: capital expenditure data not available.",
+          "reason": "Automated financial-data refresh failed: Too Many Requests. Rate limited. Try after a while.",
           "source": "methodology.html#capex",
           "sourceDate": "2026-12-08",
           "mode": "AUTOMATED"
@@ -23474,7 +23515,7 @@
           "mode": "AUTOMATED_PROXY"
         },
         "futureGrowth": {
-          "reason": "Automated screening proxy unavailable: insufficient growth data.",
+          "reason": "Automated financial-data refresh failed: Too Many Requests. Rate limited. Try after a while.",
           "source": "methodology.html#future-growth",
           "sourceDate": "2026-12-08",
           "mode": "AUTOMATED"
@@ -25712,7 +25753,7 @@
           "mode": "AUTOMATED_PROXY"
         },
         "futureGrowth": {
-          "reason": "Automated screening proxy unavailable: insufficient growth data.",
+          "reason": "Automated financial-data refresh failed: Too Many Requests. Rate limited. Try after a while.",
           "source": "methodology.html#future-growth",
           "sourceDate": "2026-12-08",
           "mode": "AUTOMATED"
@@ -26965,7 +27006,7 @@
           "mode": "AUTOMATED"
         },
         "capex": {
-          "reason": "Automated screening proxy unavailable: capital expenditure data not available.",
+          "reason": "Automated financial-data refresh failed: Too Many Requests. Rate limited. Try after a while.",
           "source": "methodology.html#capex",
           "sourceDate": "2026-12-08",
           "mode": "AUTOMATED"
@@ -29660,7 +29701,7 @@
           "mode": "AUTOMATED_PROXY"
         },
         "futureGrowth": {
-          "reason": "Automated screening proxy unavailable: insufficient growth data.",
+          "reason": "Automated financial-data refresh failed: Too Many Requests. Rate limited. Try after a while.",
           "source": "methodology.html#future-growth",
           "sourceDate": "2026-12-08",
           "mode": "AUTOMATED"
@@ -31268,7 +31309,7 @@
           "mode": "AUTOMATED_PROXY"
         },
         "futureGrowth": {
-          "reason": "Automated screening proxy unavailable: insufficient growth data.",
+          "reason": "Automated financial-data refresh failed: Too Many Requests. Rate limited. Try after a while.",
           "source": "methodology.html#future-growth",
           "sourceDate": "2026-12-08",
           "mode": "AUTOMATED"
@@ -36837,7 +36878,7 @@
           "mode": "AUTOMATED"
         },
         "capex": {
-          "reason": "Automated screening proxy unavailable: capital expenditure data not available.",
+          "reason": "Automated financial-data refresh failed: Too Many Requests. Rate limited. Try after a while.",
           "source": "methodology.html#capex",
           "sourceDate": "2026-12-08",
           "mode": "AUTOMATED"
@@ -42342,7 +42383,7 @@
           "mode": "AUTOMATED_PROXY"
         },
         "futureGrowth": {
-          "reason": "Automated screening proxy unavailable: insufficient growth data.",
+          "reason": "Automated financial-data refresh failed: Too Many Requests. Rate limited. Try after a while.",
           "source": "methodology.html#future-growth",
           "sourceDate": "2026-12-08",
           "mode": "AUTOMATED"
@@ -45131,7 +45172,7 @@
           "mode": "AUTOMATED_PROXY"
         },
         "futureGrowth": {
-          "reason": "Automated screening proxy unavailable: insufficient growth data.",
+          "reason": "Automated financial-data refresh failed: Too Many Requests. Rate limited. Try after a while.",
           "source": "methodology.html#future-growth",
           "sourceDate": "2026-12-08",
           "mode": "AUTOMATED"
@@ -45143,7 +45184,7 @@
           "mode": "AUTOMATED"
         },
         "capex": {
-          "reason": "Automated screening proxy unavailable: capital expenditure data not available.",
+          "reason": "Automated financial-data refresh failed: Too Many Requests. Rate limited. Try after a while.",
           "source": "methodology.html#capex",
           "sourceDate": "2026-12-08",
           "mode": "AUTOMATED"
@@ -137944,47 +137985,6 @@
           "sourceDate": "2026-09-18",
           "mode": "AUTOMATED"
         }
-      }
-    },
-    "SECL": {
-      "industryGrowth1M": null,
-      "industryGrowth3M": null,
-      "industryGrowth6M": null,
-      "industryRating": null,
-      "stockMomentumRating": null,
-      "sectorGrowth1M": null,
-      "sectorGrowthSource": null,
-      "stockGrowth1M": null,
-      "stockGrowth3M": null,
-      "stockGrowth6M": null,
-      "sectorStrength": null,
-      "stockStrength1M": null,
-      "stockStrength3M": null,
-      "stockStrength6M": null,
-      "strengthBenchmark": "^CRSLDX",
-      "tailwindScore": null,
-      "macroSupport": null,
-      "valueMigration": null,
-      "futureGrowth": null,
-      "fundamentalQuality": null,
-      "capexScore": null,
-      "researchReasons": {
-        "tailwind": {},
-        "macro": {
-          "reason": "Automated Macro screening proxy unavailable: no mapped Macro-support rule for this sector/industry.",
-          "source": "methodology.html#macro",
-          "sourceDate": "2026-12-08",
-          "mode": "PENDING"
-        },
-        "valueMigration": {
-          "reason": "Automated Value Migration screening proxy is currently unavailable because required price or turnover data is missing. This is not a verified business Value Migration rating.",
-          "source": "methodology.html#value-migration",
-          "sourceDate": "2026-12-08",
-          "mode": "PENDING"
-        },
-        "futureGrowth": {},
-        "fundamentalQuality": {},
-        "capex": {}
       }
     },
     "SALASAR": {

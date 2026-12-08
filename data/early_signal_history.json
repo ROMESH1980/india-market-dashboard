@@ -889301,8 +889301,19 @@
           "rsImproving": null
         }
       ]
+    },
+    "AJPACK": {
+      "observations": [
+        {
+          "date": "2026-12-07",
+          "rsRating": null,
+          "stage": "No Early Signal",
+          "above50DMA": null,
+          "rsImproving": null
+        }
+      ]
     }
   },
   "lastMarketDate": "2026-12-07",
-  "updatedAt": "2026-12-08T01:00:06.769888+00:00"
+  "updatedAt": "2026-12-08T03:38:32.535380+00:00"
 }

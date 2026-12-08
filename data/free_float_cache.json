@@ -43634,5 +43634,11 @@
     "reason": "API: equities: HTTP 403 | sme: HTTP 403",
     "cachedAt": "2026-12-08T00:14:44+00:00",
     "freeFloatEstimated": false
+  },
+  "AJPACK": {
+    "status": "PENDING",
+    "reason": "No NSE shareholding filing returned",
+    "cachedAt": "2026-12-08T03:27:00+00:00",
+    "freeFloatEstimated": false
   }
 }
