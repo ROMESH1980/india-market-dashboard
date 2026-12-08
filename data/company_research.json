@@ -38466,7 +38466,7 @@
         "fundamentalQuality": "AUTOMATED",
         "capex": "AUTOMATED"
       },
-      "financialDataRefresh": "OK"
+      "financialDataRefresh": "PARTIAL_OR_UNAVAILABLE"
     },
     "DYNAMATECH": {
       "tailwindScore": 70.0,
@@ -38505,7 +38505,7 @@
         "fundamentalQuality": "AUTOMATED",
         "capex": "AUTOMATED"
       },
-      "financialDataRefresh": "OK"
+      "financialDataRefresh": "PARTIAL_OR_UNAVAILABLE"
     },
     "DSSL": {
       "tailwindScore": 75.0,
@@ -38544,7 +38544,7 @@
         "fundamentalQuality": "AUTOMATED",
         "capex": "AUTOMATED"
       },
-      "financialDataRefresh": "OK"
+      "financialDataRefresh": "PARTIAL_OR_UNAVAILABLE"
     },
     "DYNPRO": {
       "tailwindScore": 76.0,
@@ -38583,7 +38583,7 @@
         "fundamentalQuality": "AUTOMATED",
         "capex": "AUTOMATED"
       },
-      "financialDataRefresh": "OK"
+      "financialDataRefresh": "PARTIAL_OR_UNAVAILABLE"
     },
     "E2E": {
       "tailwindScore": 87.0,
@@ -38622,7 +38622,7 @@
         "fundamentalQuality": "AUTOMATED",
         "capex": "VERIFIED"
       },
-      "financialDataRefresh": "OK"
+      "financialDataRefresh": "PARTIAL_OR_UNAVAILABLE"
     },
     "EASTWEST": {
       "tailwindScore": 80.0,
@@ -38700,7 +38700,7 @@
         "fundamentalQuality": "AUTOMATED",
         "capex": "AUTOMATED"
       },
-      "financialDataRefresh": "OK"
+      "financialDataRefresh": "PARTIAL_OR_UNAVAILABLE"
     },
     "EASTSILK": {
       "tailwindScore": 70.0,
@@ -45770,25 +45770,25 @@
         "tailwind": {
           "reason": "Automated screening proxy: income growth, premiumisation and consumption expansion provide long-term support.",
           "source": "methodology.html#tailwind",
-          "sourceDate": "2026-12-04",
+          "sourceDate": "2026-12-08",
           "mode": "AUTOMATED"
         },
         "futureGrowth": {
           "reason": "Automated screening proxy based on revenue growth 20.3%, earnings growth -50.7%, quarterly earnings growth -50.7%.",
           "source": "methodology.html#future-growth",
-          "sourceDate": "2026-12-02",
+          "sourceDate": "2026-12-08",
           "mode": "AUTOMATED"
         },
         "fundamentalQuality": {
           "reason": "Automated screening proxy based on ROE -5.8%, profit margin -6.5%, operating margin -5.9%, debt/equity 27.7, current ratio 2.36, positive free cash flow, positive operating cash flow.",
           "source": "methodology.html#fundamental",
-          "sourceDate": "2026-12-02",
+          "sourceDate": "2026-12-08",
           "mode": "AUTOMATED"
         },
         "capex": {
           "reason": "Automated screening proxy: CAPEX detected, but positive operating cash flow was unavailable for comparison.",
           "source": "methodology.html#capex",
-          "sourceDate": "2026-12-02",
+          "sourceDate": "2026-12-08",
           "mode": "AUTOMATED"
         }
       },
@@ -45798,7 +45798,7 @@
         "fundamentalQuality": "AUTOMATED",
         "capex": "AUTOMATED"
       },
-      "financialDataRefresh": "PARTIAL_OR_UNAVAILABLE"
+      "financialDataRefresh": "OK"
     },
     "GNRL": {
       "tailwindScore": 58.0,
