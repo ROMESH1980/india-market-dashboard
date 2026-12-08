@@ -16360,11 +16360,16 @@
     "source": "Unavailable"
   },
   "MATANGI": {
+    "sector": "Consumer Cyclical",
+    "industry": "Auto Parts",
+    "source": "Yahoo Finance"
+  },
+  "RAJCC": {
     "sector": "Unclassified",
     "industry": "Unclassified",
     "source": "Unavailable"
   },
-  "RAJCC": {
+  "AJPACK": {
     "sector": "Unclassified",
     "industry": "Unclassified",
     "source": "Unavailable"
