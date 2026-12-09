@@ -5,7 +5,7 @@
   "eodPriceCount": 3751,
   "matchedPriceCount": 3101,
   "marketDate": "2026-12-08",
-  "lastUpdated": "2026-12-08",
+  "lastUpdated": "2026-12-09",
   "mode": "FREE_EOD",
   "note": "NSE-only dashboard.",
   "deliveryDate": "2026-12-08",
@@ -141,7 +141,7 @@
       "available": true,
       "source": "Yahoo Finance",
       "sourceSymbol": "GC=F",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "historyRows": 1258,
       "daily": 57,
       "weekly": 8,
@@ -169,28 +169,28 @@
       },
       "details": {
         "daily": {
-          "latest": 3783.6,
-          "fastMA": 3747.33,
-          "slowMA": 3965.29,
-          "momentumPct": 4.3,
-          "rsi14": 45.65,
-          "distanceFromHighPct": -6.12
+          "latest": 3792.6,
+          "fastMA": 3747.78,
+          "slowMA": 3965.47,
+          "momentumPct": 4.55,
+          "rsi14": 46.16,
+          "distanceFromHighPct": -5.9
         },
         "weekly": {
-          "latest": 3783.6,
-          "fastMA": 3898.73,
-          "slowMA": 4177.57,
-          "momentumPct": -2.64,
-          "rsi14": 29.87,
-          "distanceFromHighPct": -14.49
+          "latest": 3792.6,
+          "fastMA": 3899.63,
+          "slowMA": 4177.87,
+          "momentumPct": -2.41,
+          "rsi14": 30.24,
+          "distanceFromHighPct": -14.29
         },
         "monthly": {
-          "latest": 3783.6,
-          "fastMA": 4020.58,
-          "slowMA": 4203.22,
-          "momentumPct": -9.63,
-          "rsi14": 47.23,
-          "distanceFromHighPct": -27.9
+          "latest": 3792.6,
+          "fastMA": 4022.08,
+          "slowMA": 4204.12,
+          "momentumPct": -9.41,
+          "rsi14": 47.35,
+          "distanceFromHighPct": -27.73
         }
       },
       "error": null
@@ -340,5 +340,5 @@
       "0-34": "Defensive"
     }
   },
-  "marketRegimeGeneratedAt": "2026-12-08T22:46:33.709019+00:00"
+  "marketRegimeGeneratedAt": "2026-12-09T00:44:15.349914+00:00"
 }
