@@ -16355,9 +16355,9 @@
     "source": "Unavailable"
   },
   "BAJAJNIV": {
-    "sector": "Unclassified",
-    "industry": "Unclassified",
-    "source": "Unavailable"
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "source": "Yahoo Finance"
   },
   "MATANGI": {
     "sector": "Consumer Cyclical",
@@ -16365,9 +16365,9 @@
     "source": "Yahoo Finance"
   },
   "RAJCC": {
-    "sector": "Unclassified",
-    "industry": "Unclassified",
-    "source": "Unavailable"
+    "sector": "Consumer Defensive",
+    "industry": "Packaged Foods",
+    "source": "Yahoo Finance"
   },
   "AJPACK": {
     "sector": "Unclassified",
@@ -16375,13 +16375,13 @@
     "source": "Unavailable"
   },
   "MONOMARK": {
-    "sector": "Unclassified",
-    "industry": "Unclassified",
-    "source": "Unavailable"
+    "sector": "Industrials",
+    "industry": "Metal Fabrication",
+    "source": "Yahoo Finance"
   },
   "SWARA": {
-    "sector": "Unclassified",
-    "industry": "Unclassified",
-    "source": "Unavailable"
+    "sector": "Consumer Defensive",
+    "industry": "Household & Personal Products",
+    "source": "Yahoo Finance"
   }
 }
