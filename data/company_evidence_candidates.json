@@ -17,9 +17,9 @@
     },
     "counts": {
       "symbolsScanned": 350,
-      "announcementsSeen": 8103,
+      "announcementsSeen": 13504,
       "rawCapexMatches": 5,
-      "negativeCapexRejected": 255,
+      "negativeCapexRejected": 400,
       "rawTailwindMatches": 0,
       "symbolsWithCandidates": 1,
       "capexCandidates": 1,
