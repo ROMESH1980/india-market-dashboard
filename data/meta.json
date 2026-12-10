@@ -1,9 +1,9 @@
 {
   "generatedFrom": "Official NSE Equity + SME security master + NSE UDiFF EOD bhavcopy",
-  "nseCount": 3230,
-  "uniqueCount": 3230,
+  "nseCount": 3229,
+  "uniqueCount": 3229,
   "eodPriceCount": 3755,
-  "matchedPriceCount": 3098,
+  "matchedPriceCount": 3095,
   "marketDate": "2026-12-09",
   "lastUpdated": "2026-12-10",
   "mode": "FREE_EOD",
@@ -31,12 +31,12 @@
     "2026-11-12",
     "2026-11-11"
   ],
-  "todayVolumeCount": 2903,
-  "deliveryVolumeCount": 2903,
-  "deliveryRatioCount": 2869,
-  "deliveryPctCount": 2903,
-  "full5DayDeliveryAverageCount": 2970,
-  "incomplete5DayDeliveryCount": 260,
+  "todayVolumeCount": 2900,
+  "deliveryVolumeCount": 2900,
+  "deliveryRatioCount": 2866,
+  "deliveryPctCount": 2900,
+  "full5DayDeliveryAverageCount": 2967,
+  "incomplete5DayDeliveryCount": 262,
   "deliveryAverageRule": "Previous 5 available stock delivery records",
   "deliveryAverageRequiredRecords": 5,
   "deliveryHistorySessionsLoaded": 20,
@@ -48,8 +48,8 @@
       "available": true,
       "source": "Yahoo Finance",
       "sourceSymbol": "^NSEI",
-      "date": "2026-12-08",
-      "historyRows": 1234,
+      "date": "2026-12-10",
+      "historyRows": 1235,
       "daily": 85,
       "weekly": 95,
       "monthly": 95,
@@ -76,28 +76,28 @@
       },
       "details": {
         "daily": {
-          "latest": 25935.35,
-          "fastMA": 25577.15,
-          "slowMA": 24015.66,
-          "momentumPct": 0.16,
-          "rsi14": 58.23,
-          "distanceFromHighPct": -0.82
+          "latest": 25873.35,
+          "fastMA": 25654.0,
+          "slowMA": 24128.32,
+          "momentumPct": 0.88,
+          "rsi14": 55.98,
+          "distanceFromHighPct": -1.06
         },
         "weekly": {
-          "latest": 25935.35,
-          "fastMA": 24453.64,
-          "slowMA": 24046.47,
-          "momentumPct": 3.15,
-          "rsi14": 65.75,
+          "latest": 25873.35,
+          "fastMA": 24447.44,
+          "slowMA": 24044.41,
+          "momentumPct": 2.9,
+          "rsi14": 65.42,
           "distanceFromHighPct": 0.0
         },
         "monthly": {
-          "latest": 25935.35,
-          "fastMA": 24370.57,
-          "slowMA": 23996.59,
-          "momentumPct": 14.65,
-          "rsi14": 50.83,
-          "distanceFromHighPct": -0.82
+          "latest": 25873.35,
+          "fastMA": 24360.24,
+          "slowMA": 23990.39,
+          "momentumPct": 14.38,
+          "rsi14": 50.59,
+          "distanceFromHighPct": -1.06
         }
       },
       "error": null
@@ -141,8 +141,8 @@
       "available": true,
       "source": "Yahoo Finance",
       "sourceSymbol": "GC=F",
-      "date": "2026-12-10",
-      "historyRows": 1258,
+      "date": "2026-12-09",
+      "historyRows": 1257,
       "daily": 62,
       "weekly": 8,
       "monthly": 5,
@@ -169,28 +169,28 @@
       },
       "details": {
         "daily": {
-          "latest": 3794.1,
-          "fastMA": 3736.2,
-          "slowMA": 3957.84,
-          "momentumPct": 3.11,
-          "rsi14": 53.19,
-          "distanceFromHighPct": -5.16
+          "latest": 3801.8,
+          "fastMA": 3736.58,
+          "slowMA": 3958.0,
+          "momentumPct": 3.32,
+          "rsi14": 53.65,
+          "distanceFromHighPct": -4.97
         },
         "weekly": {
-          "latest": 3794.1,
-          "fastMA": 3899.78,
-          "slowMA": 4177.92,
-          "momentumPct": -2.37,
-          "rsi14": 30.3,
-          "distanceFromHighPct": -14.26
+          "latest": 3801.8,
+          "fastMA": 3900.55,
+          "slowMA": 4178.18,
+          "momentumPct": -2.17,
+          "rsi14": 30.6,
+          "distanceFromHighPct": -14.08
         },
         "monthly": {
-          "latest": 3794.1,
-          "fastMA": 4022.33,
-          "slowMA": 4204.27,
-          "momentumPct": -9.38,
-          "rsi14": 47.37,
-          "distanceFromHighPct": -27.7
+          "latest": 3801.8,
+          "fastMA": 4023.62,
+          "slowMA": 4205.04,
+          "momentumPct": -9.19,
+          "rsi14": 47.48,
+          "distanceFromHighPct": -27.56
         }
       },
       "error": null
@@ -261,7 +261,7 @@
       "source": "Official NSE SME board dashboard breadth proxy",
       "sourceSymbol": null,
       "date": "2026-12-09",
-      "universeSize": 584,
+      "universeSize": 583,
       "daily": 48,
       "weekly": null,
       "monthly": null,
@@ -289,8 +289,8 @@
       "details": {
         "daily": {
           "method": "Dashboard universe breadth proxy",
-          "availableStocks": 530,
-          "positiveBreadthPct": 46.98,
+          "availableStocks": 529,
+          "positiveBreadthPct": 47.07,
           "medianReturnPct": 0.0,
           "returnStrengthScore": 50.0
         },
@@ -340,5 +340,5 @@
       "0-34": "Defensive"
     }
   },
-  "marketRegimeGeneratedAt": "2026-12-10T01:52:10.906343+00:00"
+  "marketRegimeGeneratedAt": "2026-12-10T05:03:57.049437+00:00"
 }
