@@ -16393,5 +16393,35 @@
     "sector": "Unclassified",
     "industry": "Unclassified",
     "source": "Unavailable"
+  },
+  "INTEGRIS": {
+    "sector": "Healthcare",
+    "industry": "Medical Devices",
+    "source": "Yahoo Finance"
+  },
+  "TRAVELPLUS": {
+    "sector": "Consumer Cyclical",
+    "industry": "Travel Services",
+    "source": "Yahoo Finance"
+  },
+  "SBTAPES": {
+    "sector": "Unclassified",
+    "industry": "Unclassified",
+    "source": "Unavailable"
+  },
+  "SINGLON": {
+    "sector": "Unclassified",
+    "industry": "Unclassified",
+    "source": "Unavailable"
+  },
+  "TIERAMET": {
+    "sector": "Unclassified",
+    "industry": "Unclassified",
+    "source": "Unavailable"
+  },
+  "TMCINDIA": {
+    "sector": "Unclassified",
+    "industry": "Unclassified",
+    "source": "Unavailable"
   }
 }
