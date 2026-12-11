@@ -76,28 +76,28 @@
       },
       "details": {
         "daily": {
-          "latest": 25673.0,
-          "fastMA": 25664.99,
-          "slowMA": 24183.1,
-          "momentumPct": -0.1,
-          "rsi14": 47.81,
-          "distanceFromHighPct": -1.83
+          "latest": 25682.2,
+          "fastMA": 25665.45,
+          "slowMA": 24183.28,
+          "momentumPct": -0.06,
+          "rsi14": 47.96,
+          "distanceFromHighPct": -1.79
         },
         "weekly": {
-          "latest": 25673.0,
-          "fastMA": 24427.4,
-          "slowMA": 24037.73,
-          "momentumPct": 2.1,
-          "rsi14": 64.18,
-          "distanceFromHighPct": -0.49
+          "latest": 25682.2,
+          "fastMA": 24428.32,
+          "slowMA": 24038.03,
+          "momentumPct": 2.14,
+          "rsi14": 64.28,
+          "distanceFromHighPct": -0.46
         },
         "monthly": {
-          "latest": 25673.0,
-          "fastMA": 24326.85,
-          "slowMA": 23970.36,
-          "momentumPct": 13.49,
-          "rsi14": 49.81,
-          "distanceFromHighPct": -1.83
+          "latest": 25682.2,
+          "fastMA": 24328.38,
+          "slowMA": 23971.28,
+          "momentumPct": 13.54,
+          "rsi14": 49.85,
+          "distanceFromHighPct": -1.79
         }
       },
       "error": null
@@ -143,10 +143,10 @@
       "sourceSymbol": "GC=F",
       "date": "2026-12-11",
       "historyRows": 1259,
-      "daily": 22,
+      "daily": 30,
       "weekly": 0,
       "monthly": 5,
-      "overall": 7,
+      "overall": 8,
       "dailySignal": {
         "label": "Defensive Weak",
         "signal": "defensive",
@@ -169,28 +169,28 @@
       },
       "details": {
         "daily": {
-          "latest": 3666.7,
-          "fastMA": 3712.92,
-          "slowMA": 3938.47,
-          "momentumPct": -3.08,
-          "rsi14": 60.38,
-          "distanceFromHighPct": -5.65
+          "latest": 3675.3,
+          "fastMA": 3713.35,
+          "slowMA": 3938.64,
+          "momentumPct": -2.85,
+          "rsi14": 61.1,
+          "distanceFromHighPct": -5.43
         },
         "weekly": {
-          "latest": 3666.7,
-          "fastMA": 3887.04,
-          "slowMA": 4173.68,
-          "momentumPct": -5.65,
-          "rsi14": 27.96,
-          "distanceFromHighPct": -17.13
+          "latest": 3675.3,
+          "fastMA": 3887.9,
+          "slowMA": 4173.96,
+          "momentumPct": -5.43,
+          "rsi14": 28.1,
+          "distanceFromHighPct": -16.94
         },
         "monthly": {
-          "latest": 3666.7,
-          "fastMA": 4001.1,
-          "slowMA": 4191.53,
-          "momentumPct": -12.42,
-          "rsi14": 45.57,
-          "distanceFromHighPct": -30.13
+          "latest": 3675.3,
+          "fastMA": 4002.53,
+          "slowMA": 4192.39,
+          "momentumPct": -12.21,
+          "rsi14": 45.69,
+          "distanceFromHighPct": -29.97
         }
       },
       "error": null
@@ -204,9 +204,9 @@
       "date": "2026-12-10",
       "universeSize": 100,
       "daily": 31,
-      "weekly": 73,
-      "monthly": 64,
-      "overall": 60,
+      "weekly": 68,
+      "monthly": 62,
+      "overall": 58,
       "dailySignal": {
         "label": "G-Sec / Gold / Cash",
         "signal": "defensive",
@@ -238,16 +238,16 @@
         "weekly": {
           "method": "Dashboard universe breadth proxy",
           "availableStocks": 100,
-          "positiveBreadthPct": 70.0,
-          "medianReturnPct": 5.55,
-          "returnStrengthScore": 77.76
+          "positiveBreadthPct": 66.0,
+          "medianReturnPct": 4.23,
+          "returnStrengthScore": 71.14
         },
         "monthly": {
           "method": "Dashboard universe breadth proxy",
           "availableStocks": 100,
-          "positiveBreadthPct": 60.0,
-          "medianReturnPct": 7.58,
-          "returnStrengthScore": 68.96
+          "positiveBreadthPct": 59.0,
+          "medianReturnPct": 7.05,
+          "returnStrengthScore": 67.63
         }
       },
       "proxy": true,
@@ -340,5 +340,5 @@
       "0-34": "Defensive"
     }
   },
-  "marketRegimeGeneratedAt": "2026-12-11T03:58:16.798761+00:00"
+  "marketRegimeGeneratedAt": "2026-12-11T04:54:15.598918+00:00"
 }
