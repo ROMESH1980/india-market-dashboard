@@ -1,7 +1,7 @@
 {
   "_meta": {
     "description": "NSE corporate-announcement evidence candidates for Big Move Scanner.",
-    "updated": "2026-12-11",
+    "updated": "2026-12-12",
     "status": "AUTO_VERIFY_STRICT",
     "lookbackDays": 365,
     "maxSymbolsPerRun": 350,
@@ -17,12 +17,12 @@
     },
     "counts": {
       "symbolsScanned": 350,
-      "announcementsSeen": 11904,
-      "rawCapexMatches": 2,
-      "negativeCapexRejected": 361,
+      "announcementsSeen": 10839,
+      "rawCapexMatches": 4,
+      "negativeCapexRejected": 370,
       "rawTailwindMatches": 0,
-      "symbolsWithCandidates": 2,
-      "capexCandidates": 2,
+      "symbolsWithCandidates": 3,
+      "capexCandidates": 3,
       "tailwindCandidates": 0,
       "autoVerifiedCapex": 0,
       "fetchFailures": 0
@@ -47,29 +47,51 @@
           ],
           "sourceType": "NSE_CORPORATE_ANNOUNCEMENT",
           "candidateStatus": "REVIEW_REQUIRED",
-          "candidateBuilt": "2026-12-11"
+          "candidateBuilt": "2026-12-12"
         }
       ]
     },
-    "ALLTIME": {
-      "name": "All Time Plastics Limited",
+    "APOLLOTYRE": {
+      "name": "Apollo Tyres Limited",
       "board": "MAIN",
       "capex": [
         {
           "type": "capex",
-          "eventClass": "COMMISSIONING_OR_PRODUCTION",
-          "evidenceStrength": 90,
-          "reason": "Commissioning / Commercial Operations. Commencement of commercial production/operations",
+          "eventClass": "CAPACITY_EXPANSION",
+          "evidenceStrength": 100,
+          "reason": "Capacity Expansion. Capacity addition",
           "subject": "",
-          "details": "Commencement of commercial production/operations",
-          "source": "https://nsearchives.nseindia.in/corporate/ALLTIMEPLASTICSLIMITED_16112026133245_Intimation.pdf",
-          "sourceDate": "16-Nov-2026 13:32:58",
+          "details": "Capacity addition",
+          "source": "https://nsearchives.nseindia.in/corporate/APOLLOTYRE1_04022026184810_OUTCOME04022026.pdf",
+          "sourceDate": "04-Feb-2026 18:48:46",
           "matchedTerms": [
-            "commercial production"
+            "capacity addition"
           ],
           "sourceType": "NSE_CORPORATE_ANNOUNCEMENT",
           "candidateStatus": "REVIEW_REQUIRED",
-          "candidateBuilt": "2026-12-11"
+          "candidateBuilt": "2026-12-12"
+        }
+      ]
+    },
+    "CEATLTD": {
+      "name": "CEAT Limited",
+      "board": "MAIN",
+      "capex": [
+        {
+          "type": "capex",
+          "eventClass": "CAPACITY_EXPANSION",
+          "evidenceStrength": 100,
+          "reason": "Capacity Expansion. Capacity addition",
+          "subject": "",
+          "details": "Capacity addition",
+          "source": "https://nsearchives.nseindia.in/corporate/CEATLTD_16072026194702_BMOutcomeDraftJuly162026signed725.pdf",
+          "sourceDate": "16-Jul-2026 19:47:34",
+          "matchedTerms": [
+            "capacity addition"
+          ],
+          "sourceType": "NSE_CORPORATE_ANNOUNCEMENT",
+          "candidateStatus": "REVIEW_REQUIRED",
+          "candidateBuilt": "2026-12-12"
         }
       ]
     }
