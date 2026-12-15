@@ -16423,5 +16423,35 @@
     "sector": "Industrials",
     "industry": "Electrical Equipment & Parts",
     "source": "Yahoo Finance"
+  },
+  "GUJVICTORY": {
+    "sector": "Basic Materials",
+    "industry": "Copper",
+    "source": "Yahoo Finance"
+  },
+  "MILEGEARS": {
+    "sector": "Consumer Cyclical",
+    "industry": "Auto Parts",
+    "source": "Yahoo Finance"
+  },
+  "MEHTAHITEC": {
+    "sector": "Industrials",
+    "industry": "Specialty Industrial Machinery",
+    "source": "Yahoo Finance"
+  },
+  "SFABTECH": {
+    "sector": "Unclassified",
+    "industry": "Unclassified",
+    "source": "Unavailable"
+  },
+  "TANFACIND": {
+    "sector": "Unclassified",
+    "industry": "Unclassified",
+    "source": "Unavailable"
+  },
+  "YOGIRAJ": {
+    "sector": "Unclassified",
+    "industry": "Unclassified",
+    "source": "Unavailable"
   }
 }
