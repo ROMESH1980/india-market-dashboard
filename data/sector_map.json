@@ -16390,9 +16390,9 @@
     "source": "Yahoo Finance"
   },
   "SKCIL": {
-    "sector": "Unclassified",
-    "industry": "Unclassified",
-    "source": "Unavailable"
+    "sector": "Basic Materials",
+    "industry": "Building Materials",
+    "source": "Yahoo Finance"
   },
   "INTEGRIS": {
     "sector": "Healthcare",
@@ -16415,13 +16415,13 @@
     "source": "Unavailable"
   },
   "TIERAMET": {
-    "sector": "Unclassified",
-    "industry": "Unclassified",
-    "source": "Unavailable"
+    "sector": "Basic Materials",
+    "industry": "Copper",
+    "source": "Yahoo Finance"
   },
   "TMCINDIA": {
-    "sector": "Unclassified",
-    "industry": "Unclassified",
-    "source": "Unavailable"
+    "sector": "Industrials",
+    "industry": "Electrical Equipment & Parts",
+    "source": "Yahoo Finance"
   }
 }
