@@ -16453,5 +16453,25 @@
     "sector": "Unclassified",
     "industry": "Unclassified",
     "source": "Unavailable"
+  },
+  "INCRDFIN": {
+    "sector": "Financial Services",
+    "industry": "Credit Services",
+    "source": "Yahoo Finance"
+  },
+  "VERITASFIN": {
+    "sector": "Financial Services",
+    "industry": "Credit Services",
+    "source": "Yahoo Finance"
+  },
+  "ACOL": {
+    "sector": "Unclassified",
+    "industry": "Unclassified",
+    "source": "Unavailable"
+  },
+  "ARCOTECH": {
+    "sector": "Unclassified",
+    "industry": "Unclassified",
+    "source": "Unavailable"
   }
 }

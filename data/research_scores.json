@@ -185,7 +185,7 @@
       "tailwindScore": 78.0,
       "macroSupport": 70,
       "valueMigration": 61.82,
-      "futureGrowth": 53.75,
+      "futureGrowth": 53.65,
       "fundamentalQuality": 60.37,
       "capexScore": 90.0,
       "researchReasons": {
@@ -490,7 +490,7 @@
       "tailwindScore": 78.0,
       "macroSupport": 70,
       "valueMigration": 45.54,
-      "futureGrowth": 34.7,
+      "futureGrowth": 34.67,
       "fundamentalQuality": 69.3,
       "capexScore": 50.0,
       "researchReasons": {
@@ -1366,7 +1366,7 @@
       "tailwindScore": 82.0,
       "macroSupport": 70,
       "valueMigration": 51.51,
-      "futureGrowth": 86.97,
+      "futureGrowth": 86.77,
       "fundamentalQuality": 64.12,
       "capexScore": 90.0,
       "researchReasons": {
@@ -3484,7 +3484,7 @@
       "tailwindScore": 90.0,
       "macroSupport": 90,
       "valueMigration": 73.04,
-      "futureGrowth": 85.42,
+      "futureGrowth": 85.52,
       "fundamentalQuality": 72.32,
       "capexScore": 90.0,
       "researchReasons": {
@@ -16085,7 +16085,7 @@
       "tailwindScore": 70.0,
       "macroSupport": 60,
       "valueMigration": 61.6,
-      "futureGrowth": 85.41,
+      "futureGrowth": 85.44,
       "fundamentalQuality": 61.36,
       "capexScore": 90.0,
       "researchReasons": {
@@ -16614,7 +16614,7 @@
       "tailwindScore": 88.0,
       "macroSupport": 85,
       "valueMigration": 63.69,
-      "futureGrowth": 58.92,
+      "futureGrowth": 58.91,
       "fundamentalQuality": 67.74,
       "capexScore": 80.0,
       "researchReasons": {
@@ -71937,34 +71937,39 @@
       }
     },
     "INCRDFIN": {
-      "industryGrowth1M": null,
-      "industryGrowth3M": null,
-      "industryGrowth6M": null,
-      "industryRating": null,
+      "industryGrowth1M": -6.5217,
+      "industryGrowth3M": -11.075,
+      "industryGrowth6M": -5.97,
+      "industryRating": 39,
       "stockMomentumRating": null,
-      "sectorGrowth1M": null,
-      "sectorGrowthSource": null,
+      "sectorGrowth1M": -3.9662,
+      "sectorGrowthSource": "SECTOR_STOCK_MEDIAN",
       "stockGrowth1M": null,
       "stockGrowth3M": null,
       "stockGrowth6M": null,
-      "sectorStrength": null,
+      "sectorStrength": 44.83,
       "stockStrength1M": null,
       "stockStrength3M": null,
       "stockStrength6M": null,
-      "strengthBenchmark": "^CRSLDX",
-      "tailwindScore": null,
-      "macroSupport": null,
+      "strengthBenchmark": "^CNXFINANCE",
+      "tailwindScore": 78.0,
+      "macroSupport": 70,
       "valueMigration": null,
       "futureGrowth": null,
       "fundamentalQuality": null,
       "capexScore": null,
       "researchReasons": {
-        "tailwind": {},
+        "tailwind": {
+          "reason": "Automated screening proxy: financialisation, credit penetration and formalisation support long-term sector growth.",
+          "source": "methodology.html#tailwind",
+          "sourceDate": "2026-12-16",
+          "mode": "AUTOMATED"
+        },
         "macro": {
-          "reason": "Automated Macro screening proxy unavailable: no mapped Macro-support rule for this sector/industry.",
+          "reason": "Automated Macro screening proxy: financialisation, formalisation and credit penetration support sector growth.",
           "source": "methodology.html#macro",
           "sourceDate": "2026-12-16",
-          "mode": "PENDING"
+          "mode": "AUTOMATED"
         },
         "valueMigration": {
           "reason": "Automated Value Migration screening proxy is currently unavailable because required price or turnover data is missing. This is not a verified business Value Migration rating.",
@@ -71972,9 +71977,24 @@
           "sourceDate": "2026-12-16",
           "mode": "PENDING"
         },
-        "futureGrowth": {},
-        "fundamentalQuality": {},
-        "capex": {}
+        "futureGrowth": {
+          "reason": "Automated financial-data refresh failed: Too Many Requests. Rate limited. Try after a while.",
+          "source": "methodology.html#future-growth",
+          "sourceDate": "2026-12-16",
+          "mode": "AUTOMATED"
+        },
+        "fundamentalQuality": {
+          "reason": "Automated financial-data refresh failed: Too Many Requests. Rate limited. Try after a while.",
+          "source": "methodology.html#fundamental",
+          "sourceDate": "2026-12-16",
+          "mode": "AUTOMATED"
+        },
+        "capex": {
+          "reason": "Automated financial-data refresh failed: Too Many Requests. Rate limited. Try after a while.",
+          "source": "methodology.html#capex",
+          "sourceDate": "2026-12-16",
+          "mode": "AUTOMATED"
+        }
       }
     },
     "INCREDIBLE": {
@@ -177193,34 +177213,39 @@
       }
     },
     "VERITASFIN": {
-      "industryGrowth1M": null,
-      "industryGrowth3M": null,
-      "industryGrowth6M": null,
-      "industryRating": null,
+      "industryGrowth1M": -6.5217,
+      "industryGrowth3M": -11.075,
+      "industryGrowth6M": -5.97,
+      "industryRating": 39,
       "stockMomentumRating": null,
-      "sectorGrowth1M": null,
-      "sectorGrowthSource": null,
+      "sectorGrowth1M": -3.9662,
+      "sectorGrowthSource": "SECTOR_STOCK_MEDIAN",
       "stockGrowth1M": null,
       "stockGrowth3M": null,
       "stockGrowth6M": null,
-      "sectorStrength": null,
+      "sectorStrength": 44.83,
       "stockStrength1M": null,
       "stockStrength3M": null,
       "stockStrength6M": null,
-      "strengthBenchmark": "^CRSLDX",
-      "tailwindScore": null,
-      "macroSupport": null,
+      "strengthBenchmark": "^CNXFINANCE",
+      "tailwindScore": 78.0,
+      "macroSupport": 70,
       "valueMigration": null,
       "futureGrowth": null,
       "fundamentalQuality": null,
       "capexScore": null,
       "researchReasons": {
-        "tailwind": {},
+        "tailwind": {
+          "reason": "Automated screening proxy: financialisation, credit penetration and formalisation support long-term sector growth.",
+          "source": "methodology.html#tailwind",
+          "sourceDate": "2026-12-16",
+          "mode": "AUTOMATED"
+        },
         "macro": {
-          "reason": "Automated Macro screening proxy unavailable: no mapped Macro-support rule for this sector/industry.",
+          "reason": "Automated Macro screening proxy: financialisation, formalisation and credit penetration support sector growth.",
           "source": "methodology.html#macro",
           "sourceDate": "2026-12-16",
-          "mode": "PENDING"
+          "mode": "AUTOMATED"
         },
         "valueMigration": {
           "reason": "Automated Value Migration screening proxy is currently unavailable because required price or turnover data is missing. This is not a verified business Value Migration rating.",
@@ -177228,9 +177253,24 @@
           "sourceDate": "2026-12-16",
           "mode": "PENDING"
         },
-        "futureGrowth": {},
-        "fundamentalQuality": {},
-        "capex": {}
+        "futureGrowth": {
+          "reason": "Automated financial-data refresh failed: Too Many Requests. Rate limited. Try after a while.",
+          "source": "methodology.html#future-growth",
+          "sourceDate": "2026-12-16",
+          "mode": "AUTOMATED"
+        },
+        "fundamentalQuality": {
+          "reason": "Automated financial-data refresh failed: Too Many Requests. Rate limited. Try after a while.",
+          "source": "methodology.html#fundamental",
+          "sourceDate": "2026-12-16",
+          "mode": "AUTOMATED"
+        },
+        "capex": {
+          "reason": "Automated financial-data refresh failed: Too Many Requests. Rate limited. Try after a while.",
+          "source": "methodology.html#capex",
+          "sourceDate": "2026-12-16",
+          "mode": "AUTOMATED"
+        }
       }
     },
     "VERTEXPLUS": {
