@@ -169,28 +169,28 @@
       },
       "details": {
         "daily": {
-          "latest": 3665.5,
-          "fastMA": 3691.26,
-          "slowMA": 3911.75,
-          "momentumPct": -3.59,
-          "rsi14": 61.27,
-          "distanceFromHighPct": -3.59
+          "latest": 3667.4,
+          "fastMA": 3691.35,
+          "slowMA": 3911.79,
+          "momentumPct": -3.54,
+          "rsi14": 61.47,
+          "distanceFromHighPct": -3.54
         },
         "weekly": {
-          "latest": 3665.5,
-          "fastMA": 3839.66,
-          "slowMA": 4147.65,
-          "momentumPct": 4.27,
-          "rsi14": 29.01,
-          "distanceFromHighPct": -15.17
+          "latest": 3667.4,
+          "fastMA": 3839.85,
+          "slowMA": 4147.72,
+          "momentumPct": 4.32,
+          "rsi14": 29.05,
+          "distanceFromHighPct": -15.13
         },
         "monthly": {
-          "latest": 3665.5,
-          "fastMA": 4000.9,
-          "slowMA": 4191.41,
-          "momentumPct": -12.45,
-          "rsi14": 45.55,
-          "distanceFromHighPct": -30.15
+          "latest": 3667.4,
+          "fastMA": 4001.22,
+          "slowMA": 4191.6,
+          "momentumPct": -12.4,
+          "rsi14": 45.58,
+          "distanceFromHighPct": -30.12
         }
       },
       "error": null
@@ -205,7 +205,7 @@
       "universeSize": 100,
       "daily": 33,
       "weekly": 64,
-      "monthly": 67,
+      "monthly": 66,
       "overall": 59,
       "dailySignal": {
         "label": "G-Sec / Gold / Cash",
@@ -238,16 +238,16 @@
         "weekly": {
           "method": "Dashboard universe breadth proxy",
           "availableStocks": 100,
-          "positiveBreadthPct": 64.0,
-          "medianReturnPct": 2.56,
-          "returnStrengthScore": 62.81
+          "positiveBreadthPct": 65.0,
+          "medianReturnPct": 2.61,
+          "returnStrengthScore": 63.03
         },
         "monthly": {
           "method": "Dashboard universe breadth proxy",
           "availableStocks": 100,
-          "positiveBreadthPct": 65.0,
-          "medianReturnPct": 7.82,
-          "returnStrengthScore": 69.54
+          "positiveBreadthPct": 64.0,
+          "medianReturnPct": 7.98,
+          "returnStrengthScore": 69.96
         }
       },
       "proxy": true,
@@ -340,5 +340,5 @@
       "0-34": "Defensive"
     }
   },
-  "marketRegimeGeneratedAt": "2026-12-16T20:10:04.130776+00:00"
+  "marketRegimeGeneratedAt": "2026-12-16T20:32:56.920548+00:00"
 }
