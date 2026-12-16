@@ -17,16 +17,39 @@
     },
     "counts": {
       "symbolsScanned": 350,
-      "announcementsSeen": 259,
-      "rawCapexMatches": 0,
-      "negativeCapexRejected": 7,
+      "announcementsSeen": 10925,
+      "rawCapexMatches": 1,
+      "negativeCapexRejected": 316,
       "rawTailwindMatches": 0,
-      "symbolsWithCandidates": 0,
-      "capexCandidates": 0,
+      "symbolsWithCandidates": 1,
+      "capexCandidates": 1,
       "tailwindCandidates": 0,
       "autoVerifiedCapex": 0,
       "fetchFailures": 0
     }
   },
-  "stocks": {}
+  "stocks": {
+    "IFGLEXPOR": {
+      "name": "IFGL Refractories Limited",
+      "board": "MAIN",
+      "capex": [
+        {
+          "type": "capex",
+          "eventClass": "CAPACITY_EXPANSION",
+          "evidenceStrength": 100,
+          "reason": "Capacity Expansion. Capacity addition",
+          "subject": "",
+          "details": "Capacity addition",
+          "source": "https://nsearchives.nseindia.in/corporate/IFGLEXPOR_16112026113335_Disclosure_signed.pdf",
+          "sourceDate": "16-Nov-2026 11:42:40",
+          "matchedTerms": [
+            "capacity addition"
+          ],
+          "sourceType": "NSE_CORPORATE_ANNOUNCEMENT",
+          "candidateStatus": "REVIEW_REQUIRED",
+          "candidateBuilt": "2026-12-16"
+        }
+      ]
+    }
+  }
 }

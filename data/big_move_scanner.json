@@ -1,6 +1,6 @@
 {
   "marketDate": "2026-12-16",
-  "generatedAt": "2026-12-16T20:11:14+00:00",
+  "generatedAt": "2026-12-16T20:34:31+00:00",
   "scannerVersion": "2.2",
   "methodology": {
     "phase1": "RS + Stock Momentum + Industry Rating + multi-period price strength + existing fundamental/business triggers.",
@@ -324868,7 +324868,7 @@
     }
   ],
   "phase": "PHASE_2_TECHNICAL",
-  "technicalGeneratedAt": "2026-12-16T20:15:33+00:00",
+  "technicalGeneratedAt": "2026-12-16T20:39:18+00:00",
   "technicalMarketDate": "2026-12-16",
   "technicalHistory": {
     "source": "Official NSE UDiFF EOD bhavcopy",
@@ -324885,5 +324885,5 @@
     "asOf": "2026-12-16"
   },
   "earlySignalMethodology": "Additive, provisional stages; 50DMA requires dated price_history.json; RS improving requires a previous saved observation. Existing setupStatus and bigMoveScore are unchanged. Not a validated buy signal.",
-  "triggerHistoryUpdatedAt": "2026-12-16T20:15:39+00:00"
+  "triggerHistoryUpdatedAt": "2026-12-16T20:39:25+00:00"
 }
