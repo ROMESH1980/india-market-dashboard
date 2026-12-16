@@ -1047879,8 +1047879,41 @@
           "rsImproving": null
         }
       ]
+    },
+    "KRISHNAGVK": {
+      "observations": [
+        {
+          "date": "2026-12-16",
+          "rsRating": 39.0,
+          "stage": "No Early Signal",
+          "above50DMA": null,
+          "rsImproving": null
+        }
+      ]
+    },
+    "LALBABA": {
+      "observations": [
+        {
+          "date": "2026-12-16",
+          "rsRating": null,
+          "stage": "No Early Signal",
+          "above50DMA": null,
+          "rsImproving": null
+        }
+      ]
+    },
+    "FIBE": {
+      "observations": [
+        {
+          "date": "2026-12-16",
+          "rsRating": null,
+          "stage": "No Early Signal",
+          "above50DMA": null,
+          "rsImproving": null
+        }
+      ]
     }
   },
   "lastMarketDate": "2026-12-16",
-  "updatedAt": "2026-12-16T20:39:23.931330+00:00"
+  "updatedAt": "2026-12-16T22:20:14.005245+00:00"
 }
