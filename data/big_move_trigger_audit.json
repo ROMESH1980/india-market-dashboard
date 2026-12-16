@@ -17,8 +17,8 @@
         "businessTriggers": [],
         "structuralTriggers": [],
         "keyTrigger": null,
-        "phase1Score": 26,
-        "bigMoveScore": 26
+        "phase1Score": 25,
+        "bigMoveScore": 25
       },
       "sourceResearchFields": {
         "symbol": "ANTELOPUS",
@@ -41,7 +41,7 @@
             "mode": "AUTOMATED"
           },
           "valueMigration": {
-            "reason": "AUTOMATED screening proxy only — NOT verified business Value Migration. Current score uses 60% short-term price-momentum component (42.2) and 40% turnover-percentile component (64.5). Verified Value Migration requires company/business evidence showing a structural shift such as market-share migration, import substitution, organised-market gains, technology transition or movement toward higher-value products.",
+            "reason": "AUTOMATED screening proxy only — NOT verified business Value Migration. Current score uses 60% short-term price-momentum component (40.6) and 40% turnover-percentile component (64.5). Verified Value Migration requires company/business evidence showing a structural shift such as market-share migration, import substitution, organised-market gains, technology transition or movement toward higher-value products.",
             "source": "methodology.html#value-migration",
             "sourceDate": "2026-12-16",
             "mode": "AUTOMATED_PROXY"
@@ -81,8 +81,8 @@
         "businessTriggers": [],
         "structuralTriggers": [],
         "keyTrigger": null,
-        "phase1Score": 67,
-        "bigMoveScore": 67
+        "phase1Score": 65,
+        "bigMoveScore": 65
       },
       "sourceResearchFields": {
         "symbol": "KABRAEXTRU",
@@ -105,7 +105,7 @@
             "mode": "PENDING"
           },
           "valueMigration": {
-            "reason": "AUTOMATED screening proxy only — NOT verified business Value Migration. Current score uses 60% short-term price-momentum component (66.2) and 40% turnover-percentile component (61.3). Verified Value Migration requires company/business evidence showing a structural shift such as market-share migration, import substitution, organised-market gains, technology transition or movement toward higher-value products.",
+            "reason": "AUTOMATED screening proxy only — NOT verified business Value Migration. Current score uses 60% short-term price-momentum component (31.1) and 40% turnover-percentile component (60.0). Verified Value Migration requires company/business evidence showing a structural shift such as market-share migration, import substitution, organised-market gains, technology transition or movement toward higher-value products.",
             "source": "methodology.html#value-migration",
             "sourceDate": "2026-12-16",
             "mode": "AUTOMATED_PROXY"
@@ -145,8 +145,8 @@
         "businessTriggers": [],
         "structuralTriggers": [],
         "keyTrigger": null,
-        "phase1Score": 42,
-        "bigMoveScore": 42
+        "phase1Score": 41,
+        "bigMoveScore": 41
       },
       "sourceResearchFields": {
         "symbol": "GNA",
@@ -169,7 +169,7 @@
             "mode": "AUTOMATED"
           },
           "valueMigration": {
-            "reason": "AUTOMATED screening proxy only — NOT verified business Value Migration. Current score uses 60% short-term price-momentum component (43.9) and 40% turnover-percentile component (69.9). Verified Value Migration requires company/business evidence showing a structural shift such as market-share migration, import substitution, organised-market gains, technology transition or movement toward higher-value products.",
+            "reason": "AUTOMATED screening proxy only — NOT verified business Value Migration. Current score uses 60% short-term price-momentum component (37.3) and 40% turnover-percentile component (70.3). Verified Value Migration requires company/business evidence showing a structural shift such as market-share migration, import substitution, organised-market gains, technology transition or movement toward higher-value products.",
             "source": "methodology.html#value-migration",
             "sourceDate": "2026-12-16",
             "mode": "AUTOMATED_PROXY"
@@ -209,8 +209,8 @@
         "businessTriggers": [],
         "structuralTriggers": [],
         "keyTrigger": null,
-        "phase1Score": 62,
-        "bigMoveScore": 62
+        "phase1Score": 61,
+        "bigMoveScore": 61
       },
       "sourceResearchFields": {
         "symbol": "BLISSGVS",
@@ -233,7 +233,7 @@
             "mode": "AUTOMATED"
           },
           "valueMigration": {
-            "reason": "AUTOMATED screening proxy only — NOT verified business Value Migration. Current score uses 60% short-term price-momentum component (57.4) and 40% turnover-percentile component (75.7). Verified Value Migration requires company/business evidence showing a structural shift such as market-share migration, import substitution, organised-market gains, technology transition or movement toward higher-value products.",
+            "reason": "AUTOMATED screening proxy only — NOT verified business Value Migration. Current score uses 60% short-term price-momentum component (44.8) and 40% turnover-percentile component (72.6). Verified Value Migration requires company/business evidence showing a structural shift such as market-share migration, import substitution, organised-market gains, technology transition or movement toward higher-value products.",
             "source": "methodology.html#value-migration",
             "sourceDate": "2026-12-16",
             "mode": "AUTOMATED_PROXY"
@@ -241,19 +241,19 @@
           "futureGrowth": {
             "reason": "Automated screening proxy based on revenue growth 28.2%, earnings growth 89.4%, quarterly earnings growth 91.7%.",
             "source": "methodology.html#future-growth",
-            "sourceDate": "2026-12-15",
+            "sourceDate": "2026-12-16",
             "mode": "AUTOMATED"
           },
           "fundamentalQuality": {
             "reason": "Automated screening proxy based on ROE 13.3%, profit margin 15.0%, operating margin 18.6%, debt/equity 1.7, current ratio 4.35, positive free cash flow, positive operating cash flow.",
             "source": "methodology.html#fundamental",
-            "sourceDate": "2026-12-15",
+            "sourceDate": "2026-12-16",
             "mode": "AUTOMATED"
           },
           "capex": {
             "reason": "Automated screening proxy: capital expenditure is 0.41× operating cash flow.",
             "source": "methodology.html#capex",
-            "sourceDate": "2026-12-15",
+            "sourceDate": "2026-12-16",
             "mode": "AUTOMATED"
           }
         }
@@ -297,7 +297,7 @@
             "mode": "AUTOMATED"
           },
           "valueMigration": {
-            "reason": "AUTOMATED screening proxy only — NOT verified business Value Migration. Current score uses 60% short-term price-momentum component (64.0) and 40% turnover-percentile component (51.9). Verified Value Migration requires company/business evidence showing a structural shift such as market-share migration, import substitution, organised-market gains, technology transition or movement toward higher-value products.",
+            "reason": "AUTOMATED screening proxy only — NOT verified business Value Migration. Current score uses 60% short-term price-momentum component (49.9) and 40% turnover-percentile component (56.1). Verified Value Migration requires company/business evidence showing a structural shift such as market-share migration, import substitution, organised-market gains, technology transition or movement toward higher-value products.",
             "source": "methodology.html#value-migration",
             "sourceDate": "2026-12-16",
             "mode": "AUTOMATED_PROXY"
@@ -305,19 +305,19 @@
           "futureGrowth": {
             "reason": "Automated screening proxy based on revenue growth 34.4%, earnings growth 118.9%, quarterly earnings growth 119.1%.",
             "source": "methodology.html#future-growth",
-            "sourceDate": "2026-12-15",
+            "sourceDate": "2026-12-16",
             "mode": "AUTOMATED"
           },
           "fundamentalQuality": {
             "reason": "Automated screening proxy based on ROE 11.8%, profit margin 7.4%, operating margin 6.4%, debt/equity 36.0, current ratio 1.43, negative free cash flow, positive operating cash flow.",
             "source": "methodology.html#fundamental",
-            "sourceDate": "2026-12-15",
+            "sourceDate": "2026-12-16",
             "mode": "AUTOMATED"
           },
           "capex": {
             "reason": "Automated screening proxy: capital expenditure is 1.62× operating cash flow.",
             "source": "methodology.html#capex",
-            "sourceDate": "2026-12-15",
+            "sourceDate": "2026-12-16",
             "mode": "AUTOMATED"
           }
         }

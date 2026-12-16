@@ -17,83 +17,16 @@
     },
     "counts": {
       "symbolsScanned": 350,
-      "announcementsSeen": 12238,
-      "rawCapexMatches": 3,
-      "negativeCapexRejected": 357,
+      "announcementsSeen": 259,
+      "rawCapexMatches": 0,
+      "negativeCapexRejected": 7,
       "rawTailwindMatches": 0,
-      "symbolsWithCandidates": 3,
-      "capexCandidates": 3,
+      "symbolsWithCandidates": 0,
+      "capexCandidates": 0,
       "tailwindCandidates": 0,
       "autoVerifiedCapex": 0,
       "fetchFailures": 0
     }
   },
-  "stocks": {
-    "STUDDS": {
-      "name": "Studds Accessories Limited",
-      "board": "MAIN",
-      "capex": [
-        {
-          "type": "capex",
-          "eventClass": "COMMISSIONING_OR_PRODUCTION",
-          "evidenceStrength": 90,
-          "reason": "Commissioning / Commercial Operations. Commencement of commercial production/operations",
-          "subject": "",
-          "details": "Commencement of commercial production/operations",
-          "source": "https://nsearchives.nseindia.in/corporate/Studds1983_30102026124650_Intimation_Commencement_of_Plant_V_final.pdf",
-          "sourceDate": "30-Oct-2026 12:47:03",
-          "matchedTerms": [
-            "commercial production"
-          ],
-          "sourceType": "NSE_CORPORATE_ANNOUNCEMENT",
-          "candidateStatus": "REVIEW_REQUIRED",
-          "candidateBuilt": "2026-12-16"
-        }
-      ]
-    },
-    "PATELRMART": {
-      "name": "Patel Retail Limited",
-      "board": "MAIN",
-      "capex": [
-        {
-          "type": "capex",
-          "eventClass": "CAPACITY_EXPANSION",
-          "evidenceStrength": 100,
-          "reason": "Capacity Expansion. Capacity addition",
-          "subject": "",
-          "details": "Capacity addition",
-          "source": "https://nsearchives.nseindia.in/corporate/PATEL_30102026072756_Intimation_regarding_Distribution.pdf",
-          "sourceDate": "30-Oct-2026 07:30:58",
-          "matchedTerms": [
-            "capacity addition"
-          ],
-          "sourceType": "NSE_CORPORATE_ANNOUNCEMENT",
-          "candidateStatus": "REVIEW_REQUIRED",
-          "candidateBuilt": "2026-12-16"
-        }
-      ]
-    },
-    "GEMAROMA": {
-      "name": "Gem Aromatics Limited",
-      "board": "MAIN",
-      "capex": [
-        {
-          "type": "capex",
-          "eventClass": "COMMISSIONING_OR_PRODUCTION",
-          "evidenceStrength": 90,
-          "reason": "Commissioning / Commercial Operations. Commencement of commercial production/operations",
-          "subject": "",
-          "details": "Commencement of commercial production/operations",
-          "source": "https://nsearchives.nseindia.in/corporate/GEMAROMATICS2024_26022026205540_Intimation.pdf",
-          "sourceDate": "26-Feb-2026 20:55:55",
-          "matchedTerms": [
-            "commercial production"
-          ],
-          "sourceType": "NSE_CORPORATE_ANNOUNCEMENT",
-          "candidateStatus": "REVIEW_REQUIRED",
-          "candidateBuilt": "2026-12-16"
-        }
-      ]
-    }
-  }
+  "stocks": {}
 }
