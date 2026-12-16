@@ -1,9 +1,9 @@
 {
   "generatedFrom": "Official NSE Equity + SME security master + NSE UDiFF EOD bhavcopy",
-  "nseCount": 3241,
-  "uniqueCount": 3241,
+  "nseCount": 3243,
+  "uniqueCount": 3243,
   "eodPriceCount": 3719,
-  "matchedPriceCount": 3082,
+  "matchedPriceCount": 3080,
   "marketDate": "2026-12-16",
   "lastUpdated": "2026-12-16",
   "mode": "FREE_EOD",
@@ -31,12 +31,12 @@
     "2026-11-19",
     "2026-11-18"
   ],
-  "todayVolumeCount": 2876,
-  "deliveryVolumeCount": 2876,
-  "deliveryRatioCount": 2828,
-  "deliveryPctCount": 2876,
-  "full5DayDeliveryAverageCount": 2976,
-  "incomplete5DayDeliveryCount": 265,
+  "todayVolumeCount": 2875,
+  "deliveryVolumeCount": 2875,
+  "deliveryRatioCount": 2827,
+  "deliveryPctCount": 2875,
+  "full5DayDeliveryAverageCount": 2975,
+  "incomplete5DayDeliveryCount": 268,
   "deliveryAverageRule": "Previous 5 available stock delivery records",
   "deliveryAverageRequiredRecords": 5,
   "deliveryHistorySessionsLoaded": 20,
@@ -169,28 +169,28 @@
       },
       "details": {
         "daily": {
-          "latest": 3667.4,
-          "fastMA": 3691.35,
-          "slowMA": 3911.79,
-          "momentumPct": -3.54,
-          "rsi14": 61.47,
-          "distanceFromHighPct": -3.54
+          "latest": 3676.5,
+          "fastMA": 3691.81,
+          "slowMA": 3911.97,
+          "momentumPct": -3.3,
+          "rsi14": 62.46,
+          "distanceFromHighPct": -3.3
         },
         "weekly": {
-          "latest": 3667.4,
-          "fastMA": 3839.85,
-          "slowMA": 4147.72,
-          "momentumPct": 4.32,
-          "rsi14": 29.05,
-          "distanceFromHighPct": -15.13
+          "latest": 3676.5,
+          "fastMA": 3840.76,
+          "slowMA": 4148.02,
+          "momentumPct": 4.58,
+          "rsi14": 29.2,
+          "distanceFromHighPct": -14.92
         },
         "monthly": {
-          "latest": 3667.4,
-          "fastMA": 4001.22,
-          "slowMA": 4191.6,
-          "momentumPct": -12.4,
-          "rsi14": 45.58,
-          "distanceFromHighPct": -30.12
+          "latest": 3676.5,
+          "fastMA": 4002.73,
+          "slowMA": 4192.51,
+          "momentumPct": -12.19,
+          "rsi14": 45.71,
+          "distanceFromHighPct": -29.94
         }
       },
       "error": null
@@ -340,5 +340,5 @@
       "0-34": "Defensive"
     }
   },
-  "marketRegimeGeneratedAt": "2026-12-16T20:32:56.920548+00:00"
+  "marketRegimeGeneratedAt": "2026-12-16T22:14:02.832113+00:00"
 }
