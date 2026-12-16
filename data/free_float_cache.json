@@ -43771,5 +43771,39 @@
     "reason": "API: sme: HTTP 403 | equities: HTTP 403",
     "cachedAt": "2026-12-15T08:02:38+00:00",
     "freeFloatEstimated": false
+  },
+  "VERITASFIN": {
+    "status": "PENDING",
+    "reason": "No NSE shareholding filing returned",
+    "cachedAt": "2026-12-16T04:54:30+00:00",
+    "freeFloatEstimated": false
+  },
+  "INCRDFIN": {
+    "status": "PENDING",
+    "reason": "No NSE shareholding filing returned",
+    "cachedAt": "2026-12-16T04:54:30+00:00",
+    "freeFloatEstimated": false
+  },
+  "ARCOTECH": {
+    "status": "READY",
+    "publicShares": 62804339,
+    "publicHoldingPct": null,
+    "publicLockedShares": 0,
+    "freeFloatShares": 62804339,
+    "freeFloatPct": null,
+    "freeFloatDate": "30-SEP-2026",
+    "freeFloatSubmissionDate": "19-OCT-2026",
+    "freeFloatSource": "NSE Corporate Share Holdings API + XBRL",
+    "freeFloatSourceUrl": "https://nsearchives.nseindia.in/corporate/xbrl/SHP_1741262_19102026010028_WEB.xml",
+    "freeFloatMethod": "Exact Public Shares less Locked-in Public Shares",
+    "freeFloatMethodologyNote": "Filing-derived tradable public shares proxy. Not the NSE Indices official free-float factor.",
+    "freeFloatEstimated": false,
+    "cachedAt": "2026-12-16T04:54:31+00:00"
+  },
+  "ACOL": {
+    "status": "PENDING",
+    "reason": "No NSE shareholding filing returned",
+    "cachedAt": "2026-12-16T04:54:31+00:00",
+    "freeFloatEstimated": false
   }
 }

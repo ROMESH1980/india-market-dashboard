@@ -316,6 +316,20 @@
         "type": "SPLIT"
       }
     ],
+    "BOSCHLTD": [
+      {
+        "exDate": "2026-12-23",
+        "factor": 5.0,
+        "method": "oldFaceValue/newFaceValue",
+        "newFaceValue": 2.0,
+        "oldFaceValue": 10.0,
+        "purpose": "Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share",
+        "source": "NSE Corporate Actions",
+        "status": "AUTO_VERIFIED_RATIO",
+        "symbol": "BOSCHLTD",
+        "type": "SPLIT"
+      }
+    ],
     "BRIGADE": [
       {
         "exDate": "2026-06-17",
@@ -1584,11 +1598,11 @@
     ]
   },
   "meta": {
-    "acceptedActions": 115,
-    "dashboardSymbols": 3237,
-    "downloadedRecords": 2418,
-    "fromDate": "2025-09-21",
-    "generatedAt": "2026-12-15T11:17:23.549484+00:00",
+    "acceptedActions": 116,
+    "dashboardSymbols": 3241,
+    "downloadedRecords": 2419,
+    "fromDate": "2025-09-22",
+    "generatedAt": "2026-12-16T04:54:33.848953+00:00",
     "method": "Historical raw price divided by cumulative Bonus/Split factor for actions after historical date.",
     "skippedAmbiguousActions": 3,
     "source": "NSE Corporate Actions",
@@ -1596,8 +1610,8 @@
       "BONUS",
       "SPLIT"
     ],
-    "symbolsWithAdjustments": 101,
-    "toDate": "2026-12-22",
+    "symbolsWithAdjustments": 102,
+    "toDate": "2026-12-23",
     "unsupportedAutomaticActions": [
       "DIVIDEND",
       "RIGHTS",

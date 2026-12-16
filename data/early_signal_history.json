@@ -1025148,8 +1025148,52 @@
           "rsImproving": null
         }
       ]
+    },
+    "ACOL": {
+      "observations": [
+        {
+          "date": "2026-12-15",
+          "rsRating": null,
+          "stage": "No Early Signal",
+          "above50DMA": null,
+          "rsImproving": null
+        }
+      ]
+    },
+    "ARCOTECH": {
+      "observations": [
+        {
+          "date": "2026-12-15",
+          "rsRating": null,
+          "stage": "No Early Signal",
+          "above50DMA": null,
+          "rsImproving": null
+        }
+      ]
+    },
+    "INCRDFIN": {
+      "observations": [
+        {
+          "date": "2026-12-15",
+          "rsRating": null,
+          "stage": "No Early Signal",
+          "above50DMA": null,
+          "rsImproving": null
+        }
+      ]
+    },
+    "VERITASFIN": {
+      "observations": [
+        {
+          "date": "2026-12-15",
+          "rsRating": null,
+          "stage": "No Early Signal",
+          "above50DMA": null,
+          "rsImproving": null
+        }
+      ]
     }
   },
   "lastMarketDate": "2026-12-15",
-  "updatedAt": "2026-12-15T11:29:04.611735+00:00"
+  "updatedAt": "2026-12-16T05:07:09.360062+00:00"
 }
