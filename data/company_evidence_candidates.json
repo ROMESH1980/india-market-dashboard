@@ -1,7 +1,7 @@
 {
   "_meta": {
     "description": "NSE corporate-announcement evidence candidates for Big Move Scanner.",
-    "updated": "2026-12-16",
+    "updated": "2026-12-17",
     "status": "AUTO_VERIFY_STRICT",
     "lookbackDays": 365,
     "maxSymbolsPerRun": 350,
@@ -17,9 +17,9 @@
     },
     "counts": {
       "symbolsScanned": 350,
-      "announcementsSeen": 11013,
+      "announcementsSeen": 10933,
       "rawCapexMatches": 1,
-      "negativeCapexRejected": 321,
+      "negativeCapexRejected": 299,
       "rawTailwindMatches": 0,
       "symbolsWithCandidates": 1,
       "capexCandidates": 1,
@@ -29,8 +29,8 @@
     }
   },
   "stocks": {
-    "IFGLEXPOR": {
-      "name": "IFGL Refractories Limited",
+    "BIGBLOC": {
+      "name": "Bigbloc Construction Limited",
       "board": "MAIN",
       "capex": [
         {
@@ -40,14 +40,14 @@
           "reason": "Capacity Expansion. Capacity addition",
           "subject": "",
           "details": "Capacity addition",
-          "source": "https://nsearchives.nseindia.in/corporate/IFGLEXPOR_16112026113335_Disclosure_signed.pdf",
-          "sourceDate": "16-Nov-2026 11:42:40",
+          "source": "https://nsearchives.nseindia.in/corporate/BIGBLOC_17122026120916_BSENSE.pdf",
+          "sourceDate": "17-Dec-2026 12:09:28",
           "matchedTerms": [
             "capacity addition"
           ],
           "sourceType": "NSE_CORPORATE_ANNOUNCEMENT",
           "candidateStatus": "REVIEW_REQUIRED",
-          "candidateBuilt": "2026-12-16"
+          "candidateBuilt": "2026-12-17"
         }
       ]
     }

@@ -43758,15 +43758,25 @@
     "freeFloatEstimated": false
   },
   "VERITASFIN": {
-    "status": "PENDING",
-    "reason": "No NSE shareholding filing returned",
-    "cachedAt": "2026-12-16T04:54:30+00:00",
-    "freeFloatEstimated": false
+    "status": "READY",
+    "publicShares": 156925234,
+    "publicHoldingPct": null,
+    "publicLockedShares": 90691353,
+    "freeFloatShares": 66233881,
+    "freeFloatPct": null,
+    "freeFloatDate": "15-DEC-2026",
+    "freeFloatSubmissionDate": "16-DEC-2026",
+    "freeFloatSource": "NSE Corporate Share Holdings API + XBRL",
+    "freeFloatSourceUrl": "https://nsearchives.nseindia.in/corporate/xbrl/SHP_1765895_16122026051109_WEB.xml",
+    "freeFloatMethod": "Exact Public Shares less Locked-in Public Shares",
+    "freeFloatMethodologyNote": "Filing-derived tradable public shares proxy. Not the NSE Indices official free-float factor.",
+    "freeFloatEstimated": false,
+    "cachedAt": "2026-12-17T16:58:31+00:00"
   },
   "INCRDFIN": {
     "status": "PENDING",
     "reason": "No NSE shareholding filing returned",
-    "cachedAt": "2026-12-16T04:54:30+00:00",
+    "cachedAt": "2026-12-17T16:58:31+00:00",
     "freeFloatEstimated": false
   },
   "ARCOTECH": {
@@ -43788,7 +43798,7 @@
   "ACOL": {
     "status": "PENDING",
     "reason": "No NSE shareholding filing returned",
-    "cachedAt": "2026-12-16T04:54:31+00:00",
+    "cachedAt": "2026-12-17T16:58:32+00:00",
     "freeFloatEstimated": false
   },
   "LALBABA": {
@@ -43818,5 +43828,11 @@
     "freeFloatMethodologyNote": "Filing-derived tradable public shares proxy. Not the NSE Indices official free-float factor.",
     "freeFloatEstimated": false,
     "cachedAt": "2026-12-16T22:09:28+00:00"
+  },
+  "WCART-RE": {
+    "status": "PENDING",
+    "reason": "No NSE shareholding filing returned",
+    "cachedAt": "2026-12-17T16:58:31+00:00",
+    "freeFloatEstimated": false
   }
 }

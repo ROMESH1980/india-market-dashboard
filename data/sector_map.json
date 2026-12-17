@@ -16473,5 +16473,20 @@
     "sector": "Unclassified",
     "industry": "Unclassified",
     "source": "Unavailable"
+  },
+  "KRISHNAGVK": {
+    "sector": "Consumer Cyclical",
+    "industry": "Lodging",
+    "source": "Yahoo Finance"
+  },
+  "LALBABA": {
+    "sector": "Industrials",
+    "industry": "Railroads",
+    "source": "Yahoo Finance"
+  },
+  "FIBE": {
+    "sector": "Financial Services",
+    "industry": "Credit Services",
+    "source": "Yahoo Finance"
   }
 }
