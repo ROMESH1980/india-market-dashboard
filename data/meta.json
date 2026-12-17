@@ -48,9 +48,9 @@
       "available": true,
       "source": "Yahoo Finance",
       "sourceSymbol": "^NSEI",
-      "date": "2026-12-17",
-      "historyRows": 1235,
-      "daily": 53,
+      "date": "2026-12-16",
+      "historyRows": 1234,
+      "daily": 48,
       "weekly": 83,
       "monthly": 90,
       "overall": 80,
@@ -76,28 +76,28 @@
       },
       "details": {
         "daily": {
-          "latest": 25660.25,
-          "fastMA": 25782.84,
-          "slowMA": 24444.97,
-          "momentumPct": -0.23,
-          "rsi14": 51.27,
-          "distanceFromHighPct": -1.87
+          "latest": 25666.7,
+          "fastMA": 25761.23,
+          "slowMA": 24382.88,
+          "momentumPct": -1.14,
+          "rsi14": 45.38,
+          "distanceFromHighPct": -1.85
         },
         "weekly": {
-          "latest": 25660.25,
-          "fastMA": 24766.27,
-          "slowMA": 24110.72,
-          "momentumPct": -0.54,
-          "rsi14": 68.19,
-          "distanceFromHighPct": -1.01
+          "latest": 25666.7,
+          "fastMA": 24766.91,
+          "slowMA": 24110.93,
+          "momentumPct": -0.52,
+          "rsi14": 68.27,
+          "distanceFromHighPct": -0.98
         },
         "monthly": {
-          "latest": 25660.25,
-          "fastMA": 24324.72,
-          "slowMA": 23969.08,
-          "momentumPct": 13.44,
-          "rsi14": 49.76,
-          "distanceFromHighPct": -1.87
+          "latest": 25666.7,
+          "fastMA": 24325.8,
+          "slowMA": 23969.72,
+          "momentumPct": 13.47,
+          "rsi14": 49.79,
+          "distanceFromHighPct": -1.85
         }
       },
       "error": null
@@ -169,28 +169,28 @@
       },
       "details": {
         "daily": {
-          "latest": 3712.6,
-          "fastMA": 3688.46,
-          "slowMA": 3902.65,
-          "momentumPct": -0.89,
-          "rsi14": 56.38,
-          "distanceFromHighPct": -2.35
+          "latest": 3726.9,
+          "fastMA": 3689.17,
+          "slowMA": 3902.94,
+          "momentumPct": -0.5,
+          "rsi14": 57.44,
+          "distanceFromHighPct": -1.97
         },
         "weekly": {
-          "latest": 3712.6,
-          "fastMA": 3844.37,
-          "slowMA": 4149.22,
-          "momentumPct": 5.61,
-          "rsi14": 29.81,
-          "distanceFromHighPct": -14.08
+          "latest": 3726.9,
+          "fastMA": 3845.8,
+          "slowMA": 4149.7,
+          "momentumPct": 6.02,
+          "rsi14": 30.06,
+          "distanceFromHighPct": -13.75
         },
         "monthly": {
-          "latest": 3712.6,
-          "fastMA": 4008.75,
-          "slowMA": 4196.12,
-          "momentumPct": -11.32,
-          "rsi14": 46.23,
-          "distanceFromHighPct": -29.26
+          "latest": 3726.9,
+          "fastMA": 4011.13,
+          "slowMA": 4197.55,
+          "momentumPct": -10.98,
+          "rsi14": 46.43,
+          "distanceFromHighPct": -28.98
         }
       },
       "error": null
@@ -308,11 +308,11 @@
       "error": null
     }
   },
-  "dailyRegimeScore": 53.0,
+  "dailyRegimeScore": 48.0,
   "weeklyRegimeScore": 83.0,
   "monthlyRegimeScore": 90.0,
   "marketRegime": {
-    "daily": 53.0,
+    "daily": 48.0,
     "weekly": 83.0,
     "monthly": 90.0
   },
@@ -340,5 +340,5 @@
       "0-34": "Defensive"
     }
   },
-  "marketRegimeGeneratedAt": "2026-12-17T17:28:21.841970+00:00"
+  "marketRegimeGeneratedAt": "2026-12-17T19:00:08.422939+00:00"
 }
