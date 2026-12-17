@@ -45,18 +45,6 @@
     "AHCL": [
       {
         "exDate": "2026-04-24",
-        "factor": 5.0,
-        "method": "oldFaceValue/newFaceValue",
-        "newFaceValue": 2.0,
-        "oldFaceValue": 10.0,
-        "purpose": "Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share",
-        "source": "NSE Corporate Actions",
-        "status": "AUTO_VERIFIED_RATIO",
-        "symbol": "AHCL",
-        "type": "SPLIT"
-      },
-      {
-        "exDate": "2026-04-24",
         "factor": 2.0,
         "method": "(A+B)/B",
         "purpose": "Bonus 1:1",
@@ -66,6 +54,18 @@
         "status": "AUTO_VERIFIED_RATIO",
         "symbol": "AHCL",
         "type": "BONUS"
+      },
+      {
+        "exDate": "2026-04-24",
+        "factor": 5.0,
+        "method": "oldFaceValue/newFaceValue",
+        "newFaceValue": 2.0,
+        "oldFaceValue": 10.0,
+        "purpose": "Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share",
+        "source": "NSE Corporate Actions",
+        "status": "AUTO_VERIFIED_RATIO",
+        "symbol": "AHCL",
+        "type": "SPLIT"
       }
     ],
     "AIIL": [
@@ -252,18 +252,6 @@
       {
         "exDate": "2025-12-12",
         "factor": 2.0,
-        "method": "oldFaceValue/newFaceValue",
-        "newFaceValue": 5.0,
-        "oldFaceValue": 10.0,
-        "purpose": "Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 5/- Per Share",
-        "source": "NSE Corporate Actions",
-        "status": "AUTO_VERIFIED_RATIO",
-        "symbol": "BHARATRAS",
-        "type": "SPLIT"
-      },
-      {
-        "exDate": "2025-12-12",
-        "factor": 2.0,
         "method": "(A+B)/B",
         "purpose": "Bonus 1:1",
         "ratioA": 1.0,
@@ -272,6 +260,18 @@
         "status": "AUTO_VERIFIED_RATIO",
         "symbol": "BHARATRAS",
         "type": "BONUS"
+      },
+      {
+        "exDate": "2025-12-12",
+        "factor": 2.0,
+        "method": "oldFaceValue/newFaceValue",
+        "newFaceValue": 5.0,
+        "oldFaceValue": 10.0,
+        "purpose": "Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 5/- Per Share",
+        "source": "NSE Corporate Actions",
+        "status": "AUTO_VERIFIED_RATIO",
+        "symbol": "BHARATRAS",
+        "type": "SPLIT"
       }
     ],
     "BLSE": [
@@ -499,18 +499,6 @@
     "FCL": [
       {
         "exDate": "2025-10-31",
-        "factor": 5.0,
-        "method": "(A+B)/B",
-        "purpose": "Bonus 4:1",
-        "ratioA": 4.0,
-        "ratioB": 1.0,
-        "source": "NSE Corporate Actions",
-        "status": "AUTO_VERIFIED_RATIO",
-        "symbol": "FCL",
-        "type": "BONUS"
-      },
-      {
-        "exDate": "2025-10-31",
         "factor": 2.0,
         "method": "oldFaceValue/newFaceValue",
         "newFaceValue": 1.0,
@@ -520,6 +508,18 @@
         "status": "AUTO_VERIFIED_RATIO",
         "symbol": "FCL",
         "type": "SPLIT"
+      },
+      {
+        "exDate": "2025-10-31",
+        "factor": 5.0,
+        "method": "(A+B)/B",
+        "purpose": "Bonus 4:1",
+        "ratioA": 4.0,
+        "ratioB": 1.0,
+        "source": "NSE Corporate Actions",
+        "status": "AUTO_VERIFIED_RATIO",
+        "symbol": "FCL",
+        "type": "BONUS"
       }
     ],
     "GEEKAYWIRE": [
@@ -1102,20 +1102,6 @@
         "type": "BONUS"
       }
     ],
-    "PIDILITIND": [
-      {
-        "exDate": "2025-09-23",
-        "factor": 2.0,
-        "method": "(A+B)/B",
-        "purpose": "Bonus 1:1",
-        "ratioA": 1.0,
-        "ratioB": 1.0,
-        "source": "NSE Corporate Actions",
-        "status": "AUTO_VERIFIED_RATIO",
-        "symbol": "PIDILITIND",
-        "type": "BONUS"
-      }
-    ],
     "POCL": [
       {
         "exDate": "2026-07-21",
@@ -1444,20 +1430,6 @@
         "type": "BONUS"
       }
     ],
-    "TIMETECHNO": [
-      {
-        "exDate": "2025-09-23",
-        "factor": 2.0,
-        "method": "(A+B)/B",
-        "purpose": "Bonus 1:1",
-        "ratioA": 1.0,
-        "ratioB": 1.0,
-        "source": "NSE Corporate Actions",
-        "status": "AUTO_VERIFIED_RATIO",
-        "symbol": "TIMETECHNO",
-        "type": "BONUS"
-      }
-    ],
     "TRENT": [
       {
         "exDate": "2026-06-04",
@@ -1570,11 +1542,11 @@
     ]
   },
   "meta": {
-    "acceptedActions": 114,
+    "acceptedActions": 112,
     "dashboardSymbols": 3244,
-    "downloadedRecords": 2389,
-    "fromDate": "2025-09-23",
-    "generatedAt": "2026-12-17T17:23:53.869991+00:00",
+    "downloadedRecords": 2360,
+    "fromDate": "2025-09-24",
+    "generatedAt": "2026-12-17T18:55:32.947984+00:00",
     "method": "Historical raw price divided by cumulative Bonus/Split factor for actions after historical date.",
     "skippedAmbiguousActions": 3,
     "source": "NSE Corporate Actions",
@@ -1582,8 +1554,8 @@
       "BONUS",
       "SPLIT"
     ],
-    "symbolsWithAdjustments": 100,
-    "toDate": "2026-12-24",
+    "symbolsWithAdjustments": 98,
+    "toDate": "2026-12-25",
     "unsupportedAutomaticActions": [
       "DIVIDEND",
       "RIGHTS",
