@@ -169,28 +169,28 @@
       },
       "details": {
         "daily": {
-          "latest": 3666.0,
-          "fastMA": 3688.58,
-          "slowMA": 3893.27,
-          "momentumPct": -2.08,
-          "rsi14": 50.02,
-          "distanceFromHighPct": -3.57
+          "latest": 3668.6,
+          "fastMA": 3688.71,
+          "slowMA": 3893.32,
+          "momentumPct": -2.01,
+          "rsi14": 50.22,
+          "distanceFromHighPct": -3.5
         },
         "weekly": {
-          "latest": 3666.0,
-          "fastMA": 3839.71,
-          "slowMA": 4147.67,
-          "momentumPct": 4.28,
-          "rsi14": 29.02,
-          "distanceFromHighPct": -15.16
+          "latest": 3668.6,
+          "fastMA": 3839.97,
+          "slowMA": 4147.76,
+          "momentumPct": 4.36,
+          "rsi14": 29.07,
+          "distanceFromHighPct": -15.1
         },
         "monthly": {
-          "latest": 3666.0,
-          "fastMA": 4000.98,
-          "slowMA": 4191.46,
-          "momentumPct": -12.44,
-          "rsi14": 45.56,
-          "distanceFromHighPct": -30.14
+          "latest": 3668.6,
+          "fastMA": 4001.42,
+          "slowMA": 4191.72,
+          "momentumPct": -12.37,
+          "rsi14": 45.6,
+          "distanceFromHighPct": -30.09
         }
       },
       "error": null
@@ -204,27 +204,27 @@
       "date": "2026-12-18",
       "universeSize": 100,
       "daily": 61,
-      "weekly": 63,
-      "monthly": 65,
-      "overall": 64,
+      "weekly": 68,
+      "monthly": 64,
+      "overall": 65,
       "dailySignal": {
         "label": "Selective Buying",
         "signal": "selective",
         "emoji": "🟢"
       },
       "weeklySignal": {
-        "label": "Selective Buying",
-        "signal": "selective",
-        "emoji": "🟢"
-      },
-      "monthlySignal": {
         "label": "Stocks Overweight",
         "signal": "overweight",
         "emoji": "🟢"
       },
-      "overallSignal": {
+      "monthlySignal": {
         "label": "Selective Buying",
         "signal": "selective",
+        "emoji": "🟢"
+      },
+      "overallSignal": {
+        "label": "Stocks Overweight",
+        "signal": "overweight",
         "emoji": "🟢"
       },
       "details": {
@@ -238,16 +238,16 @@
         "weekly": {
           "method": "Dashboard universe breadth proxy",
           "availableStocks": 100,
-          "positiveBreadthPct": 62.0,
-          "medianReturnPct": 2.88,
-          "returnStrengthScore": 64.4
+          "positiveBreadthPct": 69.0,
+          "medianReturnPct": 3.38,
+          "returnStrengthScore": 66.92
         },
         "monthly": {
           "method": "Dashboard universe breadth proxy",
           "availableStocks": 100,
           "positiveBreadthPct": 63.0,
-          "medianReturnPct": 7.4,
-          "returnStrengthScore": 68.51
+          "medianReturnPct": 5.85,
+          "returnStrengthScore": 64.62
         }
       },
       "proxy": true,
@@ -340,5 +340,5 @@
       "0-34": "Defensive"
     }
   },
-  "marketRegimeGeneratedAt": "2026-12-18T16:38:58.271990+00:00"
+  "marketRegimeGeneratedAt": "2026-12-18T17:04:14.312837+00:00"
 }
