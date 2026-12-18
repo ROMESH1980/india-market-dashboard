@@ -16493,5 +16493,15 @@
     "sector": "Unclassified",
     "industry": "Unclassified",
     "source": "Unavailable"
+  },
+  "ATOMBERG": {
+    "sector": "Technology",
+    "industry": "Consumer Electronics",
+    "source": "Yahoo Finance"
+  },
+  "PRISMOYO": {
+    "sector": "Consumer Cyclical",
+    "industry": "Lodging",
+    "source": "Yahoo Finance"
   }
 }
