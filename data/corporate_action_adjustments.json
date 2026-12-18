@@ -314,6 +314,18 @@
         "status": "AUTO_VERIFIED_RATIO",
         "symbol": "BOSCHLTD",
         "type": "SPLIT"
+      },
+      {
+        "exDate": "2026-12-23",
+        "factor": 4.0,
+        "method": "(A+B)/B",
+        "purpose": "Bonus 3:1",
+        "ratioA": 3.0,
+        "ratioB": 1.0,
+        "source": "NSE Corporate Actions",
+        "status": "AUTO_VERIFIED_RATIO",
+        "symbol": "BOSCHLTD",
+        "type": "BONUS"
       }
     ],
     "BRIGADE": [
@@ -1542,11 +1554,11 @@
     ]
   },
   "meta": {
-    "acceptedActions": 112,
-    "dashboardSymbols": 3244,
-    "downloadedRecords": 2360,
+    "acceptedActions": 113,
+    "dashboardSymbols": 3246,
+    "downloadedRecords": 2362,
     "fromDate": "2025-09-24",
-    "generatedAt": "2026-12-17T18:55:32.947984+00:00",
+    "generatedAt": "2026-12-18T16:34:03.828195+00:00",
     "method": "Historical raw price divided by cumulative Bonus/Split factor for actions after historical date.",
     "skippedAmbiguousActions": 3,
     "source": "NSE Corporate Actions",
