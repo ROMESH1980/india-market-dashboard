@@ -1,9 +1,9 @@
 {
   "generatedFrom": "Official NSE Equity + SME security master + NSE UDiFF EOD bhavcopy",
-  "nseCount": 3257,
-  "uniqueCount": 3257,
+  "nseCount": 3246,
+  "uniqueCount": 3246,
   "eodPriceCount": 3761,
-  "matchedPriceCount": 3117,
+  "matchedPriceCount": 3104,
   "marketDate": "2026-12-21",
   "lastUpdated": "2026-12-21",
   "mode": "FREE_EOD",
@@ -36,7 +36,7 @@
   "deliveryRatioCount": 2867,
   "deliveryPctCount": 2913,
   "full5DayDeliveryAverageCount": 2997,
-  "incomplete5DayDeliveryCount": 260,
+  "incomplete5DayDeliveryCount": 249,
   "deliveryAverageRule": "Previous 5 available stock delivery records",
   "deliveryAverageRequiredRecords": 5,
   "deliveryHistorySessionsLoaded": 20,
@@ -169,28 +169,28 @@
       },
       "details": {
         "daily": {
-          "latest": 3628.9,
-          "fastMA": 3694.85,
-          "slowMA": 3881.76,
-          "momentumPct": -1.65,
-          "rsi14": 50.09,
-          "distanceFromHighPct": -4.55
+          "latest": 3635.5,
+          "fastMA": 3695.18,
+          "slowMA": 3881.89,
+          "momentumPct": -1.47,
+          "rsi14": 50.62,
+          "distanceFromHighPct": -4.37
         },
         "weekly": {
-          "latest": 3628.9,
-          "fastMA": 3785.68,
-          "slowMA": 4115.93,
-          "momentumPct": -0.29,
-          "rsi14": 27.79,
-          "distanceFromHighPct": -13.93
+          "latest": 3635.5,
+          "fastMA": 3786.34,
+          "slowMA": 4116.15,
+          "momentumPct": -0.11,
+          "rsi14": 27.89,
+          "distanceFromHighPct": -13.78
         },
         "monthly": {
-          "latest": 3628.9,
-          "fastMA": 3994.8,
-          "slowMA": 4187.75,
-          "momentumPct": -13.32,
-          "rsi14": 45.11,
-          "distanceFromHighPct": -30.85
+          "latest": 3635.5,
+          "fastMA": 3995.9,
+          "slowMA": 4188.41,
+          "momentumPct": -13.17,
+          "rsi14": 45.19,
+          "distanceFromHighPct": -30.72
         }
       },
       "error": null
@@ -340,5 +340,5 @@
       "0-34": "Defensive"
     }
   },
-  "marketRegimeGeneratedAt": "2026-12-21T20:34:41.359661+00:00"
+  "marketRegimeGeneratedAt": "2026-12-21T22:05:20.567330+00:00"
 }
