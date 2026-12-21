@@ -1,15 +1,16 @@
 {
   "generatedFrom": "Official NSE Equity + SME security master + NSE UDiFF EOD bhavcopy",
-  "nseCount": 3246,
-  "uniqueCount": 3246,
-  "eodPriceCount": 3755,
-  "matchedPriceCount": 3097,
-  "marketDate": "2026-12-18",
-  "lastUpdated": "2026-12-18",
+  "nseCount": 3257,
+  "uniqueCount": 3257,
+  "eodPriceCount": 3761,
+  "matchedPriceCount": 3117,
+  "marketDate": "2026-12-21",
+  "lastUpdated": "2026-12-21",
   "mode": "FREE_EOD",
   "note": "NSE-only dashboard.",
-  "deliveryDate": "2026-12-18",
+  "deliveryDate": "2026-12-21",
   "deliverySessionsUsed": [
+    "2026-12-21",
     "2026-12-18",
     "2026-12-17",
     "2026-12-16",
@@ -28,15 +29,14 @@
     "2026-11-27",
     "2026-11-26",
     "2026-11-25",
-    "2026-11-23",
-    "2026-11-20"
+    "2026-11-23"
   ],
-  "todayVolumeCount": 2891,
-  "deliveryVolumeCount": 2891,
-  "deliveryRatioCount": 2843,
-  "deliveryPctCount": 2891,
-  "full5DayDeliveryAverageCount": 2978,
-  "incomplete5DayDeliveryCount": 268,
+  "todayVolumeCount": 2913,
+  "deliveryVolumeCount": 2913,
+  "deliveryRatioCount": 2867,
+  "deliveryPctCount": 2913,
+  "full5DayDeliveryAverageCount": 2997,
+  "incomplete5DayDeliveryCount": 260,
   "deliveryAverageRule": "Previous 5 available stock delivery records",
   "deliveryAverageRequiredRecords": 5,
   "deliveryHistorySessionsLoaded": 20,
@@ -48,16 +48,16 @@
       "available": true,
       "source": "Yahoo Finance",
       "sourceSymbol": "^NSEI",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "historyRows": 1234,
-      "daily": 53,
+      "daily": 43,
       "weekly": 83,
-      "monthly": 90,
-      "overall": 80,
+      "monthly": 95,
+      "overall": 81,
       "dailySignal": {
-        "label": "Warning",
-        "signal": "warning",
-        "emoji": "🟡"
+        "label": "Equity Reduce",
+        "signal": "reduce",
+        "emoji": "🟠"
       },
       "weeklySignal": {
         "label": "Aggressive Stocks",
@@ -76,28 +76,28 @@
       },
       "details": {
         "daily": {
-          "latest": 25660.25,
-          "fastMA": 25782.84,
-          "slowMA": 24444.97,
-          "momentumPct": -0.23,
-          "rsi14": 51.27,
-          "distanceFromHighPct": -1.87
+          "latest": 25728.55,
+          "fastMA": 25793.56,
+          "slowMA": 24504.02,
+          "momentumPct": -0.75,
+          "rsi14": 36.91,
+          "distanceFromHighPct": -1.61
         },
         "weekly": {
-          "latest": 25660.25,
-          "fastMA": 24766.27,
-          "slowMA": 24110.72,
-          "momentumPct": -0.54,
-          "rsi14": 68.19,
-          "distanceFromHighPct": -1.01
+          "latest": 25728.55,
+          "fastMA": 24773.1,
+          "slowMA": 24113.0,
+          "momentumPct": -0.28,
+          "rsi14": 68.95,
+          "distanceFromHighPct": -0.75
         },
         "monthly": {
-          "latest": 25660.25,
-          "fastMA": 24324.72,
-          "slowMA": 23969.08,
-          "momentumPct": 13.44,
-          "rsi14": 49.76,
-          "distanceFromHighPct": -1.87
+          "latest": 25728.55,
+          "fastMA": 24336.11,
+          "slowMA": 23975.91,
+          "momentumPct": 13.74,
+          "rsi14": 50.02,
+          "distanceFromHighPct": -1.61
         }
       },
       "error": null
@@ -141,12 +141,12 @@
       "available": true,
       "source": "Yahoo Finance",
       "sourceSymbol": "GC=F",
-      "date": "2026-12-18",
+      "date": "2026-12-21",
       "historyRows": 1258,
       "daily": 25,
-      "weekly": 20,
+      "weekly": 8,
       "monthly": 5,
-      "overall": 14,
+      "overall": 10,
       "dailySignal": {
         "label": "Defensive Weak",
         "signal": "defensive",
@@ -169,28 +169,28 @@
       },
       "details": {
         "daily": {
-          "latest": 3675.1,
-          "fastMA": 3689.04,
-          "slowMA": 3893.45,
-          "momentumPct": -1.83,
-          "rsi14": 50.74,
-          "distanceFromHighPct": -3.33
+          "latest": 3636.6,
+          "fastMA": 3695.24,
+          "slowMA": 3881.92,
+          "momentumPct": -1.44,
+          "rsi14": 50.71,
+          "distanceFromHighPct": -4.35
         },
         "weekly": {
-          "latest": 3675.1,
-          "fastMA": 3840.62,
-          "slowMA": 4147.97,
-          "momentumPct": 4.54,
-          "rsi14": 29.17,
-          "distanceFromHighPct": -14.95
+          "latest": 3636.6,
+          "fastMA": 3786.45,
+          "slowMA": 4116.19,
+          "momentumPct": -0.08,
+          "rsi14": 27.91,
+          "distanceFromHighPct": -13.75
         },
         "monthly": {
-          "latest": 3675.1,
-          "fastMA": 4002.5,
-          "slowMA": 4192.37,
-          "momentumPct": -12.22,
-          "rsi14": 45.69,
-          "distanceFromHighPct": -29.97
+          "latest": 3636.6,
+          "fastMA": 3996.08,
+          "slowMA": 4188.52,
+          "momentumPct": -13.14,
+          "rsi14": 45.2,
+          "distanceFromHighPct": -30.7
         }
       },
       "error": null
@@ -201,16 +201,16 @@
       "available": true,
       "source": "NSE dashboard Small Cap top-100 market-cap breadth proxy",
       "sourceSymbol": null,
-      "date": "2026-12-18",
+      "date": "2026-12-21",
       "universeSize": 100,
-      "daily": 61,
+      "daily": 35,
       "weekly": 68,
-      "monthly": 64,
-      "overall": 65,
+      "monthly": 65,
+      "overall": 60,
       "dailySignal": {
-        "label": "Selective Buying",
-        "signal": "selective",
-        "emoji": "🟢"
+        "label": "Equity Reduce",
+        "signal": "reduce",
+        "emoji": "🟠"
       },
       "weeklySignal": {
         "label": "Stocks Overweight",
@@ -218,22 +218,22 @@
         "emoji": "🟢"
       },
       "monthlySignal": {
-        "label": "Selective Buying",
-        "signal": "selective",
+        "label": "Stocks Overweight",
+        "signal": "overweight",
         "emoji": "🟢"
       },
       "overallSignal": {
-        "label": "Stocks Overweight",
-        "signal": "overweight",
+        "label": "Selective Buying",
+        "signal": "selective",
         "emoji": "🟢"
       },
       "details": {
         "daily": {
           "method": "Dashboard universe breadth proxy",
           "availableStocks": 100,
-          "positiveBreadthPct": 63.0,
-          "medianReturnPct": 0.54,
-          "returnStrengthScore": 58.94
+          "positiveBreadthPct": 36.0,
+          "medianReturnPct": -0.98,
+          "returnStrengthScore": 33.69
         },
         "weekly": {
           "method": "Dashboard universe breadth proxy",
@@ -245,9 +245,9 @@
         "monthly": {
           "method": "Dashboard universe breadth proxy",
           "availableStocks": 100,
-          "positiveBreadthPct": 63.0,
-          "medianReturnPct": 5.85,
-          "returnStrengthScore": 64.62
+          "positiveBreadthPct": 64.0,
+          "medianReturnPct": 6.33,
+          "returnStrengthScore": 65.83
         }
       },
       "proxy": true,
@@ -260,16 +260,16 @@
       "available": true,
       "source": "Official NSE SME board dashboard breadth proxy",
       "sourceSymbol": null,
-      "date": "2026-12-18",
-      "universeSize": 588,
-      "daily": 47,
+      "date": "2026-12-21",
+      "universeSize": 589,
+      "daily": 42,
       "weekly": null,
       "monthly": null,
-      "overall": 47,
+      "overall": 42,
       "dailySignal": {
-        "label": "Warning",
-        "signal": "warning",
-        "emoji": "🟡"
+        "label": "Equity Reduce",
+        "signal": "reduce",
+        "emoji": "🟠"
       },
       "weeklySignal": {
         "label": "Pending",
@@ -282,17 +282,17 @@
         "emoji": "⚪"
       },
       "overallSignal": {
-        "label": "Warning",
-        "signal": "warning",
-        "emoji": "🟡"
+        "label": "Equity Reduce",
+        "signal": "reduce",
+        "emoji": "🟠"
       },
       "details": {
         "daily": {
           "method": "Dashboard universe breadth proxy",
           "availableStocks": 567,
-          "positiveBreadthPct": 45.86,
-          "medianReturnPct": -0.04,
-          "returnStrengthScore": 49.26
+          "positiveBreadthPct": 41.01,
+          "medianReturnPct": -0.43,
+          "returnStrengthScore": 42.84
         },
         "weekly": {
           "error": "Insufficient proxy breadth",
@@ -308,15 +308,15 @@
       "error": null
     }
   },
-  "dailyRegimeScore": 53.0,
+  "dailyRegimeScore": 43.0,
   "weeklyRegimeScore": 83.0,
-  "monthlyRegimeScore": 90.0,
+  "monthlyRegimeScore": 95.0,
   "marketRegime": {
-    "daily": 53.0,
+    "daily": 43.0,
     "weekly": 83.0,
-    "monthly": 90.0
+    "monthly": 95.0
   },
-  "marketRegimeDate": "2026-12-18",
+  "marketRegimeDate": "2026-12-21",
   "marketRegimeMethod": {
     "scoreRange": "0-100",
     "directAssets": "NIFTY 50, NIFTY Midcap 100 and Gold use historical price series",
@@ -340,5 +340,5 @@
       "0-34": "Defensive"
     }
   },
-  "marketRegimeGeneratedAt": "2026-12-18T18:47:47.971854+00:00"
+  "marketRegimeGeneratedAt": "2026-12-21T20:05:16.013030+00:00"
 }
