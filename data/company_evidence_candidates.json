@@ -1,7 +1,7 @@
 {
   "_meta": {
     "description": "NSE corporate-announcement evidence candidates for Big Move Scanner.",
-    "updated": "2026-12-18",
+    "updated": "2026-12-21",
     "status": "AUTO_VERIFY_STRICT",
     "lookbackDays": 365,
     "maxSymbolsPerRun": 350,
@@ -17,83 +17,16 @@
     },
     "counts": {
       "symbolsScanned": 350,
-      "announcementsSeen": 12847,
-      "rawCapexMatches": 4,
-      "negativeCapexRejected": 263,
+      "announcementsSeen": 14404,
+      "rawCapexMatches": 0,
+      "negativeCapexRejected": 321,
       "rawTailwindMatches": 0,
-      "symbolsWithCandidates": 3,
-      "capexCandidates": 3,
+      "symbolsWithCandidates": 0,
+      "capexCandidates": 0,
       "tailwindCandidates": 0,
       "autoVerifiedCapex": 0,
       "fetchFailures": 0
     }
   },
-  "stocks": {
-    "GEMAROMA": {
-      "name": "Gem Aromatics Limited",
-      "board": "MAIN",
-      "capex": [
-        {
-          "type": "capex",
-          "eventClass": "COMMISSIONING_OR_PRODUCTION",
-          "evidenceStrength": 90,
-          "reason": "Commissioning / Commercial Operations. Commencement of commercial production/operations",
-          "subject": "",
-          "details": "Commencement of commercial production/operations",
-          "source": "https://nsearchives.nseindia.in/corporate/GEMAROMATICS2024_26022026205540_Intimation.pdf",
-          "sourceDate": "26-Feb-2026 20:55:55",
-          "matchedTerms": [
-            "commercial production"
-          ],
-          "sourceType": "NSE_CORPORATE_ANNOUNCEMENT",
-          "candidateStatus": "REVIEW_REQUIRED",
-          "candidateBuilt": "2026-12-18"
-        }
-      ]
-    },
-    "KOTARISUG": {
-      "name": "Kothari Sugars And Chemicals Limited",
-      "board": "MAIN",
-      "capex": [
-        {
-          "type": "capex",
-          "eventClass": "COMMISSIONING_OR_PRODUCTION",
-          "evidenceStrength": 90,
-          "reason": "Commissioning / Commercial Operations. Commencement of commercial production/operations",
-          "subject": "",
-          "details": "Commencement of commercial production/operations",
-          "source": "https://nsearchives.nseindia.in/corporate/KOTARISUG_10122026170230_KTR_Commencement_Intimation_10122026.pdf",
-          "sourceDate": "10-Dec-2026 17:03:17",
-          "matchedTerms": [
-            "commercial production"
-          ],
-          "sourceType": "NSE_CORPORATE_ANNOUNCEMENT",
-          "candidateStatus": "REVIEW_REQUIRED",
-          "candidateBuilt": "2026-12-18"
-        }
-      ]
-    },
-    "MANIKA": {
-      "name": "Manika Plastech Limited",
-      "board": "MAIN",
-      "capex": [
-        {
-          "type": "capex",
-          "eventClass": "CAPACITY_EXPANSION",
-          "evidenceStrength": 100,
-          "reason": "Capacity Expansion. Capacity addition",
-          "subject": "",
-          "details": "Capacity addition",
-          "source": "https://nsearchives.nseindia.in/corporate/MANIKAPLASTECH_08122026184220_Reg_30_BM_outcome_capacity_addition.pdf",
-          "sourceDate": "08-Dec-2026 18:42:34",
-          "matchedTerms": [
-            "capacity addition"
-          ],
-          "sourceType": "NSE_CORPORATE_ANNOUNCEMENT",
-          "candidateStatus": "REVIEW_REQUIRED",
-          "candidateBuilt": "2026-12-18"
-        }
-      ]
-    }
-  }
+  "stocks": {}
 }
