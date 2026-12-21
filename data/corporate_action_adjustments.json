@@ -1531,10 +1531,10 @@
   },
   "meta": {
     "acceptedActions": 111,
-    "dashboardSymbols": 3257,
+    "dashboardSymbols": 3246,
     "downloadedRecords": 2357,
     "fromDate": "2025-09-28",
-    "generatedAt": "2026-12-21T20:30:41.606042+00:00",
+    "generatedAt": "2026-12-21T22:01:17.316831+00:00",
     "method": "Historical raw price divided by cumulative Bonus/Split factor for actions after historical date.",
     "skippedAmbiguousActions": 3,
     "source": "NSE Corporate Actions",
