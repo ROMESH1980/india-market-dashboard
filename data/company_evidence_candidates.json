@@ -1,7 +1,7 @@
 {
   "_meta": {
     "description": "NSE corporate-announcement evidence candidates for Big Move Scanner.",
-    "updated": "2026-12-21",
+    "updated": "2026-12-22",
     "status": "AUTO_VERIFY_STRICT",
     "lookbackDays": 365,
     "maxSymbolsPerRun": 350,
@@ -17,16 +17,61 @@
     },
     "counts": {
       "symbolsScanned": 350,
-      "announcementsSeen": 14353,
-      "rawCapexMatches": 0,
-      "negativeCapexRejected": 320,
+      "announcementsSeen": 11831,
+      "rawCapexMatches": 2,
+      "negativeCapexRejected": 311,
       "rawTailwindMatches": 0,
-      "symbolsWithCandidates": 0,
-      "capexCandidates": 0,
+      "symbolsWithCandidates": 2,
+      "capexCandidates": 2,
       "tailwindCandidates": 0,
       "autoVerifiedCapex": 0,
       "fetchFailures": 0
     }
   },
-  "stocks": {}
+  "stocks": {
+    "SHALPAINTS": {
+      "name": "Shalimar Paints Limited",
+      "board": "MAIN",
+      "capex": [
+        {
+          "type": "capex",
+          "eventClass": "CAPACITY_EXPANSION",
+          "evidenceStrength": 100,
+          "reason": "Capacity Expansion. Capacity addition",
+          "subject": "",
+          "details": "Capacity addition",
+          "source": "https://nsearchives.nseindia.in/corporate/SHALPAINTS_17122026214304_BSENSEReg30RDCBhubaneswarPlant.pdf",
+          "sourceDate": "17-Dec-2026 21:44:30",
+          "matchedTerms": [
+            "capacity addition"
+          ],
+          "sourceType": "NSE_CORPORATE_ANNOUNCEMENT",
+          "candidateStatus": "REVIEW_REQUIRED",
+          "candidateBuilt": "2026-12-22"
+        }
+      ]
+    },
+    "CRYSTALCP": {
+      "name": "Crystal Crop Protection Limited",
+      "board": "MAIN",
+      "capex": [
+        {
+          "type": "capex",
+          "eventClass": "CAPACITY_EXPANSION",
+          "evidenceStrength": 100,
+          "reason": "Capacity Expansion. Capacity addition",
+          "subject": "",
+          "details": "Capacity addition",
+          "source": "https://nsearchives.nseindia.in/corporate/crystalcrop_08122026201416_Capacity_addition.pdf",
+          "sourceDate": "08-Dec-2026 20:22:24",
+          "matchedTerms": [
+            "capacity addition"
+          ],
+          "sourceType": "NSE_CORPORATE_ANNOUNCEMENT",
+          "candidateStatus": "REVIEW_REQUIRED",
+          "candidateBuilt": "2026-12-22"
+        }
+      ]
+    }
+  }
 }
