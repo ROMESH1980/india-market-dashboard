@@ -16503,5 +16503,15 @@
     "sector": "Consumer Cyclical",
     "industry": "Lodging",
     "source": "Yahoo Finance"
+  },
+  "ADD": {
+    "sector": "Unclassified",
+    "industry": "Unclassified",
+    "source": "Unavailable"
+  },
+  "DASRA": {
+    "sector": "Unclassified",
+    "industry": "Unclassified",
+    "source": "Unavailable"
   }
 }
