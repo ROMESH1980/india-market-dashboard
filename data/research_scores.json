@@ -12991,7 +12991,7 @@
       "tailwindScore": 76.0,
       "macroSupport": null,
       "valueMigration": 65.54,
-      "futureGrowth": 74.96,
+      "futureGrowth": 74.6,
       "fundamentalQuality": 60.29,
       "capexScore": 90.0,
       "researchReasons": {
@@ -16675,7 +16675,7 @@
       "tailwindScore": 88.0,
       "macroSupport": 85,
       "valueMigration": 64.55,
-      "futureGrowth": 59.1,
+      "futureGrowth": 59.08,
       "fundamentalQuality": 67.74,
       "capexScore": 80.0,
       "researchReasons": {
@@ -17799,19 +17799,19 @@
         "futureGrowth": {
           "reason": "Automated screening proxy based on revenue growth 57.8%.",
           "source": "methodology.html#future-growth",
-          "sourceDate": "2026-12-22",
+          "sourceDate": "2026-12-23",
           "mode": "AUTOMATED"
         },
         "fundamentalQuality": {
           "reason": "Automated screening proxy based on ROE 1.4%, profit margin 14.6%, operating margin 2.8%, debt/equity 21.4, current ratio 0.98, positive free cash flow, positive operating cash flow.",
           "source": "methodology.html#fundamental",
-          "sourceDate": "2026-12-22",
+          "sourceDate": "2026-12-23",
           "mode": "AUTOMATED"
         },
         "capex": {
           "reason": "Automated screening proxy: capital expenditure is 0.29× operating cash flow.",
           "source": "methodology.html#capex",
-          "sourceDate": "2026-12-22",
+          "sourceDate": "2026-12-23",
           "mode": "AUTOMATED"
         }
       }
@@ -17860,17 +17860,17 @@
         "futureGrowth": {
           "reason": "Automated screening proxy based on revenue growth -29.8%, earnings growth 33.3%, quarterly earnings growth 11.9%.",
           "source": "methodology.html#future-growth",
-          "sourceDate": "2026-12-22",
+          "sourceDate": "2026-12-23",
           "mode": "AUTOMATED"
         },
         "fundamentalQuality": {
           "reason": "Automated screening proxy based on ROE 10.3%, profit margin 13.0%, operating margin 12.8%, debt/equity 44.6, current ratio 1.38, negative free cash flow, positive operating cash flow.",
           "source": "methodology.html#fundamental",
-          "sourceDate": "2026-12-22",
+          "sourceDate": "2026-12-23",
           "mode": "AUTOMATED"
         },
         "capex": {
-          "reason": "Automated financial-data refresh failed: Too Many Requests. Rate limited. Try after a while.",
+          "reason": "Automated screening proxy unavailable: capital expenditure data not available.",
           "source": "methodology.html#capex",
           "sourceDate": "2026-12-23",
           "mode": "AUTOMATED"
@@ -17921,19 +17921,19 @@
         "futureGrowth": {
           "reason": "Automated screening proxy based on revenue growth 604.2%, earnings growth 104.5%, quarterly earnings growth 105.4%.",
           "source": "methodology.html#future-growth",
-          "sourceDate": "2026-12-22",
+          "sourceDate": "2026-12-23",
           "mode": "AUTOMATED"
         },
         "fundamentalQuality": {
           "reason": "Automated screening proxy based on ROE 15.6%, profit margin 0.5%, operating margin 0.6%, debt/equity 14.1, current ratio 3.40, negative free cash flow, negative operating cash flow.",
           "source": "methodology.html#fundamental",
-          "sourceDate": "2026-12-22",
+          "sourceDate": "2026-12-23",
           "mode": "AUTOMATED"
         },
         "capex": {
           "reason": "Automated screening proxy: CAPEX detected, but positive operating cash flow was unavailable for comparison.",
           "source": "methodology.html#capex",
-          "sourceDate": "2026-12-22",
+          "sourceDate": "2026-12-23",
           "mode": "AUTOMATED"
         }
       }
@@ -17982,19 +17982,19 @@
         "futureGrowth": {
           "reason": "Automated screening proxy based on revenue growth 2.1%, earnings growth -26.6%, quarterly earnings growth -26.5%.",
           "source": "methodology.html#future-growth",
-          "sourceDate": "2026-12-22",
+          "sourceDate": "2026-12-23",
           "mode": "AUTOMATED"
         },
         "fundamentalQuality": {
           "reason": "Automated screening proxy based on ROE 5.6%, profit margin 3.2%, operating margin 4.2%, debt/equity 0.7, current ratio 2.83, positive free cash flow, positive operating cash flow.",
           "source": "methodology.html#fundamental",
-          "sourceDate": "2026-12-22",
+          "sourceDate": "2026-12-23",
           "mode": "AUTOMATED"
         },
         "capex": {
           "reason": "Automated screening proxy: capital expenditure is 0.34× operating cash flow.",
           "source": "methodology.html#capex",
-          "sourceDate": "2026-12-22",
+          "sourceDate": "2026-12-23",
           "mode": "AUTOMATED"
         }
       }
@@ -18084,19 +18084,19 @@
         "futureGrowth": {
           "reason": "Automated screening proxy based on revenue growth -1.1%, earnings growth -45.6%, quarterly earnings growth -45.6%.",
           "source": "methodology.html#future-growth",
-          "sourceDate": "2026-12-22",
+          "sourceDate": "2026-12-23",
           "mode": "AUTOMATED"
         },
         "fundamentalQuality": {
           "reason": "Automated screening proxy based on ROE 10.0%, profit margin 80.4%, operating margin 92.4%, debt/equity 18.2, current ratio 5.41, positive operating cash flow.",
           "source": "methodology.html#fundamental",
-          "sourceDate": "2026-12-22",
+          "sourceDate": "2026-12-23",
           "mode": "AUTOMATED"
         },
         "capex": {
           "reason": "Automated screening proxy: capital expenditure is 0.23× operating cash flow.",
           "source": "methodology.html#capex",
-          "sourceDate": "2026-12-22",
+          "sourceDate": "2026-12-23",
           "mode": "AUTOMATED"
         }
       }
@@ -18120,7 +18120,7 @@
       "tailwindScore": 70.0,
       "macroSupport": 60,
       "valueMigration": 70.39,
-      "futureGrowth": 82.88,
+      "futureGrowth": 83.09,
       "fundamentalQuality": 46.25,
       "capexScore": 90.0,
       "researchReasons": {
@@ -18145,19 +18145,19 @@
         "futureGrowth": {
           "reason": "Automated screening proxy based on revenue growth 75.7%, earnings growth 142.6%, quarterly earnings growth 141.0%.",
           "source": "methodology.html#future-growth",
-          "sourceDate": "2026-12-22",
+          "sourceDate": "2026-12-23",
           "mode": "AUTOMATED"
         },
         "fundamentalQuality": {
           "reason": "Automated screening proxy based on ROE 23.2%, profit margin 4.1%, operating margin 6.0%, debt/equity 191.5, current ratio 0.67, negative free cash flow, positive operating cash flow.",
           "source": "methodology.html#fundamental",
-          "sourceDate": "2026-12-22",
+          "sourceDate": "2026-12-23",
           "mode": "AUTOMATED"
         },
         "capex": {
           "reason": "Automated screening proxy: capital expenditure is 8.65× operating cash flow.",
           "source": "methodology.html#capex",
-          "sourceDate": "2026-12-22",
+          "sourceDate": "2026-12-23",
           "mode": "AUTOMATED"
         }
       }
@@ -18206,19 +18206,19 @@
         "futureGrowth": {
           "reason": "Automated screening proxy based on revenue growth 28.7%, earnings growth -9.8%, quarterly earnings growth -9.8%.",
           "source": "methodology.html#future-growth",
-          "sourceDate": "2026-12-22",
+          "sourceDate": "2026-12-23",
           "mode": "AUTOMATED"
         },
         "fundamentalQuality": {
           "reason": "Automated screening proxy based on ROE 19.0%, profit margin 5.7%, operating margin 6.6%, debt/equity 4.6, current ratio 2.54, positive free cash flow, positive operating cash flow.",
           "source": "methodology.html#fundamental",
-          "sourceDate": "2026-12-22",
+          "sourceDate": "2026-12-23",
           "mode": "AUTOMATED"
         },
         "capex": {
           "reason": "Automated screening proxy: capital expenditure is 0.27× operating cash flow.",
           "source": "methodology.html#capex",
-          "sourceDate": "2026-12-22",
+          "sourceDate": "2026-12-23",
           "mode": "AUTOMATED"
         }
       }
@@ -18267,19 +18267,19 @@
         "futureGrowth": {
           "reason": "Automated screening proxy based on revenue growth 43.5%, earnings growth 67.3%, quarterly earnings growth 67.3%.",
           "source": "methodology.html#future-growth",
-          "sourceDate": "2026-12-22",
+          "sourceDate": "2026-12-23",
           "mode": "AUTOMATED"
         },
         "fundamentalQuality": {
           "reason": "Automated screening proxy based on ROE 18.3%, profit margin 8.2%, operating margin 10.2%, debt/equity 1.1, current ratio 3.10, positive free cash flow, positive operating cash flow.",
           "source": "methodology.html#fundamental",
-          "sourceDate": "2026-12-22",
+          "sourceDate": "2026-12-23",
           "mode": "AUTOMATED"
         },
         "capex": {
           "reason": "Automated screening proxy: capital expenditure is 0.42× operating cash flow.",
           "source": "methodology.html#capex",
-          "sourceDate": "2026-12-22",
+          "sourceDate": "2026-12-23",
           "mode": "AUTOMATED"
         }
       }
@@ -18328,19 +18328,19 @@
         "futureGrowth": {
           "reason": "Automated screening proxy based on revenue growth 59.0%, earnings growth 129.2%, quarterly earnings growth 129.1%.",
           "source": "methodology.html#future-growth",
-          "sourceDate": "2026-12-22",
+          "sourceDate": "2026-12-23",
           "mode": "AUTOMATED"
         },
         "fundamentalQuality": {
           "reason": "Automated screening proxy based on ROE 106.7%, profit margin 3.2%, operating margin 4.7%, debt/equity 209.4, current ratio 0.99, negative free cash flow, positive operating cash flow.",
           "source": "methodology.html#fundamental",
-          "sourceDate": "2026-12-22",
+          "sourceDate": "2026-12-23",
           "mode": "AUTOMATED"
         },
         "capex": {
           "reason": "Automated screening proxy: capital expenditure is 0.12× operating cash flow.",
           "source": "methodology.html#capex",
-          "sourceDate": "2026-12-22",
+          "sourceDate": "2026-12-23",
           "mode": "AUTOMATED"
         }
       }
@@ -18389,19 +18389,19 @@
         "futureGrowth": {
           "reason": "Automated screening proxy based on revenue growth -2.5%.",
           "source": "methodology.html#future-growth",
-          "sourceDate": "2026-12-22",
+          "sourceDate": "2026-12-23",
           "mode": "AUTOMATED"
         },
         "fundamentalQuality": {
           "reason": "Automated screening proxy based on ROE 7.6%, profit margin 3.0%, operating margin 7.0%, debt/equity 36.9, current ratio 1.61, positive free cash flow, positive operating cash flow.",
           "source": "methodology.html#fundamental",
-          "sourceDate": "2026-12-22",
+          "sourceDate": "2026-12-23",
           "mode": "AUTOMATED"
         },
         "capex": {
           "reason": "Automated screening proxy: capital expenditure is 0.69× operating cash flow.",
           "source": "methodology.html#capex",
-          "sourceDate": "2026-12-22",
+          "sourceDate": "2026-12-23",
           "mode": "AUTOMATED"
         }
       }
@@ -18425,7 +18425,7 @@
       "tailwindScore": 92.0,
       "macroSupport": null,
       "valueMigration": 79.19,
-      "futureGrowth": 91.49,
+      "futureGrowth": 91.53,
       "fundamentalQuality": 65.65,
       "capexScore": 90.0,
       "researchReasons": {
@@ -18450,19 +18450,19 @@
         "futureGrowth": {
           "reason": "Automated screening proxy based on revenue growth 37.4%, earnings growth 59.2%, quarterly earnings growth 59.5%.",
           "source": "methodology.html#future-growth",
-          "sourceDate": "2026-12-22",
+          "sourceDate": "2026-12-23",
           "mode": "AUTOMATED"
         },
         "fundamentalQuality": {
           "reason": "Automated screening proxy based on ROE 20.5%, profit margin 7.8%, operating margin 10.2%, debt/equity 42.8, current ratio 1.74, negative free cash flow, positive operating cash flow.",
           "source": "methodology.html#fundamental",
-          "sourceDate": "2026-12-22",
+          "sourceDate": "2026-12-23",
           "mode": "AUTOMATED"
         },
         "capex": {
           "reason": "Automated screening proxy: capital expenditure is 0.94× operating cash flow.",
           "source": "methodology.html#capex",
-          "sourceDate": "2026-12-22",
+          "sourceDate": "2026-12-23",
           "mode": "AUTOMATED"
         }
       }
@@ -18552,19 +18552,19 @@
         "futureGrowth": {
           "reason": "Automated screening proxy based on revenue growth -22.3%.",
           "source": "methodology.html#future-growth",
-          "sourceDate": "2026-12-22",
+          "sourceDate": "2026-12-23",
           "mode": "AUTOMATED"
         },
         "fundamentalQuality": {
           "reason": "Automated screening proxy based on ROE 2.3%, profit margin 5.1%, operating margin -2.8%, debt/equity 39.2, current ratio 1.96, negative free cash flow, negative operating cash flow.",
           "source": "methodology.html#fundamental",
-          "sourceDate": "2026-12-22",
+          "sourceDate": "2026-12-23",
           "mode": "AUTOMATED"
         },
         "capex": {
           "reason": "Automated screening proxy: CAPEX detected, but positive operating cash flow was unavailable for comparison.",
           "source": "methodology.html#capex",
-          "sourceDate": "2026-12-22",
+          "sourceDate": "2026-12-23",
           "mode": "AUTOMATED"
         }
       }
@@ -18613,19 +18613,19 @@
         "futureGrowth": {
           "reason": "Automated screening proxy based on revenue growth 34.3%, earnings growth 73.3%, quarterly earnings growth 59.6%.",
           "source": "methodology.html#future-growth",
-          "sourceDate": "2026-12-22",
+          "sourceDate": "2026-12-23",
           "mode": "AUTOMATED"
         },
         "fundamentalQuality": {
           "reason": "Automated screening proxy based on ROE 5.9%, profit margin 7.6%, operating margin 14.4%, debt/equity 30.7, current ratio 1.83, negative free cash flow, positive operating cash flow.",
           "source": "methodology.html#fundamental",
-          "sourceDate": "2026-12-22",
+          "sourceDate": "2026-12-23",
           "mode": "AUTOMATED"
         },
         "capex": {
           "reason": "Automated screening proxy: capital expenditure is 9.23× operating cash flow.",
           "source": "methodology.html#capex",
-          "sourceDate": "2026-12-22",
+          "sourceDate": "2026-12-23",
           "mode": "AUTOMATED"
         }
       }
@@ -18674,19 +18674,19 @@
         "futureGrowth": {
           "reason": "Automated screening proxy based on revenue growth 8.9%, earnings growth -55.0%, quarterly earnings growth -55.0%.",
           "source": "methodology.html#future-growth",
-          "sourceDate": "2026-12-22",
+          "sourceDate": "2026-12-23",
           "mode": "AUTOMATED"
         },
         "fundamentalQuality": {
           "reason": "Automated screening proxy based on ROE 13.7%, profit margin 6.9%, operating margin 7.1%, debt/equity 0.3, current ratio 4.09, negative free cash flow, negative operating cash flow.",
           "source": "methodology.html#fundamental",
-          "sourceDate": "2026-12-22",
+          "sourceDate": "2026-12-23",
           "mode": "AUTOMATED"
         },
         "capex": {
           "reason": "Automated screening proxy: capital expenditure is 0.16× operating cash flow.",
           "source": "methodology.html#capex",
-          "sourceDate": "2026-12-22",
+          "sourceDate": "2026-12-23",
           "mode": "AUTOMATED"
         }
       }
@@ -18776,19 +18776,19 @@
         "futureGrowth": {
           "reason": "Automated screening proxy based on revenue growth 17.8%, earnings growth 8.7%, quarterly earnings growth 8.5%.",
           "source": "methodology.html#future-growth",
-          "sourceDate": "2026-12-22",
+          "sourceDate": "2026-12-23",
           "mode": "AUTOMATED"
         },
         "fundamentalQuality": {
           "reason": "Automated screening proxy based on ROE 12.7%, profit margin 4.2%, operating margin 5.9%, debt/equity 16.3, current ratio 1.72, negative free cash flow, positive operating cash flow.",
           "source": "methodology.html#fundamental",
-          "sourceDate": "2026-12-22",
+          "sourceDate": "2026-12-23",
           "mode": "AUTOMATED"
         },
         "capex": {
           "reason": "Automated screening proxy: capital expenditure is 1.19× operating cash flow.",
           "source": "methodology.html#capex",
-          "sourceDate": "2026-12-22",
+          "sourceDate": "2026-12-23",
           "mode": "AUTOMATED"
         }
       }
@@ -18837,19 +18837,19 @@
         "futureGrowth": {
           "reason": "Automated screening proxy based on revenue growth 46.5%, earnings growth -11.3%, quarterly earnings growth -4.1%.",
           "source": "methodology.html#future-growth",
-          "sourceDate": "2026-12-22",
+          "sourceDate": "2026-12-23",
           "mode": "AUTOMATED"
         },
         "fundamentalQuality": {
           "reason": "Automated screening proxy based on ROE 6.9%, profit margin 2.8%, operating margin 3.1%, debt/equity 9.2, current ratio 1.95, negative free cash flow, positive operating cash flow.",
           "source": "methodology.html#fundamental",
-          "sourceDate": "2026-12-22",
+          "sourceDate": "2026-12-23",
           "mode": "AUTOMATED"
         },
         "capex": {
           "reason": "Automated screening proxy: capital expenditure is 0.64× operating cash flow.",
           "source": "methodology.html#capex",
-          "sourceDate": "2026-12-22",
+          "sourceDate": "2026-12-23",
           "mode": "AUTOMATED"
         }
       }
@@ -18898,19 +18898,19 @@
         "futureGrowth": {
           "reason": "Automated screening proxy based on revenue growth 6.0%, earnings growth 12.8%, quarterly earnings growth 39.5%.",
           "source": "methodology.html#future-growth",
-          "sourceDate": "2026-12-22",
+          "sourceDate": "2026-12-23",
           "mode": "AUTOMATED"
         },
         "fundamentalQuality": {
           "reason": "Automated screening proxy based on ROE 10.0%, profit margin 5.0%, operating margin 11.0%, debt/equity 77.4, current ratio 2.53, negative free cash flow, positive operating cash flow.",
           "source": "methodology.html#fundamental",
-          "sourceDate": "2026-12-22",
+          "sourceDate": "2026-12-23",
           "mode": "AUTOMATED"
         },
         "capex": {
           "reason": "Automated screening proxy: capital expenditure is 1.51× operating cash flow.",
           "source": "methodology.html#capex",
-          "sourceDate": "2026-12-22",
+          "sourceDate": "2026-12-23",
           "mode": "AUTOMATED"
         }
       }
@@ -19041,19 +19041,19 @@
         "futureGrowth": {
           "reason": "Automated screening proxy based on revenue growth 12.1%, earnings growth -66.7%, quarterly earnings growth -61.1%.",
           "source": "methodology.html#future-growth",
-          "sourceDate": "2026-12-22",
+          "sourceDate": "2026-12-23",
           "mode": "AUTOMATED"
         },
         "fundamentalQuality": {
           "reason": "Automated screening proxy based on ROE 17.8%, profit margin 5.3%, operating margin 5.3%, debt/equity 20.5, current ratio 1.27.",
           "source": "methodology.html#fundamental",
-          "sourceDate": "2026-12-22",
+          "sourceDate": "2026-12-23",
           "mode": "AUTOMATED"
         },
         "capex": {
           "reason": "Automated screening proxy: capital expenditure is 1.27× operating cash flow.",
           "source": "methodology.html#capex",
-          "sourceDate": "2026-12-22",
+          "sourceDate": "2026-12-23",
           "mode": "AUTOMATED"
         }
       }
@@ -19102,19 +19102,19 @@
         "futureGrowth": {
           "reason": "Automated screening proxy based on revenue growth 16.6%, earnings growth 68.8%, quarterly earnings growth 72.0%.",
           "source": "methodology.html#future-growth",
-          "sourceDate": "2026-12-22",
+          "sourceDate": "2026-12-23",
           "mode": "AUTOMATED"
         },
         "fundamentalQuality": {
           "reason": "Automated screening proxy based on ROE 7.0%, profit margin 9.5%, operating margin 19.7%, debt/equity 7.2, current ratio 5.14, positive operating cash flow.",
           "source": "methodology.html#fundamental",
-          "sourceDate": "2026-12-22",
+          "sourceDate": "2026-12-23",
           "mode": "AUTOMATED"
         },
         "capex": {
           "reason": "Automated screening proxy: capital expenditure is 0.07× operating cash flow.",
           "source": "methodology.html#capex",
-          "sourceDate": "2026-12-22",
+          "sourceDate": "2026-12-23",
           "mode": "AUTOMATED"
         }
       }
@@ -19204,19 +19204,19 @@
         "futureGrowth": {
           "reason": "Automated screening proxy based on revenue growth 41.2%, earnings growth 15.5%, quarterly earnings growth 12.3%.",
           "source": "methodology.html#future-growth",
-          "sourceDate": "2026-12-22",
+          "sourceDate": "2026-12-23",
           "mode": "AUTOMATED"
         },
         "fundamentalQuality": {
           "reason": "Automated screening proxy based on ROE 4.9%, profit margin 4.1%, operating margin 4.8%, debt/equity 20.3, current ratio 2.66, negative free cash flow, negative operating cash flow.",
           "source": "methodology.html#fundamental",
-          "sourceDate": "2026-12-22",
+          "sourceDate": "2026-12-23",
           "mode": "AUTOMATED"
         },
         "capex": {
           "reason": "Automated screening proxy: capital expenditure is 1.74× operating cash flow.",
           "source": "methodology.html#capex",
-          "sourceDate": "2026-12-22",
+          "sourceDate": "2026-12-23",
           "mode": "AUTOMATED"
         }
       }
@@ -19306,19 +19306,19 @@
         "futureGrowth": {
           "reason": "Automated screening proxy based on revenue growth 35.6%, earnings growth 133.3%, quarterly earnings growth 132.2%.",
           "source": "methodology.html#future-growth",
-          "sourceDate": "2026-12-22",
+          "sourceDate": "2026-12-23",
           "mode": "AUTOMATED"
         },
         "fundamentalQuality": {
           "reason": "Automated screening proxy based on ROE 17.7%, profit margin 11.5%, operating margin 14.5%, debt/equity 14.0, current ratio 2.93, positive free cash flow, positive operating cash flow.",
           "source": "methodology.html#fundamental",
-          "sourceDate": "2026-12-22",
+          "sourceDate": "2026-12-23",
           "mode": "AUTOMATED"
         },
         "capex": {
           "reason": "Automated screening proxy: capital expenditure is 1.95× operating cash flow.",
           "source": "methodology.html#capex",
-          "sourceDate": "2026-12-22",
+          "sourceDate": "2026-12-23",
           "mode": "AUTOMATED"
         }
       }
@@ -19367,19 +19367,19 @@
         "futureGrowth": {
           "reason": "Automated screening proxy based on revenue growth 19.6%, earnings growth 94.6%, quarterly earnings growth 92.8%.",
           "source": "methodology.html#future-growth",
-          "sourceDate": "2026-12-22",
+          "sourceDate": "2026-12-23",
           "mode": "AUTOMATED"
         },
         "fundamentalQuality": {
           "reason": "Automated screening proxy based on ROE 18.0%, profit margin 6.0%, operating margin 12.2%, debt/equity 250.5, current ratio 0.71, positive free cash flow, positive operating cash flow.",
           "source": "methodology.html#fundamental",
-          "sourceDate": "2026-12-22",
+          "sourceDate": "2026-12-23",
           "mode": "AUTOMATED"
         },
         "capex": {
           "reason": "Automated screening proxy: capital expenditure is 0.34× operating cash flow.",
           "source": "methodology.html#capex",
-          "sourceDate": "2026-12-22",
+          "sourceDate": "2026-12-23",
           "mode": "AUTOMATED"
         }
       }
@@ -19403,7 +19403,7 @@
       "tailwindScore": 70.0,
       "macroSupport": 60,
       "valueMigration": 62.99,
-      "futureGrowth": 59.79,
+      "futureGrowth": 59.68,
       "fundamentalQuality": 57.62,
       "capexScore": 70.0,
       "researchReasons": {
@@ -19428,19 +19428,19 @@
         "futureGrowth": {
           "reason": "Automated screening proxy based on revenue growth 26.1%, earnings growth -2.1%, quarterly earnings growth -2.3%.",
           "source": "methodology.html#future-growth",
-          "sourceDate": "2026-12-22",
+          "sourceDate": "2026-12-23",
           "mode": "AUTOMATED"
         },
         "fundamentalQuality": {
           "reason": "Automated screening proxy based on ROE 11.1%, profit margin 1.4%, operating margin 2.6%, debt/equity 26.5, current ratio 1.20, negative free cash flow, positive operating cash flow.",
           "source": "methodology.html#fundamental",
-          "sourceDate": "2026-12-22",
+          "sourceDate": "2026-12-23",
           "mode": "AUTOMATED"
         },
         "capex": {
           "reason": "Automated screening proxy: capital expenditure is 0.21× operating cash flow.",
           "source": "methodology.html#capex",
-          "sourceDate": "2026-12-22",
+          "sourceDate": "2026-12-23",
           "mode": "AUTOMATED"
         }
       }
@@ -19530,19 +19530,19 @@
         "futureGrowth": {
           "reason": "Automated screening proxy based on revenue growth 21.1%, earnings growth 39.0%, quarterly earnings growth 39.4%.",
           "source": "methodology.html#future-growth",
-          "sourceDate": "2026-12-22",
+          "sourceDate": "2026-12-23",
           "mode": "AUTOMATED"
         },
         "fundamentalQuality": {
           "reason": "Automated screening proxy based on ROE 13.9%, profit margin 37.0%, operating margin 45.9%, negative operating cash flow.",
           "source": "methodology.html#fundamental",
-          "sourceDate": "2026-12-22",
+          "sourceDate": "2026-12-23",
           "mode": "AUTOMATED"
         },
         "capex": {
           "reason": "Automated screening proxy: CAPEX detected, but positive operating cash flow was unavailable for comparison.",
           "source": "methodology.html#capex",
-          "sourceDate": "2026-12-22",
+          "sourceDate": "2026-12-23",
           "mode": "AUTOMATED"
         }
       }
@@ -19591,19 +19591,19 @@
         "futureGrowth": {
           "reason": "Automated screening proxy based on revenue growth -34.6%, earnings growth 106.7%, quarterly earnings growth 104.8%.",
           "source": "methodology.html#future-growth",
-          "sourceDate": "2026-12-22",
+          "sourceDate": "2026-12-23",
           "mode": "AUTOMATED"
         },
         "fundamentalQuality": {
           "reason": "Automated screening proxy based on ROE 2.4%, profit margin 4.7%, operating margin 8.9%, debt/equity 91.6, current ratio 1.34, negative free cash flow, negative operating cash flow.",
           "source": "methodology.html#fundamental",
-          "sourceDate": "2026-12-22",
+          "sourceDate": "2026-12-23",
           "mode": "AUTOMATED"
         },
         "capex": {
           "reason": "Automated screening proxy: CAPEX detected, but positive operating cash flow was unavailable for comparison.",
           "source": "methodology.html#capex",
-          "sourceDate": "2026-12-22",
+          "sourceDate": "2026-12-23",
           "mode": "AUTOMATED"
         }
       }
@@ -19652,19 +19652,19 @@
         "futureGrowth": {
           "reason": "Automated screening proxy based on revenue growth 7.1%, earnings growth 13928.1%, quarterly earnings growth 15168.5%.",
           "source": "methodology.html#future-growth",
-          "sourceDate": "2026-12-22",
+          "sourceDate": "2026-12-23",
           "mode": "AUTOMATED"
         },
         "fundamentalQuality": {
           "reason": "Automated screening proxy based on ROE 13.4%, profit margin 3.4%, operating margin 4.3%, debt/equity 12.6, current ratio 4.71, positive free cash flow, positive operating cash flow.",
           "source": "methodology.html#fundamental",
-          "sourceDate": "2026-12-22",
+          "sourceDate": "2026-12-23",
           "mode": "AUTOMATED"
         },
         "capex": {
           "reason": "Automated screening proxy: capital expenditure is 0.30× operating cash flow.",
           "source": "methodology.html#capex",
-          "sourceDate": "2026-12-22",
+          "sourceDate": "2026-12-23",
           "mode": "AUTOMATED"
         }
       }
@@ -19713,13 +19713,13 @@
         "futureGrowth": {
           "reason": "Automated screening proxy based on revenue growth -33.7%, earnings growth -69.1%, quarterly earnings growth -63.2%.",
           "source": "methodology.html#future-growth",
-          "sourceDate": "2026-12-22",
+          "sourceDate": "2026-12-23",
           "mode": "AUTOMATED"
         },
         "fundamentalQuality": {
           "reason": "Automated screening proxy based on ROE 19.5%, profit margin 12.0%, operating margin 14.2%, current ratio 2.03, negative free cash flow, negative operating cash flow.",
           "source": "methodology.html#fundamental",
-          "sourceDate": "2026-12-22",
+          "sourceDate": "2026-12-23",
           "mode": "AUTOMATED"
         },
         "capex": {
@@ -149389,17 +149389,17 @@
       }
     },
     "SILLVERTON": {
-      "industryGrowth1M": null,
-      "industryGrowth3M": null,
-      "industryGrowth6M": null,
-      "industryRating": null,
+      "industryGrowth1M": -3.5772,
+      "industryGrowth3M": -15.38,
+      "industryGrowth6M": -9.94,
+      "industryRating": 45,
       "stockMomentumRating": null,
-      "sectorGrowth1M": null,
-      "sectorGrowthSource": null,
+      "sectorGrowth1M": -4.0333,
+      "sectorGrowthSource": "SECTOR_STOCK_MEDIAN",
       "stockGrowth1M": null,
       "stockGrowth3M": null,
       "stockGrowth6M": null,
-      "sectorStrength": null,
+      "sectorStrength": 24.14,
       "stockStrength1M": null,
       "stockStrength3M": null,
       "stockStrength6M": null,
@@ -149411,7 +149411,12 @@
       "fundamentalQuality": null,
       "capexScore": null,
       "researchReasons": {
-        "tailwind": {},
+        "tailwind": {
+          "reason": "Automated screening proxy unavailable: no mapped structural-tailwind rule for this sector/industry.",
+          "source": "methodology.html#tailwind",
+          "sourceDate": "2026-12-23",
+          "mode": "AUTOMATED"
+        },
         "macro": {
           "reason": "Automated Macro screening proxy unavailable: no mapped Macro-support rule for this sector/industry.",
           "source": "methodology.html#macro",
@@ -149424,9 +149429,24 @@
           "sourceDate": "2026-12-23",
           "mode": "AUTOMATED_PROXY"
         },
-        "futureGrowth": {},
-        "fundamentalQuality": {},
-        "capex": {}
+        "futureGrowth": {
+          "reason": "Automated financial-data refresh failed: Too Many Requests. Rate limited. Try after a while.",
+          "source": "methodology.html#future-growth",
+          "sourceDate": "2026-12-23",
+          "mode": "AUTOMATED"
+        },
+        "fundamentalQuality": {
+          "reason": "Automated financial-data refresh failed: Too Many Requests. Rate limited. Try after a while.",
+          "source": "methodology.html#fundamental",
+          "sourceDate": "2026-12-23",
+          "mode": "AUTOMATED"
+        },
+        "capex": {
+          "reason": "Automated financial-data refresh failed: Too Many Requests. Rate limited. Try after a while.",
+          "source": "methodology.html#capex",
+          "sourceDate": "2026-12-23",
+          "mode": "AUTOMATED"
+        }
       }
     },
     "SILVERTUC": {
@@ -159526,34 +159546,39 @@
       }
     },
     "SVATANTRA": {
-      "industryGrowth1M": null,
-      "industryGrowth3M": null,
-      "industryGrowth6M": null,
-      "industryRating": null,
+      "industryGrowth1M": -6.0397,
+      "industryGrowth3M": -12.965,
+      "industryGrowth6M": -11.79,
+      "industryRating": 34,
       "stockMomentumRating": null,
-      "sectorGrowth1M": null,
-      "sectorGrowthSource": null,
+      "sectorGrowth1M": -4.005,
+      "sectorGrowthSource": "SECTOR_STOCK_MEDIAN",
       "stockGrowth1M": null,
       "stockGrowth3M": null,
       "stockGrowth6M": null,
-      "sectorStrength": null,
+      "sectorStrength": 31.03,
       "stockStrength1M": null,
       "stockStrength3M": null,
       "stockStrength6M": null,
-      "strengthBenchmark": "^CRSLDX",
-      "tailwindScore": null,
-      "macroSupport": null,
+      "strengthBenchmark": "^CNXFINANCE",
+      "tailwindScore": 78.0,
+      "macroSupport": 70,
       "valueMigration": 79.28,
       "futureGrowth": null,
       "fundamentalQuality": null,
       "capexScore": null,
       "researchReasons": {
-        "tailwind": {},
+        "tailwind": {
+          "reason": "Automated screening proxy: financialisation, credit penetration and formalisation support long-term sector growth.",
+          "source": "methodology.html#tailwind",
+          "sourceDate": "2026-12-23",
+          "mode": "AUTOMATED"
+        },
         "macro": {
-          "reason": "Automated Macro screening proxy unavailable: no mapped Macro-support rule for this sector/industry.",
+          "reason": "Automated Macro screening proxy: financialisation, formalisation and credit penetration support sector growth.",
           "source": "methodology.html#macro",
           "sourceDate": "2026-12-23",
-          "mode": "PENDING"
+          "mode": "AUTOMATED"
         },
         "valueMigration": {
           "reason": "AUTOMATED screening proxy only — NOT verified business Value Migration. Current score uses 60% short-term price-momentum component (65.6) and 40% turnover-percentile component (99.8). Verified Value Migration requires company/business evidence showing a structural shift such as market-share migration, import substitution, organised-market gains, technology transition or movement toward higher-value products.",
@@ -159561,9 +159586,24 @@
           "sourceDate": "2026-12-23",
           "mode": "AUTOMATED_PROXY"
         },
-        "futureGrowth": {},
-        "fundamentalQuality": {},
-        "capex": {}
+        "futureGrowth": {
+          "reason": "Automated financial-data refresh failed: Too Many Requests. Rate limited. Try after a while.",
+          "source": "methodology.html#future-growth",
+          "sourceDate": "2026-12-23",
+          "mode": "AUTOMATED"
+        },
+        "fundamentalQuality": {
+          "reason": "Automated financial-data refresh failed: Too Many Requests. Rate limited. Try after a while.",
+          "source": "methodology.html#fundamental",
+          "sourceDate": "2026-12-23",
+          "mode": "AUTOMATED"
+        },
+        "capex": {
+          "reason": "Automated financial-data refresh failed: Too Many Requests. Rate limited. Try after a while.",
+          "source": "methodology.html#capex",
+          "sourceDate": "2026-12-23",
+          "mode": "AUTOMATED"
+        }
       }
     },
     "SVPGLOB": {
