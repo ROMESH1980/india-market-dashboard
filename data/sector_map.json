@@ -16523,5 +16523,30 @@
     "sector": "Financial Services",
     "industry": "Credit Services",
     "source": "Yahoo Finance"
+  },
+  "APPLCONTNR": {
+    "sector": "Industrials",
+    "industry": "Specialty Industrial Machinery",
+    "source": "Yahoo Finance"
+  },
+  "CARLINDIA": {
+    "sector": "Consumer Defensive",
+    "industry": "Beverages - Brewers",
+    "source": "Yahoo Finance"
+  },
+  "HOTELPOLO": {
+    "sector": "Consumer Cyclical",
+    "industry": "Resorts & Casinos",
+    "source": "Yahoo Finance"
+  },
+  "UJINPHARMA": {
+    "sector": "Basic Materials",
+    "industry": "Specialty Chemicals",
+    "source": "Yahoo Finance"
+  },
+  "HARITIND": {
+    "sector": "Unclassified",
+    "industry": "Unclassified",
+    "source": "Unavailable"
   }
 }

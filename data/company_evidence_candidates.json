@@ -17,16 +17,83 @@
     },
     "counts": {
       "symbolsScanned": 350,
-      "announcementsSeen": 882,
-      "rawCapexMatches": 0,
-      "negativeCapexRejected": 23,
+      "announcementsSeen": 10450,
+      "rawCapexMatches": 3,
+      "negativeCapexRejected": 301,
       "rawTailwindMatches": 0,
-      "symbolsWithCandidates": 0,
-      "capexCandidates": 0,
+      "symbolsWithCandidates": 3,
+      "capexCandidates": 3,
       "tailwindCandidates": 0,
       "autoVerifiedCapex": 0,
       "fetchFailures": 0
     }
   },
-  "stocks": {}
+  "stocks": {
+    "SHALPAINTS": {
+      "name": "Shalimar Paints Limited",
+      "board": "MAIN",
+      "capex": [
+        {
+          "type": "capex",
+          "eventClass": "CAPACITY_EXPANSION",
+          "evidenceStrength": 100,
+          "reason": "Capacity Expansion. Capacity addition",
+          "subject": "",
+          "details": "Capacity addition",
+          "source": "https://nsearchives.nseindia.in/corporate/SHALPAINTS_17122026214304_BSENSEReg30RDCBhubaneswarPlant.pdf",
+          "sourceDate": "17-Dec-2026 21:44:30",
+          "matchedTerms": [
+            "capacity addition"
+          ],
+          "sourceType": "NSE_CORPORATE_ANNOUNCEMENT",
+          "candidateStatus": "REVIEW_REQUIRED",
+          "candidateBuilt": "2026-12-24"
+        }
+      ]
+    },
+    "OLECTRA": {
+      "name": "Olectra Greentech Limited",
+      "board": "MAIN",
+      "capex": [
+        {
+          "type": "capex",
+          "eventClass": "COMMISSIONING_OR_PRODUCTION",
+          "evidenceStrength": 90,
+          "reason": "Commissioning / Commercial Operations. Commencement of commercial production/operations",
+          "subject": "",
+          "details": "Commencement of commercial production/operations",
+          "source": "https://nsearchives.nseindia.in/corporate/OLECTRA_01012026183709_Intimation.pdf",
+          "sourceDate": "01-Jan-2026 18:37:40",
+          "matchedTerms": [
+            "commercial production"
+          ],
+          "sourceType": "NSE_CORPORATE_ANNOUNCEMENT",
+          "candidateStatus": "REVIEW_REQUIRED",
+          "candidateBuilt": "2026-12-24"
+        }
+      ]
+    },
+    "MANGLMCEM": {
+      "name": "Mangalam Cement Limited",
+      "board": "MAIN",
+      "capex": [
+        {
+          "type": "capex",
+          "eventClass": "COMMISSIONING_OR_PRODUCTION",
+          "evidenceStrength": 90,
+          "reason": "Commissioning / Commercial Operations. Commencement of commercial production/operations",
+          "subject": "",
+          "details": "Commencement of commercial production/operations",
+          "source": "https://nsearchives.nseindia.in/corporate/MANGLMCEM_31032026163425_NSE_BSE_Capacity_Increase_S.pdf",
+          "sourceDate": "31-Mar-2026 16:34:41",
+          "matchedTerms": [
+            "commercial production"
+          ],
+          "sourceType": "NSE_CORPORATE_ANNOUNCEMENT",
+          "candidateStatus": "REVIEW_REQUIRED",
+          "candidateBuilt": "2026-12-24"
+        }
+      ]
+    }
+  }
 }
