@@ -10,17 +10,26 @@
   "note": "NSE-only dashboard.",
   "deliveryDate": "2026-12-24",
   "deliverySessionsUsed": [
-    "2026-12-24"
+    "2026-12-24",
+    "2026-12-22",
+    "2026-12-21",
+    "2026-12-18",
+    "2026-12-17",
+    "2026-12-15",
+    "2026-12-14",
+    "2026-12-10",
+    "2026-12-09",
+    "2026-12-08"
   ],
   "todayVolumeCount": 2895,
   "deliveryVolumeCount": 2895,
-  "deliveryRatioCount": 0,
+  "deliveryRatioCount": 2816,
   "deliveryPctCount": 2895,
-  "full5DayDeliveryAverageCount": 0,
-  "incomplete5DayDeliveryCount": 3254,
+  "full5DayDeliveryAverageCount": 2907,
+  "incomplete5DayDeliveryCount": 347,
   "deliveryAverageRule": "Previous 5 available stock delivery records",
   "deliveryAverageRequiredRecords": 5,
-  "deliveryHistorySessionsLoaded": 1,
+  "deliveryHistorySessionsLoaded": 10,
   "volumeSource": "Official NSE MTO Quantity Traded",
   "multiTimeframeMarketView": {
     "nifty50": {
@@ -321,5 +330,5 @@
       "0-34": "Defensive"
     }
   },
-  "marketRegimeGeneratedAt": "2026-12-25T17:35:17.076319+00:00"
+  "marketRegimeGeneratedAt": "2026-12-25T18:08:40.531129+00:00"
 }
