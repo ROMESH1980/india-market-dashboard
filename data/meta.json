@@ -1,35 +1,26 @@
 {
   "generatedFrom": "Official NSE Equity + SME security master + NSE UDiFF EOD bhavcopy",
-  "nseCount": 3254,
-  "uniqueCount": 3254,
-  "eodPriceCount": 3747,
-  "matchedPriceCount": 3094,
-  "marketDate": "2026-12-24",
-  "lastUpdated": "2026-12-25",
+  "nseCount": 3258,
+  "uniqueCount": 3258,
+  "eodPriceCount": 3784,
+  "matchedPriceCount": 3114,
+  "marketDate": "2026-12-28",
+  "lastUpdated": "2026-12-28",
   "mode": "FREE_EOD",
   "note": "NSE-only dashboard.",
-  "deliveryDate": "2026-12-24",
+  "deliveryDate": "2026-12-28",
   "deliverySessionsUsed": [
-    "2026-12-24",
-    "2026-12-22",
-    "2026-12-21",
-    "2026-12-18",
-    "2026-12-17",
-    "2026-12-15",
-    "2026-12-14",
-    "2026-12-10",
-    "2026-12-09",
-    "2026-12-08"
+    "2026-12-28"
   ],
-  "todayVolumeCount": 2895,
-  "deliveryVolumeCount": 2895,
-  "deliveryRatioCount": 2816,
-  "deliveryPctCount": 2895,
-  "full5DayDeliveryAverageCount": 2907,
-  "incomplete5DayDeliveryCount": 347,
+  "todayVolumeCount": 2922,
+  "deliveryVolumeCount": 2922,
+  "deliveryRatioCount": 0,
+  "deliveryPctCount": 2922,
+  "full5DayDeliveryAverageCount": 0,
+  "incomplete5DayDeliveryCount": 3258,
   "deliveryAverageRule": "Previous 5 available stock delivery records",
   "deliveryAverageRequiredRecords": 5,
-  "deliveryHistorySessionsLoaded": 10,
+  "deliveryHistorySessionsLoaded": 1,
   "volumeSource": "Official NSE MTO Quantity Traded",
   "multiTimeframeMarketView": {
     "nifty50": {
@@ -39,7 +30,7 @@
       "source": "Yahoo Finance",
       "sourceSymbol": "^NSEI",
       "date": "2026-12-24",
-      "historyRows": 1235,
+      "historyRows": 1233,
       "daily": 40,
       "weekly": 83,
       "monthly": 87,
@@ -131,12 +122,12 @@
       "available": true,
       "source": "Yahoo Finance",
       "sourceSymbol": "GC=F",
-      "date": "2026-12-24",
+      "date": "2026-12-28",
       "historyRows": 1258,
       "daily": 15,
-      "weekly": 15,
+      "weekly": 0,
       "monthly": 5,
-      "overall": 10,
+      "overall": 6,
       "dailySignal": {
         "label": "Defensive Weak",
         "signal": "defensive",
@@ -159,28 +150,28 @@
       },
       "details": {
         "daily": {
-          "latest": 3646.7,
-          "fastMA": 3701.38,
-          "slowMA": 3849.84,
-          "momentumPct": -2.35,
-          "rsi14": 37.38,
-          "distanceFromHighPct": -4.08
+          "latest": 3618.3,
+          "fastMA": 3700.31,
+          "slowMA": 3838.8,
+          "momentumPct": -1.62,
+          "rsi14": 35.34,
+          "distanceFromHighPct": -4.83
         },
         "weekly": {
-          "latest": 3646.7,
-          "fastMA": 3787.46,
-          "slowMA": 4116.52,
-          "momentumPct": 0.2,
-          "rsi14": 28.07,
-          "distanceFromHighPct": -13.51
+          "latest": 3618.3,
+          "fastMA": 3748.5,
+          "slowMA": 4091.62,
+          "momentumPct": -4.36,
+          "rsi14": 29.31,
+          "distanceFromHighPct": -14.18
         },
         "monthly": {
-          "latest": 3646.7,
-          "fastMA": 3997.77,
-          "slowMA": 4189.53,
-          "momentumPct": -12.9,
-          "rsi14": 45.32,
-          "distanceFromHighPct": -30.51
+          "latest": 3618.3,
+          "fastMA": 3993.03,
+          "slowMA": 4186.69,
+          "momentumPct": -13.58,
+          "rsi14": 44.98,
+          "distanceFromHighPct": -31.05
         }
       },
       "error": null
@@ -191,12 +182,12 @@
       "available": true,
       "source": "NSE dashboard Small Cap top-100 market-cap breadth proxy",
       "sourceSymbol": null,
-      "date": "2026-12-24",
+      "date": "2026-12-28",
       "universeSize": 100,
-      "daily": 37,
-      "weekly": 57,
+      "daily": 42,
+      "weekly": 58,
       "monthly": 61,
-      "overall": 55,
+      "overall": 56,
       "dailySignal": {
         "label": "Equity Reduce",
         "signal": "reduce",
@@ -221,16 +212,16 @@
         "daily": {
           "method": "Dashboard universe breadth proxy",
           "availableStocks": 100,
-          "positiveBreadthPct": 34.0,
-          "medianReturnPct": -0.47,
-          "returnStrengthScore": 42.18
+          "positiveBreadthPct": 39.5,
+          "medianReturnPct": -0.32,
+          "returnStrengthScore": 44.59
         },
         "weekly": {
           "method": "Dashboard universe breadth proxy",
           "availableStocks": 100,
-          "positiveBreadthPct": 56.0,
-          "medianReturnPct": 1.55,
-          "returnStrengthScore": 57.77
+          "positiveBreadthPct": 57.0,
+          "medianReturnPct": 1.96,
+          "returnStrengthScore": 59.82
         },
         "monthly": {
           "method": "Dashboard universe breadth proxy",
@@ -250,12 +241,12 @@
       "available": true,
       "source": "Official NSE SME board dashboard breadth proxy",
       "sourceSymbol": null,
-      "date": "2026-12-24",
-      "universeSize": 591,
-      "daily": 41,
+      "date": "2026-12-28",
+      "universeSize": 592,
+      "daily": 38,
       "weekly": null,
       "monthly": null,
-      "overall": 41,
+      "overall": 38,
       "dailySignal": {
         "label": "Equity Reduce",
         "signal": "reduce",
@@ -279,10 +270,10 @@
       "details": {
         "daily": {
           "method": "Dashboard universe breadth proxy",
-          "availableStocks": 572,
-          "positiveBreadthPct": 39.86,
-          "medianReturnPct": -0.48,
-          "returnStrengthScore": 41.93
+          "availableStocks": 573,
+          "positiveBreadthPct": 38.57,
+          "medianReturnPct": -0.76,
+          "returnStrengthScore": 37.37
         },
         "weekly": {
           "error": "Insufficient proxy breadth",
@@ -306,7 +297,7 @@
     "weekly": 83.0,
     "monthly": 87.0
   },
-  "marketRegimeDate": "2026-12-24",
+  "marketRegimeDate": "2026-12-28",
   "marketRegimeMethod": {
     "scoreRange": "0-100",
     "directAssets": "NIFTY 50, NIFTY Midcap 100 and Gold use historical price series",
@@ -330,5 +321,5 @@
       "0-34": "Defensive"
     }
   },
-  "marketRegimeGeneratedAt": "2026-12-25T18:08:40.531129+00:00"
+  "marketRegimeGeneratedAt": "2026-12-28T23:56:23.062476+00:00"
 }
