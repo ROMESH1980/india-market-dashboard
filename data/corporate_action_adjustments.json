@@ -225,18 +225,6 @@
     "BESTAGRO": [
       {
         "exDate": "2026-01-16",
-        "factor": 10.0,
-        "method": "oldFaceValue/newFaceValue",
-        "newFaceValue": 1.0,
-        "oldFaceValue": 10.0,
-        "purpose": "Face Value Split (Sub-Division) - From Rs 10/- Per Share To Re 1/- Per Share",
-        "source": "NSE Corporate Actions",
-        "status": "AUTO_VERIFIED_RATIO",
-        "symbol": "BESTAGRO",
-        "type": "SPLIT"
-      },
-      {
-        "exDate": "2026-01-16",
         "factor": 1.5,
         "method": "(A+B)/B",
         "purpose": "Bonus 1:2",
@@ -246,21 +234,21 @@
         "status": "AUTO_VERIFIED_RATIO",
         "symbol": "BESTAGRO",
         "type": "BONUS"
+      },
+      {
+        "exDate": "2026-01-16",
+        "factor": 10.0,
+        "method": "oldFaceValue/newFaceValue",
+        "newFaceValue": 1.0,
+        "oldFaceValue": 10.0,
+        "purpose": "Face Value Split (Sub-Division) - From Rs 10/- Per Share To Re 1/- Per Share",
+        "source": "NSE Corporate Actions",
+        "status": "AUTO_VERIFIED_RATIO",
+        "symbol": "BESTAGRO",
+        "type": "SPLIT"
       }
     ],
     "BHARATRAS": [
-      {
-        "exDate": "2025-12-12",
-        "factor": 2.0,
-        "method": "(A+B)/B",
-        "purpose": "Bonus 1:1",
-        "ratioA": 1.0,
-        "ratioB": 1.0,
-        "source": "NSE Corporate Actions",
-        "status": "AUTO_VERIFIED_RATIO",
-        "symbol": "BHARATRAS",
-        "type": "BONUS"
-      },
       {
         "exDate": "2025-12-12",
         "factor": 2.0,
@@ -272,6 +260,18 @@
         "status": "AUTO_VERIFIED_RATIO",
         "symbol": "BHARATRAS",
         "type": "SPLIT"
+      },
+      {
+        "exDate": "2025-12-12",
+        "factor": 2.0,
+        "method": "(A+B)/B",
+        "purpose": "Bonus 1:1",
+        "ratioA": 1.0,
+        "ratioB": 1.0,
+        "source": "NSE Corporate Actions",
+        "status": "AUTO_VERIFIED_RATIO",
+        "symbol": "BHARATRAS",
+        "type": "BONUS"
       }
     ],
     "BLSE": [
@@ -305,18 +305,6 @@
     "BOSCHLTD": [
       {
         "exDate": "2026-12-23",
-        "factor": 4.0,
-        "method": "(A+B)/B",
-        "purpose": "Bonus 3:1",
-        "ratioA": 3.0,
-        "ratioB": 1.0,
-        "source": "NSE Corporate Actions",
-        "status": "AUTO_VERIFIED_RATIO",
-        "symbol": "BOSCHLTD",
-        "type": "BONUS"
-      },
-      {
-        "exDate": "2026-12-23",
         "factor": 5.0,
         "method": "oldFaceValue/newFaceValue",
         "newFaceValue": 2.0,
@@ -326,6 +314,18 @@
         "status": "AUTO_VERIFIED_RATIO",
         "symbol": "BOSCHLTD",
         "type": "SPLIT"
+      },
+      {
+        "exDate": "2026-12-23",
+        "factor": 4.0,
+        "method": "(A+B)/B",
+        "purpose": "Bonus 3:1",
+        "ratioA": 3.0,
+        "ratioB": 1.0,
+        "source": "NSE Corporate Actions",
+        "status": "AUTO_VERIFIED_RATIO",
+        "symbol": "BOSCHLTD",
+        "type": "BONUS"
       }
     ],
     "BRIGADE": [
@@ -511,18 +511,6 @@
     "FCL": [
       {
         "exDate": "2025-10-31",
-        "factor": 2.0,
-        "method": "oldFaceValue/newFaceValue",
-        "newFaceValue": 1.0,
-        "oldFaceValue": 2.0,
-        "purpose": "Face Value Split (Sub-Division) - From Rs 2/- Per Share To Re 1/- Per Share",
-        "source": "NSE Corporate Actions",
-        "status": "AUTO_VERIFIED_RATIO",
-        "symbol": "FCL",
-        "type": "SPLIT"
-      },
-      {
-        "exDate": "2025-10-31",
         "factor": 5.0,
         "method": "(A+B)/B",
         "purpose": "Bonus 4:1",
@@ -532,6 +520,18 @@
         "status": "AUTO_VERIFIED_RATIO",
         "symbol": "FCL",
         "type": "BONUS"
+      },
+      {
+        "exDate": "2025-10-31",
+        "factor": 2.0,
+        "method": "oldFaceValue/newFaceValue",
+        "newFaceValue": 1.0,
+        "oldFaceValue": 2.0,
+        "purpose": "Face Value Split (Sub-Division) - From Rs 2/- Per Share To Re 1/- Per Share",
+        "source": "NSE Corporate Actions",
+        "status": "AUTO_VERIFIED_RATIO",
+        "symbol": "FCL",
+        "type": "SPLIT"
       }
     ],
     "GEEKAYWIRE": [
@@ -1184,20 +1184,6 @@
         "type": "BONUS"
       }
     ],
-    "SHILPAMED": [
-      {
-        "exDate": "2025-10-03",
-        "factor": 2.0,
-        "method": "(A+B)/B",
-        "purpose": "Bonus 1:1",
-        "ratioA": 1.0,
-        "ratioB": 1.0,
-        "source": "NSE Corporate Actions",
-        "status": "AUTO_VERIFIED_RATIO",
-        "symbol": "SHILPAMED",
-        "type": "BONUS"
-      }
-    ],
     "SIGMA": [
       {
         "exDate": "2025-10-06",
@@ -1241,18 +1227,6 @@
     "SILVERTUC": [
       {
         "exDate": "2026-03-06",
-        "factor": 5.0,
-        "method": "oldFaceValue/newFaceValue",
-        "newFaceValue": 2.0,
-        "oldFaceValue": 10.0,
-        "purpose": "Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share",
-        "source": "NSE Corporate Actions",
-        "status": "AUTO_VERIFIED_RATIO",
-        "symbol": "SILVERTUC",
-        "type": "SPLIT"
-      },
-      {
-        "exDate": "2026-03-06",
         "factor": 2.0,
         "method": "(A+B)/B",
         "purpose": "Bonus 1:1",
@@ -1262,6 +1236,18 @@
         "status": "AUTO_VERIFIED_RATIO",
         "symbol": "SILVERTUC",
         "type": "BONUS"
+      },
+      {
+        "exDate": "2026-03-06",
+        "factor": 5.0,
+        "method": "oldFaceValue/newFaceValue",
+        "newFaceValue": 2.0,
+        "oldFaceValue": 10.0,
+        "purpose": "Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share",
+        "source": "NSE Corporate Actions",
+        "status": "AUTO_VERIFIED_RATIO",
+        "symbol": "SILVERTUC",
+        "type": "SPLIT"
       }
     ],
     "SKMEGGPROD": [
@@ -1303,20 +1289,6 @@
         "source": "NSE Corporate Actions",
         "status": "AUTO_VERIFIED_RATIO",
         "symbol": "SPAL",
-        "type": "SPLIT"
-      }
-    ],
-    "SUMEETINDS": [
-      {
-        "exDate": "2025-10-03",
-        "factor": 5.0,
-        "method": "oldFaceValue/newFaceValue",
-        "newFaceValue": 2.0,
-        "oldFaceValue": 10.0,
-        "purpose": "Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share",
-        "source": "NSE Corporate Actions",
-        "status": "AUTO_VERIFIED_RATIO",
-        "symbol": "SUMEETINDS",
         "type": "SPLIT"
       }
     ],
@@ -1530,11 +1502,11 @@
     ]
   },
   "meta": {
-    "acceptedActions": 111,
-    "dashboardSymbols": 3254,
-    "downloadedRecords": 2359,
-    "fromDate": "2025-09-30",
-    "generatedAt": "2026-12-24T18:00:23.136855+00:00",
+    "acceptedActions": 109,
+    "dashboardSymbols": 3258,
+    "downloadedRecords": 2360,
+    "fromDate": "2025-10-05",
+    "generatedAt": "2026-12-29T18:20:47.284765+00:00",
     "method": "Historical raw price divided by cumulative Bonus/Split factor for actions after historical date.",
     "skippedAmbiguousActions": 3,
     "source": "NSE Corporate Actions",
@@ -1542,8 +1514,8 @@
       "BONUS",
       "SPLIT"
     ],
-    "symbolsWithAdjustments": 98,
-    "toDate": "2026-12-31",
+    "symbolsWithAdjustments": 96,
+    "toDate": "2027-01-05",
     "unsupportedAutomaticActions": [
       "DIVIDEND",
       "RIGHTS",
