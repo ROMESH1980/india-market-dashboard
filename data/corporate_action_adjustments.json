@@ -1278,6 +1278,20 @@
         "type": "SPLIT"
       }
     ],
+    "STYLAMIND": [
+      {
+        "exDate": "2027-01-08",
+        "factor": 5.0,
+        "method": "oldFaceValue/newFaceValue",
+        "newFaceValue": 1.0,
+        "oldFaceValue": 5.0,
+        "purpose": "Face Value Split (Sub-Division) - From Rs 5/- Per Share To Re 1/- Per Share",
+        "source": "NSE Corporate Actions",
+        "status": "AUTO_VERIFIED_RATIO",
+        "symbol": "STYLAMIND",
+        "type": "SPLIT"
+      }
+    ],
     "TAALTECH": [
       {
         "exDate": "2026-09-22",
@@ -1488,11 +1502,11 @@
     ]
   },
   "meta": {
-    "acceptedActions": 108,
+    "acceptedActions": 109,
     "dashboardSymbols": 3262,
-    "downloadedRecords": 2359,
-    "fromDate": "2025-10-07",
-    "generatedAt": "2026-12-31T18:14:34.408184+00:00",
+    "downloadedRecords": 2360,
+    "fromDate": "2025-10-08",
+    "generatedAt": "2026-12-31T20:51:50.085351+00:00",
     "method": "Historical raw price divided by cumulative Bonus/Split factor for actions after historical date.",
     "skippedAmbiguousActions": 3,
     "source": "NSE Corporate Actions",
@@ -1500,8 +1514,8 @@
       "BONUS",
       "SPLIT"
     ],
-    "symbolsWithAdjustments": 95,
-    "toDate": "2027-01-07",
+    "symbolsWithAdjustments": 96,
+    "toDate": "2027-01-08",
     "unsupportedAutomaticActions": [
       "DIVIDEND",
       "RIGHTS",
