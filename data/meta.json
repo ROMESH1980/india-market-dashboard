@@ -11,17 +11,35 @@
   "deliveryDate": "2026-12-31",
   "deliverySessionsUsed": [
     "2026-12-31",
-    "2026-12-30"
+    "2026-12-30",
+    "2026-12-29",
+    "2026-12-28",
+    "2026-12-24",
+    "2026-12-23",
+    "2026-12-22",
+    "2026-12-21",
+    "2026-12-18",
+    "2026-12-17",
+    "2026-12-16",
+    "2026-12-15",
+    "2026-12-14",
+    "2026-12-11",
+    "2026-12-10",
+    "2026-12-09",
+    "2026-12-08",
+    "2026-12-07",
+    "2026-12-04",
+    "2026-12-03"
   ],
   "todayVolumeCount": 2919,
   "deliveryVolumeCount": 2919,
-  "deliveryRatioCount": 0,
+  "deliveryRatioCount": 2884,
   "deliveryPctCount": 2919,
-  "full5DayDeliveryAverageCount": 0,
-  "incomplete5DayDeliveryCount": 3262,
+  "full5DayDeliveryAverageCount": 3021,
+  "incomplete5DayDeliveryCount": 241,
   "deliveryAverageRule": "Previous 5 available stock delivery records",
   "deliveryAverageRequiredRecords": 5,
-  "deliveryHistorySessionsLoaded": 2,
+  "deliveryHistorySessionsLoaded": 20,
   "volumeSource": "Official NSE MTO Quantity Traded",
   "multiTimeframeMarketView": {
     "nifty50": {
@@ -30,21 +48,21 @@
       "available": true,
       "source": "Yahoo Finance",
       "sourceSymbol": "^NSEI",
-      "date": "2026-12-31",
-      "historyRows": 1234,
-      "daily": 43,
-      "weekly": 83,
+      "date": "2026-12-30",
+      "historyRows": 1233,
+      "daily": 40,
+      "weekly": 55,
       "monthly": 87,
-      "overall": 77,
+      "overall": 68,
       "dailySignal": {
         "label": "Equity Reduce",
         "signal": "reduce",
         "emoji": "🟠"
       },
       "weeklySignal": {
-        "label": "Aggressive Stocks",
-        "signal": "aggressive",
-        "emoji": "🟢🟢"
+        "label": "Selective Buying",
+        "signal": "selective",
+        "emoji": "🟢"
       },
       "monthlySignal": {
         "label": "Aggressive Stocks",
@@ -52,34 +70,34 @@
         "emoji": "🟢🟢"
       },
       "overallSignal": {
-        "label": "Aggressive Stocks",
-        "signal": "aggressive",
-        "emoji": "🟢🟢"
+        "label": "Stocks Overweight",
+        "signal": "overweight",
+        "emoji": "🟢"
       },
       "details": {
         "daily": {
-          "latest": 25309.9,
-          "fastMA": 25629.22,
-          "slowMA": 24937.64,
-          "momentumPct": -0.85,
-          "rsi14": 38.46,
-          "distanceFromHighPct": -2.52
+          "latest": 25078.65,
+          "fastMA": 25647.22,
+          "slowMA": 24894.37,
+          "momentumPct": -1.52,
+          "rsi14": 25.25,
+          "distanceFromHighPct": -3.41
         },
         "weekly": {
-          "latest": 25309.9,
-          "fastMA": 25257.51,
-          "slowMA": 24235.53,
-          "momentumPct": -1.51,
-          "rsi14": 67.03,
-          "distanceFromHighPct": -2.36
+          "latest": 25078.65,
+          "fastMA": 25234.39,
+          "slowMA": 24227.82,
+          "momentumPct": -2.41,
+          "rsi14": 64.82,
+          "distanceFromHighPct": -3.25
         },
         "monthly": {
-          "latest": 25309.9,
-          "fastMA": 24266.33,
-          "slowMA": 23934.05,
-          "momentumPct": 11.89,
-          "rsi14": 48.47,
-          "distanceFromHighPct": -3.21
+          "latest": 25078.65,
+          "fastMA": 24227.79,
+          "slowMA": 23910.92,
+          "momentumPct": 10.87,
+          "rsi14": 47.65,
+          "distanceFromHighPct": -4.1
         }
       },
       "error": null
@@ -151,28 +169,28 @@
       },
       "details": {
         "daily": {
-          "latest": 3590.8,
-          "fastMA": 3685.33,
-          "slowMA": 3802.59,
-          "momentumPct": -0.77,
-          "rsi14": 37.83,
-          "distanceFromHighPct": -5.55
+          "latest": 3587.8,
+          "fastMA": 3685.18,
+          "slowMA": 3802.53,
+          "momentumPct": -0.85,
+          "rsi14": 37.54,
+          "distanceFromHighPct": -5.63
         },
         "weekly": {
-          "latest": 3590.8,
-          "fastMA": 3745.75,
-          "slowMA": 4090.71,
-          "momentumPct": -5.09,
-          "rsi14": 28.84,
-          "distanceFromHighPct": -14.84
+          "latest": 3587.8,
+          "fastMA": 3745.45,
+          "slowMA": 4090.61,
+          "momentumPct": -5.17,
+          "rsi14": 28.79,
+          "distanceFromHighPct": -14.91
         },
         "monthly": {
-          "latest": 3590.8,
-          "fastMA": 3988.45,
-          "slowMA": 4183.94,
-          "momentumPct": -14.23,
-          "rsi14": 44.65,
-          "distanceFromHighPct": -31.58
+          "latest": 3587.8,
+          "fastMA": 3987.95,
+          "slowMA": 4183.64,
+          "momentumPct": -14.3,
+          "rsi14": 44.62,
+          "distanceFromHighPct": -31.63
         }
       },
       "error": null
@@ -186,9 +204,9 @@
       "date": "2026-12-31",
       "universeSize": 100,
       "daily": 69,
-      "weekly": 49,
-      "monthly": 62,
-      "overall": 60,
+      "weekly": 48,
+      "monthly": 61,
+      "overall": 59,
       "dailySignal": {
         "label": "Stocks Overweight",
         "signal": "overweight",
@@ -221,15 +239,15 @@
           "method": "Dashboard universe breadth proxy",
           "availableStocks": 100,
           "positiveBreadthPct": 49.0,
-          "medianReturnPct": -0.08,
-          "returnStrengthScore": 49.58
+          "medianReturnPct": -0.49,
+          "returnStrengthScore": 47.57
         },
         "monthly": {
           "method": "Dashboard universe breadth proxy",
           "availableStocks": 100,
-          "positiveBreadthPct": 63.0,
-          "medianReturnPct": 4.67,
-          "returnStrengthScore": 61.66
+          "positiveBreadthPct": 61.0,
+          "medianReturnPct": 4.09,
+          "returnStrengthScore": 60.24
         }
       },
       "proxy": true,
@@ -290,12 +308,12 @@
       "error": null
     }
   },
-  "dailyRegimeScore": 43.0,
-  "weeklyRegimeScore": 83.0,
+  "dailyRegimeScore": 40.0,
+  "weeklyRegimeScore": 55.0,
   "monthlyRegimeScore": 87.0,
   "marketRegime": {
-    "daily": 43.0,
-    "weekly": 83.0,
+    "daily": 40.0,
+    "weekly": 55.0,
     "monthly": 87.0
   },
   "marketRegimeDate": "2026-12-31",
@@ -322,5 +340,5 @@
       "0-34": "Defensive"
     }
   },
-  "marketRegimeGeneratedAt": "2026-12-31T18:19:37.318598+00:00"
+  "marketRegimeGeneratedAt": "2026-12-31T20:56:13.469568+00:00"
 }
