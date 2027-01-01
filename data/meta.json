@@ -16,11 +16,9 @@
     "2026-12-29",
     "2026-12-28",
     "2026-12-24",
-    "2026-12-23",
     "2026-12-22",
     "2026-12-21",
     "2026-12-18",
-    "2026-12-17",
     "2026-12-16",
     "2026-12-15",
     "2026-12-14",
@@ -28,18 +26,17 @@
     "2026-12-10",
     "2026-12-09",
     "2026-12-08",
-    "2026-12-07",
-    "2026-12-04"
+    "2026-12-07"
   ],
   "todayVolumeCount": 2902,
   "deliveryVolumeCount": 2902,
-  "deliveryRatioCount": 2865,
+  "deliveryRatioCount": 2864,
   "deliveryPctCount": 2902,
-  "full5DayDeliveryAverageCount": 3014,
-  "incomplete5DayDeliveryCount": 247,
+  "full5DayDeliveryAverageCount": 3005,
+  "incomplete5DayDeliveryCount": 256,
   "deliveryAverageRule": "Previous 5 available stock delivery records",
   "deliveryAverageRequiredRecords": 5,
-  "deliveryHistorySessionsLoaded": 20,
+  "deliveryHistorySessionsLoaded": 17,
   "volumeSource": "Official NSE MTO Quantity Traded",
   "multiTimeframeMarketView": {
     "nifty50": {
@@ -204,18 +201,18 @@
       "date": "2027-01-01",
       "universeSize": 100,
       "daily": 50,
-      "weekly": 48,
-      "monthly": 61,
-      "overall": 55,
+      "weekly": 44,
+      "monthly": 60,
+      "overall": 53,
       "dailySignal": {
         "label": "Warning",
         "signal": "warning",
         "emoji": "🟡"
       },
       "weeklySignal": {
-        "label": "Warning",
-        "signal": "warning",
-        "emoji": "🟡"
+        "label": "Equity Reduce",
+        "signal": "reduce",
+        "emoji": "🟠"
       },
       "monthlySignal": {
         "label": "Selective Buying",
@@ -223,9 +220,9 @@
         "emoji": "🟢"
       },
       "overallSignal": {
-        "label": "Selective Buying",
-        "signal": "selective",
-        "emoji": "🟢"
+        "label": "Warning",
+        "signal": "warning",
+        "emoji": "🟡"
       },
       "details": {
         "daily": {
@@ -238,16 +235,16 @@
         "weekly": {
           "method": "Dashboard universe breadth proxy",
           "availableStocks": 100,
-          "positiveBreadthPct": 49.0,
-          "medianReturnPct": -0.49,
-          "returnStrengthScore": 47.57
+          "positiveBreadthPct": 46.0,
+          "medianReturnPct": -1.79,
+          "returnStrengthScore": 41.03
         },
         "monthly": {
           "method": "Dashboard universe breadth proxy",
           "availableStocks": 100,
-          "positiveBreadthPct": 61.0,
-          "medianReturnPct": 4.09,
-          "returnStrengthScore": 60.24
+          "positiveBreadthPct": 60.0,
+          "medianReturnPct": 4.12,
+          "returnStrengthScore": 60.31
         }
       },
       "proxy": true,
@@ -340,5 +337,5 @@
       "0-34": "Defensive"
     }
   },
-  "marketRegimeGeneratedAt": "2027-01-01T18:43:54.025579+00:00"
+  "marketRegimeGeneratedAt": "2027-01-01T19:11:16.520559+00:00"
 }
