@@ -225,18 +225,6 @@
     "BESTAGRO": [
       {
         "exDate": "2026-01-16",
-        "factor": 10.0,
-        "method": "oldFaceValue/newFaceValue",
-        "newFaceValue": 1.0,
-        "oldFaceValue": 10.0,
-        "purpose": "Face Value Split (Sub-Division) - From Rs 10/- Per Share To Re 1/- Per Share",
-        "source": "NSE Corporate Actions",
-        "status": "AUTO_VERIFIED_RATIO",
-        "symbol": "BESTAGRO",
-        "type": "SPLIT"
-      },
-      {
-        "exDate": "2026-01-16",
         "factor": 1.5,
         "method": "(A+B)/B",
         "purpose": "Bonus 1:2",
@@ -246,6 +234,18 @@
         "status": "AUTO_VERIFIED_RATIO",
         "symbol": "BESTAGRO",
         "type": "BONUS"
+      },
+      {
+        "exDate": "2026-01-16",
+        "factor": 10.0,
+        "method": "oldFaceValue/newFaceValue",
+        "newFaceValue": 1.0,
+        "oldFaceValue": 10.0,
+        "purpose": "Face Value Split (Sub-Division) - From Rs 10/- Per Share To Re 1/- Per Share",
+        "source": "NSE Corporate Actions",
+        "status": "AUTO_VERIFIED_RATIO",
+        "symbol": "BESTAGRO",
+        "type": "SPLIT"
       }
     ],
     "BHARATRAS": [
@@ -1184,6 +1184,20 @@
         "type": "BONUS"
       }
     ],
+    "SCPL": [
+      {
+        "exDate": "2027-01-07",
+        "factor": 2.0,
+        "method": "oldFaceValue/newFaceValue",
+        "newFaceValue": 5.0,
+        "oldFaceValue": 10.0,
+        "purpose": "Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 5/- Per Share",
+        "source": "NSE Corporate Actions",
+        "status": "AUTO_VERIFIED_RATIO",
+        "symbol": "SCPL",
+        "type": "SPLIT"
+      }
+    ],
     "SIKKO": [
       {
         "exDate": "2025-11-27",
@@ -1502,11 +1516,11 @@
     ]
   },
   "meta": {
-    "acceptedActions": 109,
-    "dashboardSymbols": 3262,
-    "downloadedRecords": 2360,
-    "fromDate": "2025-10-08",
-    "generatedAt": "2026-12-31T20:51:50.085351+00:00",
+    "acceptedActions": 110,
+    "dashboardSymbols": 3261,
+    "downloadedRecords": 2361,
+    "fromDate": "2025-10-09",
+    "generatedAt": "2027-01-01T19:07:08.171933+00:00",
     "method": "Historical raw price divided by cumulative Bonus/Split factor for actions after historical date.",
     "skippedAmbiguousActions": 3,
     "source": "NSE Corporate Actions",
@@ -1514,8 +1528,8 @@
       "BONUS",
       "SPLIT"
     ],
-    "symbolsWithAdjustments": 96,
-    "toDate": "2027-01-08",
+    "symbolsWithAdjustments": 97,
+    "toDate": "2027-01-09",
     "unsupportedAutomaticActions": [
       "DIVIDEND",
       "RIGHTS",
